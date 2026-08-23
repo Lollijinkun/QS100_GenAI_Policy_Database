@@ -1,0 +1,53 @@
+【香港中文大学 - CUHK】
+QS排名：#18 | 国家/地区：中国香港 | 区域：东亚
+发布日期：2023年（教学AI工具指南首版2023年3月发布）；2025年（指南第二版于2025年5月修订，取代2023年首版）
+发布机构：教务处学术及素质组（Academic and Quality Section, Registry）/ 信息科技服务处（ITSC）/ 学习提升与研究中心（CLEAR）/ 研究处（科研AI指南）
+政策来源：
+https://www.cuhk.edu.hk/ai-hub/
+https://www.math.cuhk.edu.hk/course_builder/2526/math2040b/A-guide-for-students_use-of-AI-tools.pdf
+https://cloud.itsc.cuhk.edu.hk/enewsasp/app/article-details.aspx/9EE7E2687A53AFBF46CFB26980BB92E0
+https://www.iso.cuhk.edu.hk/images/publication/bulletin/202302/html5/english/29/
+官方文件名称：
+《Guidelines on the Use of Artificial Intelligence Tools in Teaching, Learning and Assessments》（2023年3月首版，2025年5月修订第二版）
+《Use of Artificial Intelligence Tools in Teaching, Learning and Assessments – A Guide for Students》（2025年5月修订版）
+《Guidelines on the Responsible Use of AI for Research》
+政策模式：混合（默认独立完成、四档使用模式由教师按课程指定；违规按学术不端程序处理）
+
+—— 完整政策内容 ——
+
+【文件1：《Guidelines on the Use of Artificial Intelligence Tools in Teaching, Learning and Assessments》（教师版，2025年5月第二版）】
+- 目标：（i）确立教学AI使用的总体方向，维护学术诚实与诚信原则、提升教学质量；（ii）阐明学生学习活动与评估中使用AI工具的四种模式（four approaches）；（iii）重申不当或未经授权使用AI工具构成学术不诚实行为，按大学《处理学术不诚实个案程序》处理；（iv）为教师在教学、评分与反馈中使用AI工具提供指引
+- 伦理总纲："AI是双刃剑，使用而不滥用；作为研究工具而非作弊设备；最重要的是让AI与你一起思考，而非替你思考"
+- 五项伦理原则：
+  （1）问责（Accountability）：学生对作品中包含的AI生成结果负责，须对照可靠来源核实AI输出，对错误或遗漏负责
+  （2）透明（Transparency）：学生应准备好披露AI工具使用信息及生成结果的过程，说明成果如何促进学习
+  （3）沟通（Communication）：AI工具的采用须在持份者间清晰传达——师生之间、教师与课程统筹、评估小组、系务会、院务会之间
+  （4）公平可及（Accessibility）：AI工具应以公平方式向所有学生提供
+  （5）数据隐私与保密（Data privacy & confidentiality）：注意数据隐私，勿侵犯他人知识产权
+- 四种使用模式（由教师在课程大纲或评估指引中指定）：从完全禁止到指定工具限定使用（如仅允许Microsoft Copilot用于指定作业、禁用于闭卷课堂测验）、限定用途（语法检查、资料搜索、构思）并要求明确致谢与按APA等规范引用，AI输入与提示词须作为附录提交等梯度安排
+- 评估建议：涉及研究的课程（capstone、毕业论文、研究计划、论文）须同时参照《负责任使用AI进行研究指南》
+- 动态更新：指南将按技术、最佳实践及其他发展定期检讨更新
+
+【文件2：《Use of AI Tools in Teaching, Learning and Assessments – A Guide for Students》（学生版，2025年5月第二版）】
+- 一般原则：除非明确获准，学生应独立完成作业及一切形成性与总结性评估，不使用AI工具或其他形式的未授权协助
+- 严格遵守教师在课程大纲或学习活动/评估指引中就AI工具使用给出的指示或许可
+- 恰当使用包括：优化提示词以获得更成熟的结果，并对照可靠来源交叉核查结果
+- 违规后果：不当或未经授权使用构成学术不诚实，按大学程序处理
+- 定义澄清：区分预测型AI（如VeriGuide）与生成型AI（如ChatGPT）；AI工具范围涵盖大学中央选用（ITSC）、ITSC与单位合作选用、单位/教师/学生自行选用三类
+
+【文件3：《Guidelines on the Responsible Use of AI for Research》（科研版，研究处发布）】
+- 面向研究诚信的AI使用规范，适用于毕业论文、研究计划等涉研究的教学环节，由研究处研究诚信板块维护
+
+【配套安排】
+- AI Hub @ CUHK：集中展示大学中央选用（ITSC提供，如Microsoft Copilot）、合作选用与自选的AI工具，指导用户选择合适技术
+- CLEAR、ITSC与ELITE合办GenAI教育工作坊，培养学生明智且批判地使用AI
+- 校长段崇智（Rocky Tuan）表态：AI素养与创造力、批判性思维等软技能是高等教育核心，学校将利用机器学习与AI研究优势优化教学策略与课程内容
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，中大指南的颗粒度在港校中尤为突出：以"四档使用模式"将AI使用边界菜单化，教师可在课程大纲中明确指定允许的工具（如仅限Microsoft Copilot）、允许的评估场景（如短论文可用、闭卷测验禁用）、允许的用途（语法检查、搜索、构思）及署名引用格式（APA等），并要求学生将AI输入与提示词作为附录提交，披露义务具体可执行。默认立场为"未经许可独立完成"，违规对接既有的学术不诚实处理程序，处罚路径明确；科研场景另有专门指南衔接，版本化管理（2023年3月首版、2025年5月第二版）体现规则的动态显性化。
+在认知协同维度，指南将"沟通"本身列为五项伦理原则之一，要求AI采用决策在师生、课程统筹、评估小组、系院两级教务会之间透明传达；"公平可及"原则回应了数字鸿沟争议；CLEAR、ITSC、ELITE三部门联合开展工作坊，AI Hub集中公示工具清单，校长公开阐述AI素养理念，形成多层次的共识引导与反馈渠道。
+在能力内化维度，中大通过ITSC集中提供受许可的校园AI工具（Microsoft Copilot等）降低违规风险与数据风险；CLEAR主导教师发展与学生素养工作坊；将VeriGuide（查重）与GenAI区分定义，显示对技术谱系的精细理解；评估改革上通过四档模式引导教师重新设计作业与考核（如限定可用环节、要求过程留痕），把能力建设嵌入课程治理而非另行加码。
+校内AI沙盒：是（ITSC中央选用并提供Microsoft Copilot等校园授权AI工具，AI Hub @ CUHK统一管理展示，含与院系合作选用的工具）
+AI检测立场：谨慎限制（明确将VeriGuide等预测型工具与GenAI区分，违规认定依赖披露义务与人工审查，未见强制使用AI检测工具的表述）
+

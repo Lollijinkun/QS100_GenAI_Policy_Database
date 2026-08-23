@@ -1,0 +1,36 @@
+【诺丁汉大学 - UoN】
+QS排名：#97 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023年（Quality Manual 2.2.2节修订，默认禁止立场）；2024/25学年起（转为逐项考核指引模式）
+发布机构：教务部门（Quality Manual / Academic Misconduct Policy主管）、学生学习发展中心（Studying Effectively, Libraries）、各学院
+政策来源：https://www.nottingham.ac.uk/studyingeffectively/ai/ai-assessment.aspx
+https://nottingham.ac.uk/studyingeffectively/ai/ai.aspx
+https://www.nottingham.ac.uk/currentstudents/news/are-you-aware-of-the-consequences-of-using-ai-tools-in-your-work
+https://www.nottingham.ac.uk/currentstudents/news/our-approach-to-ai-in-assessments-is-changing
+官方文件名称：《Quality Manual (Regulation on academic misconduct, 2.2.2)》
+《Using AI in assessment》（Guidance for Students）
+《Using generative AI》《Using AI to support your studies》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Quality Manual》2.2.2节（学术不端条例，核心定性条款）】
+1. "虚假署名"（False Authorship）是剽窃的一种形式，指学生与未经授权或未声明的第三方和/或软件工具合作完成全部或部分考核。
+2. 虚假署名包括提交由未经允许用于该考核的软件所生成和/或改进的作业；明确列举GenAI软件（Copilot、ChatGPT、DeepSeek、BARD、Wordtune、Quillbot、DALL-E、聊天机器人及类似工具）生成文本、图像、数据或其他成果均属此列。
+3. 由GenAI创建或重大修改的内容（无论文本、代码、图像还是视频）不被视为学生本人的成果。
+4. 学术不端的可能后果包括：书面警告、扣分、经济处罚、停学或终止学业、撤销已授予的学位或资格。
+
+【文件2：《Using AI in assessment》等学生指引（2024/25学年起逐项考核模式）】
+1. 政策转型：此前默认"除非另有说明一律禁止"，现改为按每项考核分别给出AI指引——每项作业/考核须在模块手册或考核说明中明确标注AI使用为"必需（essential）/可选（optional）/禁止（prohibited）"三档之一；学生不得自行推定，查不到指引时须询问导师或模块召集人。
+2. 禁止档：凡标注禁止的考核中使用GenAI，按虚假署名（学术不端）处理。
+3. 必需/可选档：此类考核旨在培养AI技能与AI素养（熟悉工具、撰写有效提示词、评估与核查AI产出），学生须按规定方式声明AI使用。
+4. 披露方式（按模块要求）：在作业中整合致谢、附完整AI交互记录附录、提交声明、引用与参考文献；建议学生保存与AI交互的完整记录或聊天日志以备查证；引用格式可参照Cite Them Right与学校引用指南。
+5. 学习支持用途：考核之外用AI辅助学习由学生自行审慎判断，但让AI代做核心学习任务会绕过关键技能的养成；学校提供并推荐以诺丁汉账号登录使用Microsoft Copilot（登录后输入内容不会被用作训练数据，隐私保护最佳）。
+6. 政策制定过程：该逐项考核模式经与各学科学院教职工、学生协商并参考专业机构研究制定。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，诺丁汉的制度设计较为精细：先在《Quality Manual》中以"虚假署名"条款完成法律化定性并明示处罚阶梯，再以"必需/可选/禁止"三档标签把使用边界细化到每一项考核，披露格式（附录、声明、引用、聊天记录）逐项显性化；学生被明确告知"不得推定、逐课核对"，学科差异通过模块手册显性表达。从"默认禁止"到"逐考核授权"的转型使规则颗粒度显著提高，是英国罗素集团中规则化程度较高的样本。
+认知协同方面，政策调整明确说明经与教职工和学生协商形成，并回应了学生"已在用AI、需要更清晰指引"的诉求；学生指引页面用问答体解释"为什么有的考核允许、有的禁止"（考核目的是发展技能而非产出内容），把政策理由透明化；异议渠道明确（向模块召集人反映，但须遵守考核规定）；图书馆学习发展团队提供持续咨询。
+能力内化方面，学校把AI素养直接纳入考核设计目标（必需档考核即为培养AI技能而设），配套Moodle自选模块、Cite Them Right引用工具与图书馆支持；推荐校园账号版Copilot解决隐私与公平获取问题；对残障学生给出AI辅助工具专门建议。教师端则经历"为每项考核撰写AI指引"的适应性培训过程，评估改革以逐考核重构的方式落地。
+校内AI沙盒：是（学校提供并推荐以大学账号登录的Microsoft Copilot，登录后输入不用于训练，隐私保护合规）
+AI检测立场：未明确（检索到的公开指引未阐明对Turnitin AI等检测工具的立场）

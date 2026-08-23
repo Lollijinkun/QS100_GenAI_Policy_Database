@@ -1,0 +1,48 @@
+【慕尼黑工业大学 - Technical University of Munich (TUM)】
+QS排名：#25 | 国家/地区：德国 | 区域：欧洲
+发布日期：2024年5月（《Guidelines for the Use of AI in Science》新闻发布）、2024年底（《TUM AI Strategy》）、2024–2025年（ProLehre"Use AI Wisely"FAQ及图书馆引用教程持续更新）
+发布机构：TUM校领导层（AI战略）、ProLehre教学发展中心、大学图书馆（Universitätsbibliothek）、各院系/教席（考核层面细则）
+政策来源：https://www.prolehre.tum.de/en/prolehre/programs-services/teaching-development/use-ai-wisely/
+https://www.tum.de/en/news-and-events/all-news/press-releases/details/guidelines-for-the-use-of-ai-in-science
+https://mediatum.ub.tum.de/1779153
+https://www.tum.de/en/studies/application/application-info-portal/document-requirements/tum-style-guide
+官方文件名称：《Guidelines for the Use of AI in Science》
+《TUM AI Strategy》
+《Use AI Wisely: Guidance for Students and Faculty》（ProLehre FAQ）
+《ChatGPT zitieren? Copilot, Gemini und Co.》（图书馆引用教程）
+《TUM Guidelines for Dealing with Plagiarism and for the Use of Plagiarism Detection Software》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Use AI Wisely: Guidance for Students and Faculty》（ProLehre FAQ）】
+面向学生：
+1. 学习用途允许：可以深思熟虑、负责任且合法地使用AI辅助学习——如充当苏格拉底式导师提问、解释复杂概念、反思学习日志提问、论证训练（故意生成有缺陷论证供反驳练习）、依据笔记生成备考小测验；但须批判对待结果，AI不能替代学术文献及与师生的讨论。
+2. 课程材料上传限制：讲义、幻灯片、录像、往年试卷属教师或大学的版权财产，未经教师明确许可不得上传至AI工具处理（即使仅为总结、转录、翻译等学习目的）；外部AI服务的数据处理不透明，存在内容被复用或泄露风险；因残障等无障碍需求也建议事先与教师或学业顾问沟通。
+3. 书面作业许可制：论文、报告等书面作业仅在教师或考试/模块规章明确允许时方可使用AI；AI被视为"辅助工具"，其使用必须明确说明；未说明即使用可按§22 APSO等规定认定为学术不端并承担相应后果。
+4. 透明化文档义务：获准使用时通常须透明记录——如在方法部分反思、附上所用提示词、在附录加注；即使获准，学生仍须理解、反思并对内容负责，不得未经审阅提交完全由AI生成的文本。
+5. 数据保护：勿输入敏感数据，建议使用注重隐私的AI工具（见学校推荐工具清单）。
+面向教师：提供如何在课程中决定AI使用范围的指导（按考核类型与学习目标分档设计）。
+
+【文件2：《Guidelines for the Use of AI in Science》（2024年5月23日发布，面向科研人员）】
+1. 科研人员对AI生成内容负全部责任，须核查准确性。
+2. AI使用须透明披露；AI不得列为作者。
+3. 注意数据保护、版权与偏见风险，在同行评审等保密场景中慎用。
+
+【文件3：教席层面实施细则示例（如供应链与价值链管理教席《Guidelines for the Use of AI Tools in Reports, Seminar Papers, and Theses》）】
+1. 允许：语法拼写校对与文风润色、自写文本翻译、研究问题头脑风暴、概念解释、代码补全与报错解释（均须人工核验，AI文本不得原文照搬）。
+2. 禁止：生成论文实质段落、以AI转述替代文献研读、虚构引文/数据/证明/实验、提交未理解的代码或结果、任何未披露的AI使用。
+3. 强制"Declaration of AI Use"：须在作业专设章节声明所用工具、用途及准确性核验方式，并附声明范例。
+4. 违规后果：作业被拒、不及格、上报考试委员会按学术不端处理。
+5. 检测程序：依TUM官方抄袭处理与检测软件指南，作业经匿名化（去除姓名学号）后上传Turnitin（turnitin.tum.de），同时检测抄袭与未恰当披露的AI生成文本，提交即视为同意。
+
+【其他要点】
+- 入学申请文件：明确禁止使用ChatGPT等AI撰写申请材料，学校将进行AI使用检测，发现即以欺诈为由取消申请资格。
+- 图书馆提供AI引用规范视频教程（含"Used Software"声明表格模板）并为教师提供"如何向学生传达获准工具"的指导；TUM持Copilot校园许可。
+- 《TUM AI Strategy》（2024年底）：逐步将AI融入课程体系，培养学生的数据分析、机器学习等AI核心能力，发展智能助教与AI化学习/考核环境，坚持伦理标准、透明、公平与数据保护。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，TUM构建了"校级指南—考试规章—教席细则"三层规则体系：校级《AI科研指南》与AI战略确立透明披露、责任自负的总原则；学习场景通过ProLehre FAQ明确"学习自由、作业许可制"的边界——学习性使用原则上允许，考核性使用须经教师或模块规章明示授权，未授权使用直接锚定§22 APSO学术不端条款，处罚路径（作业被拒、不及格、上报考委会）在教席细则中完全显性化；披露义务细化为方法部分反思、提示词附录、Declaration of AI Use专章等可操作形式；申请材料则一律禁用并辅以检测，属少数刚性禁止场景，规则颗粒度高且层次分明。在认知协同维度，ProLehre以学生/教师双视角FAQ形式主动回应高频困惑，语气建设性而非惩戒性（"有疑必问"），图书馆教程与模板将抽象规则转化为可复用工具；AI战略制定强调伦理、透明与公平的价值观共识；教师端提供"如何向学生传达获准工具"的沟通模板，降低规则传递损耗。在能力内化维度，学校以校园Copilot许可与隐私友好工具推荐提供合规技术底座，图书馆系统性建设AI引用素养课程，AI战略将AI能力培养嵌入专业课程并规划智能助教与自适应考核环境，ProLehre教学发展项目支撑教师重新设计考核。整体呈现德国高校"法理化规则+教学论支持"的严谨治理风格。
+校内AI沙盒：是（持有Microsoft Copilot校园许可，并推荐隐私友好型工具；图书馆提供配套使用指导）
+AI检测立场：鼓励（依TUM官方抄袭检测指南制度化使用Turnitin，含AI生成文本检测；作业匿名化处理，申请材料亦明确进行AI使用检测）

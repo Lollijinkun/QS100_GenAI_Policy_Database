@@ -1,0 +1,39 @@
+【加州理工学院 - Caltech】
+QS排名：#7 | 国家/地区：美国 | 区域：北美
+发布日期：2023年（IMSS《Guidance on the Use of Generative AI and LLM Tools》发布并持续更新）；2023年起（招生AI伦理指南，适用于Fall 2024及其后申请季，现行为Fall 2026版本）
+发布机构：信息管理系统与服务部（IMSS / Caltech IT，联合教学与学习中心CTLO提供配套教学资源）；本科招生教师委员会与研究生委员会（Undergraduate Faculty Admissions and Graduate Studies committees，招生AI政策）
+政策来源：https://imss.caltech.edu/services/ai
+https://admissions22.divisions.caltech.edu/apply/first-year-applicants/supplemental-application-essays/ethical-use-of-ai-guidelines-for-fall-applicants
+官方文件名称：《Guidance on the Use of Generative AI and Large Language Model Tools》（IMSS）
+《Ethical Use of AI: Guidelines for Fall 2026 Applicants》（招生办公室）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidance on the Use of Generative AI and Large Language Model Tools》（IMSS，校级指导）】
+1. 总立场：Caltech支持负责任、审慎地试验与使用GenAI/LLM工具（如ChatGPT、Dall-E、Bard）于科研、教育与行政工作；使用时须遵守一切现行法规与学校政策，包括保护机密、个人、商业信息与知识产权，遵守荣誉准则、课程要求、科研诚信与出版伦理。
+2. 四大指导原则：
+（1）披露（Disclosure）：使用GenAI时始终及时披露或注明所用工具与插件；写作或发表时遵循课程教师或期刊/出版方的具体要求（有的要求列为作者，有的仅要求致谢）；透明披露可减少对信息来源的误解，降低学术不端或剽窃指控风险。
+（2）数据与信息保护：除非所用GenAI应用明确保证数据隔离与保密，向工具上传信息即视为公开披露；不得向公开GenAI工具输入敏感、机密或受限信息，包括但不限于FERPA与HIPAA涵盖数据、知识产权或未发表研究数据、出口管制数据及其他敏感人事、商业、行政数据。
+（3）内容责任：GenAI系统会出错，回答可能不准确、误导甚至完全虚构；依赖或公开发布前必须核查所有AI输出。
+（4）荣誉准则：Caltech荣誉准则延伸至GenAI使用——"Caltech社区任何成员不得占任何其他成员的不正当便宜"（No member of the Caltech community shall take unfair advantage of any other member of the Caltech community）。
+3. 工具使用：校园业务只使用Caltech管理、合同批准或SSO保护的AI工具；Caltech用户可使用受限版Microsoft Copilot（浏览器版，凭Caltech账号登录），这是目前用于机构工作最安全的通用AI工具；Caltech保留禁用或限制Zoom、Microsoft Office等企业软件中AI助手功能的权利。
+4. 动态修订：指南为"当前时刻"而写，将随技术、监管与商业环境演进更新；疑问联系 gen_ai@caltech.edu；教学配套资源由教学与学习中心（CTLO）提供。
+
+【文件2：《Ethical Use of AI: Guidelines for Fall 2026 Applicants》（招生AI政策）】
+1. 适用范围：所有申请者提交补充文书前必须阅读本指南；不遵守可能导致录取被撤销；政策由本科招生教师委员会与研究生委员会共同批准，随技术演进逐年更新。
+2. 不道德使用（禁止）：直接复制粘贴AI生成内容；依赖AI生成内容为文书拟纲或起草；用AI生成内容取代个人独特声音与语气；用AI翻译以其他语言写成的文书。
+3. 道德使用（允许）：用Grammarly、Microsoft Editor等工具检查已完成文书的语法拼写；生成问题或练习帮助启动头脑风暴；用AI研究大学申请流程。
+4. 判断标准：扪心自问"让一位可信赖的成年人做同样的事是否合伦理"——老师可以帮你改语法拼写，但不会替你写草稿供你修改提交。
+5. 衔接在校政策：Caltech师生员工受荣誉准则约束；学生将AI作为学术工具使用的具体政策由各院系和/或各位教师自行决定。
+
+【补充说明：课堂教学政策形态】
+据校报The California Tech（2023年11月）确认：Caltech无全校统一的课堂GenAI综合政策，除IMSS四大原则外，各门课程中AI工具的角色由任课教师决定，部分教师交由学生自行判断；共同底线是荣誉准则。CTLO为教师提供"抗AI作业设计"建议（重原创表达、加入图像视频、联系时事、改用播客/视频/多媒体作业、使用社会性批注工具等）。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：Caltech显性规则集中于两点——IMSS四大原则（披露、数据保护、内容责任、荣誉准则）构成全校适用的底线框架，数据禁区（FERPA/HIPAA/出口管制/未发表研究）列举具体；招生端则少见地显性化：禁止与允许用途以清单呈现，并附"可信赖成年人测试"判断标准与撤销录取的严厉后果。课堂层面则刻意保持非显性统一——无全校综合政策，使用边界交由院系与教师在大纲层面显性化，学科差异完全交由学术单元自主，体现"原则集中、细则分权"的小规模精英院校治理特征。
+认知协同维度：指南明示"为当前时刻而写、将持续演进"，承认政策的过程性；设 gen_ai@caltech.edu 统一咨询入口；校报公开讨论ChatGPT与荣誉准则的张力，将争议摆上台面，鼓励社区思辨"何为原创"；招生环节新增AI使用申报问题（结果在申请季结束后才揭示），以类实验方式收集数据、校准共识。教师端通过CTLO咨询与作业设计建议形成支持性对话而非惩罚性监控。
+能力内化维度：CTLO提供系统的"抗AI作业设计"与AI融入教学资源，帮助教师调整评估方式（多媒体作业、社会性批注、重原创表达）；技术上提供SSO登录的受限版Microsoft Copilot作为校园安全默认工具，并保留禁用办公软件AI助手的管控权；学生AI素养培养依托荣誉准则文化与课程内嵌指导；招生AI伦理指南本身即是面向未来学生的第一堂AI诚信课，将能力要求前置到入学之前。
+校内AI沙盒：是（Caltech向师生提供受限版Microsoft Copilot——凭Caltech账号SSO登录、合同保护、官方推荐的机构工作安全AI工具）
+AI检测立场：未明确

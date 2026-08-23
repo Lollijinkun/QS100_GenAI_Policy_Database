@@ -1,0 +1,43 @@
+【伦敦国王学院 - KCL / King's】
+QS排名：#37 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023年起发布并持续更新（校级GenAI教学评估指南系列）；2025年前后新增博士生专项指南（页面现行有效版本）
+发布机构：King's Academy / 学习与教学战略部门（Learning and Teaching Strategy）；学术政策部门（Academic Policy）；各学部教学委员会
+政策来源：
+https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/macro-level
+https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance
+https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/doctoral-assessment
+官方文件名称：
+《Generative AI: guidance for teaching, assessment and feedback — Macro-level: University-wide principles and policy》
+《Generative AI — Student guidance》
+《Generative AI: Guidance for doctoral students, supervisors and examiners》
+《Academic Misconduct Policy》（配套适用）
+政策模式：混合
+
+—— 完整政策内容 ——
+逐条提炼政策要点（中文）：
+
+【文件1：《Macro-level: University-wide principles and policy》】
+1. 核心立场：学生的文字、观点与判断必须构成总结性评估的实质核心；未经许可将技术/AI生成文本作为自己的成果提交，若带来不当优势或干扰对学生自身理解力的评估，按"第三方介入"或"文本操纵"类别的学术不端处理。
+2. 方法论立场：KCL明确采取"定义可接受/公平使用（acceptable/fair use）"而非列举禁止事项的路径；AI工具基于预测模型生成文本，不是可引用的权威来源，学校不要求学生将GenAI列入参考文献表（如同不引用搜索引擎），但必须明确声明使用。
+3. 声明制度：学生须在提交作业中附加两段式声明之一——(1) 声明本作业无任何部分由AI软件生成，均为本人文字（语法拼写检查软件与此声明相容）；或 (2) 声明本作业部分内容有AI软件贡献，且符合作业说明/指南规定的可接受使用范围与良好学术实践，内容仍属本人文字，并具体注明AI用于构思/结构建议、改写/重述部分文字或生成评估的其他方面。声明在可接受使用范围内不直接影响成绩。
+4. AI检测立场：禁止（AI检测工具不可靠且可能产生误报；KCL已决定不启用Turnitin的AI检测百分比功能；学生绝不应仅凭怀疑被"指控"作弊，疑似个案先经与既有学术不端程序对齐的调查会谈处理。）
+5. 文件性质：该文件为指南（guidance）而非政策（policy），与《Academic Misconduct Policy》不一致时以正式政策为准。
+
+【文件2：《Generative AI — Student guidance》】
+1. 四级使用框架供课程/模块调整：Minimal（自动转录、拼写语法检查等常规工具）；Limited/Selective（明确限定的任务，如构思/头脑风暴、概念核查、结构建议、标题建议、要点概括、示意性图像生成）；Open（无特别限制但须追踪记录关键阶段/工具，可用于苏格拉底式对话辅导、摘要简化综合翻译、多媒体内容生成等）；Embedded（AI使用本身即评估内容，如指定工具达成特定产出、输出比较与批判、代码开发或查错）。
+2. 三条黄金规则：与AI互动学习但绝不将AI生成文本直接复制粘贴进总结性作业（除非明确允许）；不确定时先询问；提交前务必声明AI使用。
+3. 后果：未署名的不当使用构成学术不端，依《Academic Misconduct Policy and Procedure》处理，处罚从正式警告、重新提交作业到停学、开除不等；设学术诚信会谈（Academic Integrity Meeting, AIM）机制。
+
+【文件3：《Generative AI: Guidance for doctoral students, supervisors and examiners》】
+1. 博士生可以在论文写作过程中使用GenAI工具，但超出指南允许范围的使用可能违反《学术不端政策》；使用须声明，学生对论文内容负全部责任；符合指南且适当声明的使用不会受罚。
+2. 师生应熟悉校级GenAI指南及本学科新兴规范（如主要期刊出版政策），使用前讨论潜在问题；某些使用即使被允许也可能使论文在口试中更难辩护。
+3. 考官要求：不得将学生论文任何部分上传至GenAI工具，不得使用外部AI检测软件评估论文；注意偏见风险，不得基于对学生英语水平的假设对GenAI使用作出负面推断；口试仍按现行研究生培养框架执行，考官须确认论文为学生本人的研究叙述。
+4. 研究过程使用：将AI用于数据分析等研究设计环节须在"方法"部分清晰说明，必要时经伦理审查，并遵循研究诚信原则与学科规范。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，KCL的显性化策略独具特色：校级明确拒绝"列举禁令"，转而"定义可接受使用"，配套Minimal/Limited/Open/Embedded四级使用光谱，使每门课程可在统一语汇下标注本课程的允许程度；声明制度高度模板化（两段式声明、三类使用勾选），披露义务具体可操作；违规后果对接《学术不端政策》，从警告到开除梯度明确；博士层面另设专项指南，区分"论文写作"与"研究过程"两类使用并分别立规。
+认知协同方面，指南反复强调"这是指南而非政策"的层级关系及与正式政策的优先级，展现制度自觉；明确禁止教师仅凭怀疑指控学生、不得以AI检测结果作为证据，疑似个案须走调查会谈程序，实质是将程序正义与学生保护写入政策；对考官"不得基于英语能力假设作负面推断"的要求，体现对国际学生公平性的关注；政策文本公开说明其将随反馈与技术发展持续修订。
+能力内化方面，学校通过KCL账户提供Microsoft Copilot，将合规工具接入校园环境；学院层面（如生命科学与医学学部FoLSM）发布教师指南，提供模块手册与作业说明的现成措辞、案例库与"AI韧性评估设计"原则（聚焦高阶思维、过程重于成品、多元评估类型），推动评估改革；学生侧以黄金三规则和声明写作训练其AI素养。三维度上KCL呈现"程序正义优先、正面定义边界、拒斥检测依赖"的鲜明特征。
+校内AI沙盒：是（师生可通过KCL账户使用Microsoft Copilot，学校引导学生使用该校内许可版本）
+AI检测立场：禁止（明确决定不启用Turnitin AI检测功能，认定AI检测工具不可靠、存在误报风险，不得以此指控学生；考官亦不得使用外部AI检测软件评估论文）

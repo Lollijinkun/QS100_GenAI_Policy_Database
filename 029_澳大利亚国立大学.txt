@@ -1,0 +1,44 @@
+【澳大利亚国立大学 - Australian National University (ANU)】
+QS排名：#29 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2021年（《Academic Integrity Rule 2021》）、2023–2025年（教与学中心GenAI指南系列持续更新；2024年1月正式决定不采用Turnitin AI检测模块）
+发布机构：教务长办公室/教与学中心（ANU Centre for Learning and Teaching）、学术诚信办公室（Office of the Registrar）、各学院（如亚太学院CAP发布学院级学生指南）
+政策来源：https://learningandteaching.anu.edu.au/?p=4145
+https://learningandteaching.anu.edu.au/resources/considerations-for-using-ai-in-assessments/
+https://www.anu.edu.au/students/learning-development/academic-integrity/plagiarism/recycling
+https://asiapacific.anu.edu.au/ai-guidelines-cap-students
+官方文件名称：《Policy: Student Academic Integrity》/《Academic Integrity Rule 2021》
+《Considerations for Using AI in Assessments》
+《FAQs about AI》（教与学中心）
+《Guide for Students: Best Practice When Using Generative AI》
+《AI Guidelines for CAP Students》（学院级）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Policy: Student Academic Integrity》及程序（校级规则）】
+1. 学生须确保提交作品真实原创，对他人成果恰当致谢与引用；学生有义务应要求提供学习证据以验证考核作品的真实性，例如展示笔记/草稿/资源材料，或参加口头答辩（viva voce）。
+2. 课程召集人（convener）决定课程中AI使用的允许与禁止边界，并须在考核说明中清晰告知；学生有权知悉每项考核允许的AI使用程度。
+3. 不可接受使用（与其他学术不端重叠界定）：将AI生成内容冒充本人作品；在需要声明时未声明或故意回避声明；未经授权将AI作为第三方完成部分或全部考核（视同合同作弊contract cheating）；通过AI生成内容剽窃学术来源且未恰当转述与引用。
+4. 疑似AI滥用的处理程序与一般学术不端一致，须给予学生回应机会；教师可先与学生谈话并要求提供学习证据。
+
+【文件2：《Considerations for Using AI in Assessments》（面向教师）】
+1. 教师在学科内决定"不允许/允许/整合使用"（unpermitted/permitted/integrated）三种路径，可组合适用，并须提供清晰指导、开放对话与使用示范。
+2. AI检测立场（2024年1月决定）：ANU决定不采用Turnitin AI检测模块（TAID），理由：误判（假阳性/假阴性）风险、AI技术演进快于检测工具、缺乏有效性证据；且学生保留作业知识产权，未经同意将学生作业上传至AI检测平台侵犯隐私与数据安全，构成对学生隐私的 breach，学校明令禁止（包括为批改或反馈目的）。
+3. 替代性核查手段：识别虚构参考文献、通过非计分活动定期检查学习进展、监测LMS学习行为数据；以诚信教育（讨论与示范）和考核设计改良作为诚信保障的主渠道。
+4. 声明模板（通用）："Declaration: I acknowledge the use of [AI工具名及链接]. The prompts I used were [提示词列表]. The output was used and/or adjusted to [用途说明]."——要求列出实际提示词，学院可细化；教师亦须透明披露自身AI使用。
+5. 无障碍考量：许多辅助技术已内置AI功能，禁用AI的考核设计须审查其对依赖辅助技术学生的公平性，避免歧视。
+
+【文件3：《Guide for Students: Best Practice When Using Generative AI》（面向学生）】
+1. "Do"清单：查阅课程材料明确允许边界；获准时可作研究/头脑风暴提示以引向更优文献；使用ANU支持的Copilot Enterprise并以ANU账号登录；核查AI输出准确性；遵循任务指引恰当转述、引用并按GenAI LibGuide规范标注；声明所用工具及其贡献。
+2. "Don't"清单：课程标识或召集人明示禁止时不得使用；不得将AI生成内容当作本人成果；不得以AI文本替代本人的研究与写作；不得不经核实接受AI输出；不得忽略声明；不得输入个人隐私信息或未发表研究。
+3. 学科差异明示：因考核与学科多样性，不同课程规范不同；不确定时询问召集人或预约Academic Skills咨询。
+
+【文件4：《AI Guidelines for CAP Students》（亚太学院，学院级示例）】
+1. 以语言模型原理（"随机鹦鹉"论证）教育学生：GenAI输出看似流畅自信但无意义理解背书，须预期错误与不准确，AI是工具而非学术能力的替代品。
+2. 与教师版指南配套发布，确保师生信息一致；有疑问即联系召集人。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，ANU以2021年《学术诚信规则》为基座，未另立新法而是将GenAI违规映射到既有不端类型（合同作弊、剽窃、冒充），保持规则体系稳定性；边界划定权授予课程召集人并要求其在考核说明中显性告知，学生"知情权—举证义务—声明义务"三位一体；不可接受使用清单逐条对应既有违规类别，viva voce与过程材料核验作为法定验证手段写入程序，学科差异由学院级指南（如CAP）承接细化。在认知协同维度，ANU的教师FAQ与学生指南双轨发布、师生信息共享一致（CAP明确"教师与学生持有同一套信息"），显著降低规则不对称；最具辨识度的是其对AI检测的公开论证式拒绝——2024年1月经慎重评估宣布不采用Turnitin AI检测模块，并将隐私、公平、误判风险的伦理技术论证完整公开，同时禁止未经同意上传学生作业至任何AI平台，将学生知识产权与隐私权置于检测便利之上，形成"程序正义优先"的治理共识；替代路径（诚信对话、过程性评价、考核再设计）同步明示。在能力内化维度，学校以Copilot Enterprise为官方认可工具（保障隐私与可及性），图书馆GenAI LibGuide系统化引用规范，Academic Skills提供一对一咨询，教师端提供考核设计考量与声明模板，CAP指南从模型原理层面开展素养教育。三维协同呈现"权利本位+教育先行"的澳国立治理风格。
+校内AI沙盒：是（官方认可并推广Copilot Enterprise，师生以ANU账号登录，保障隐私与数据安全）
+AI检测立场：禁止（2024年1月起明确不采用Turnitin AI检测模块；禁止未经学生同意将其作业上传至AI检测平台，包括检测与批改用途）

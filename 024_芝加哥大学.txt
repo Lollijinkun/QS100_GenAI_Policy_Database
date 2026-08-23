@@ -1,0 +1,44 @@
+【芝加哥大学 - The University of Chicago】
+QS排名：#24 | 国家/地区：美国 | 区域：北美
+发布日期：2023年（IT Services生成式AI指南、CCTL教学大纲声明指南）、2024–2026年（genai.uchicago.edu专题站及FAQ持续更新，获批工具清单每两月更新）
+发布机构：信息技术服务部（IT Services，由首席信息官CIO与首席信息安全官CISO牵头）、芝加哥教学中心（Chicago Center for Teaching and Learning, CCTL）、大学图书馆
+政策来源：https://its.uchicago.edu/generative-ai-guidance/
+http://genai.uchicago.edu/about/generative-ai-guidance
+https://genai.uchicago.edu/en/resources/students
+https://teaching.uchicago.edu/sites/default/files/2023-09/CCTL_AI%20Syllabus%20Statements.pdf
+https://guides.lib.uchicago.edu/GenAI/using-ai-in-the-classroom
+官方文件名称：《Generative Artificial Intelligence (AI) Guidance》
+《Guidance for Syllabus Statements: AI Tools》（CCTL）
+《UChicago Generative AI Guide for Student Learning》
+《Academic Honesty & Plagiarism》（Student Manual既有政策延伸适用）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative AI Guidance》（IT Services，面向全校师生员工）】
+1. 数据保护红线：未经事先安全与隐私审查，禁止将机密数据用于公开GenAI工具，包括员工个人身份信息、受FERPA保护的学生数据、受HIPAA保护的病患数据及尚未公开的研究数据；提醒NIH等资助方禁止在基金申请评审中使用GenAI分析。
+2. 内容准确性与权属责任：AI可能生成误导性内容、虚构引文，输出亦可能含他人版权材料；使用者须自行核查AI生成内容的准确性与权属。
+3. 学术诚信衔接：AI与学术诚实的交叉问题由CCTL为教师提供指导；学生层面适用《学生手册》既有的学术诚实与抄袭政策，不当归因使用AI内容即构成抄袭。
+4. 采购审查制度：凡处理、分析或传输机密数据的GenAI系统（即使免费）采购前须经安全审查，须提交《Generative AI Tool Review》表单；学校维护经CTO与CISO批准的"获准工具与用例清单"，每两月更新；清单外付费工具走采购流程、免费工具走评估表单。
+5. 科研伦理：涉及人类受试者的研究使用AI工具须告知IRB，IT部门与IRB协同核验工具合规性。
+6. 已审查工具：Zoom AI Companion（会议摘要、智能录制、聊天摘要，医学院等除外）、GitHub Copilot Business（经大学微软合同提供数据保护，按用户收费）。
+
+【文件2：《Guidance for Syllabus Statements》（CCTL，2023年9月，面向教师）】
+为教师提供四档可选的课程大纲AI声明模板，由教师自主选用：
+1. 完全禁止：本课程以任何目的使用AI工具均违反大学学术诚信政策。
+2. 事先许可制：学生仅在获得教师书面许可后方可使用指定AI工具，须先提交书面申请说明使用方式；未经许可使用即违规。
+3. 规范引用制：仅在被明确标识支持学习目标的作业中允许使用，使用任何环节（从头脑风暴到文字编辑）均须按APA格式引用；未恰当引用即违反《学术诚实与抄袭政策》。
+4. 自由使用制：所有作业允许使用AI工具，无需引用。
+CCTL同时提供一对一咨询协助教师制定课程政策。
+
+【文件3：《UChicago Generative AI Guide for Student Learning》及图书馆指南（面向学生）】
+1. 校级层面无统一课堂AI政策，由各教师自定，且可能因课而异；学生应主动询问教师，勿自行假设（"ask instead of assuming"）。
+2. 未经恰当归因使用AI生成内容视为抄袭，按校规可致处罚。
+3. 最佳实践：核查AI引用的所有来源与事实主张（警惕幻觉）；像记录文献来源一样保存AI对话记录；反思每次交互的信息。
+4. 学习性用途示例：语言学习对话练习、写作修改（建议要求AI解释改动原因以改进学习）、通过让AI扮演学生或评估者来自测理解程度、生成概念示例深化理解。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，芝加哥大学呈现"行政数据管控强、课堂教学放权"的双轨特征：对数据安全、采购合规的规则极为刚性（机密数据禁用公开工具、工具须逐一审查、获准清单每两月更新），而对课堂AI使用则明确不设校级统一规定，通过CCTL四档大纲模板将边界划定权显性授予教师，并要求教师将所选规则书面明示于大纲；违规认定锚定既有抄袭政策，"未经归因使用即抄袭"的表述提供了清晰底线，但处罚细则依赖个案处理，学科差异完全交由课程层面消化。在认知协同维度，学校设立genai.uchicago.edu专题门户整合指南、FAQ、学生与教师分角色资源，透明度较高；FAQ详尽解释审查流程与决策主体（CTO/CISO），并明确"有疑即问"的沟通文化；CCTL提供一对一咨询、工作坊、读书会及年度教学社群等对话渠道；图书馆指南直接教学生"询问而非假设"，促进师生前置沟通。在能力内化维度，CCTL的教学社群与咨询、学术技术解决方案团队、数字学术中心共同支撑教师将AI纳入课程设计；学生端有专门学习指南与培训页面（在线课程与文章）；学校推出自研校园AI平台PhoenixAI并持续扩展现有企业工具（Zoom AI Companion、GitHub Copilot Business），以可控环境降低合规风险。整体呈现研究型大学"底线管控+学术自治"的典型美式治理样态。
+校内AI沙盒：是（自研校园AI平台PhoenixAI，另提供经审查的Zoom AI Companion、GitHub Copilot Business等企业级工具）
+AI检测立场：未明确（校级指南未对Turnitin AI等检测工具作统一规定，课堂疑似违规由教师依学术诚信政策个案处理）

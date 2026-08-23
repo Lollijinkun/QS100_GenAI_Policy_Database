@@ -1,0 +1,47 @@
+【纽约大学 - NYU】
+QS排名：#58 | 国家/地区：美国 | 区域：北美
+发布日期：2023年–2026年（教务长办公室教学FAQ自2023年起持续更新；私有GenAI试点2024年起运行；Wagner学院2025年9月发布学术诚信与AI视频指引）
+发布机构：教务长办公室（Office of the Provost）、NYU IT、各学院学术事务部门（如Wagner研究生院）、NYU图书馆
+政策来源：https://www.nyu.edu/faculty/teaching-and-learning-resources/teaching-with-generative-tools/frequently-asked-questions.html
+https://guides.nyu.edu/c.php?g=1307730&p=9624166
+https://www.nyu.edu/life/information-technology/artificial-intelligence-at-nyu/private-ai-generative-pilot.html
+官方文件名称：《Frequently Asked Questions About Teaching and AI》（Office of the Provost）
+《Student Learning with Generative AI》（Office of the Provost）
+《Generative AI and Large Language Models (LLMs): Using Generative AI》（NYU Libraries）
+《Private Generative AI Pilot》（NYU IT）
+《Academic Integrity for Students at NYU》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Frequently Asked Questions About Teaching and AI》（教务长办公室）】
+1. 学生课程作业AI政策的核心立场：GenAI在学术环境中用途广泛且新颖，全校层面唯一的统一限制是"不得在未说明的情况下将AI产出据为己有"；除此之外，绝大多数政策由学院或任课教师制定，学生须查询所在学院或系所的本地政策。简言之——"教师批准即可用"。
+2. 教师沟通要求：教师应向学生清晰传达其AI使用偏好与政策。
+3. 教师使用AI的建议与数据使用建议：FAQ设专门条目回应教师使用AI的推荐做法与数据注意事项。
+4. 学习损失风险：FAQ明确指出GenAI的机会在于学生用其探索想法、检验知识，威胁在于学生借此逃避学习所需的努力。
+5. 作弊认定与应对：未经批准的AI使用构成作弊；FAQ指导教师如何应对疑似AI作弊个案。
+6. AI检测立场：禁止（FAQ明确解释"NYU为何不许可AI检测器"（Why doesn't NYU license an AI detector?）——学校层面不采购、不背书任何AI检测工具。）
+
+【文件2：《Generative AI and LLMs: Using Generative AI》（NYU图书馆研究指南）】
+1. 学术诚信界定：经教师批准在课程作业中使用GenAI不构成作弊；未经批准的使用可能违反NYU学术诚信政策——该政策将作弊定义为"以多种不诚实手段使评核者误信其学科掌握程度"，包括提交由他人（全部或实质性）创作而冒充本人作品的作业、考试中使用未经授权的材料等；违反学生所属学院、系、部门的学术政策同样构成违规。
+2. 师生澄清义务：学生与教师应就具体课程与作业中AI工具的使用程度进行澄清。
+3. AI检测与Turnitin：TurnItIn的AI写作检测功能已在相似度报告中禁用；AI写作检测工具不可靠，对其使用持告诫态度。
+4. 评估AI生成文本的方法：追问AI工具的信息来源、所引作者与文献是否可辨识、哪些材料未被引用、引用是否真实准确、输出是否抄袭他人文本、信息可否验证、所据信息是否经同行评审。
+5. NYU GenAI服务说明：介绍学校提供的Gemini、NotebookLM与Microsoft 365 Copilot的机构实例及使用方式。
+
+【文件3：《Private Generative AI Pilot》（NYU IT私有GenAI试点）】
+1. 服务内容：NYU IT与教务长办公室及NYU Langone合作，为校内成员提供OpenAI ChatGPT的私有实例——由NYU作为内部、安全、受管服务运行；适用于研究、教学或行政活动。
+2. 申请资格：研究人员、教师、行政人员可申请；学生须由全职教师或行政人员担保，兼职教师须由系担保；滚动审批，项目参与者五个工作日内获回复，可能须签署数据使用协议。
+3. 数据规则：非敏感用途应使用公共工具（但不得向免费或个人付费门户提供个人/身份信息）；私有实例信息受NYU数据隐私政策管辖。
+4. 合规红线：不得用任何GenAI生成临床、学生、教职员工的档案材料（如田野笔记、具名信件）；不得处理受保护健康信息（即使去标识化）或其他法定受保护信息；不得用于临床或人体受试者研究数据；不得向GenAI披露机密商业信息；不得用GenAI录制或上传内部会议等非公开活动录音（如Zoom AI目前不推荐）；不得依赖GenAI结果——用户须独立核验任何与学术或行政工作相关的AI内容。
+5. 支持渠道：genai-support@nyu.edu。
+
+【文件4：学院层面执行示例（Wagner研究生院，2025年9月）】
+1. 教师应选择教务长办公室提供的标准教学大纲政策选项之一（三种课程政策选项：整合、避免、禁止），并向学生清晰传达。
+2. 学院领导层以短视频形式发布《维护学术诚信》《引导学生AI使用》指引（2025年9月4日），明确教师设定期望与处理不当行为的责任。
+3. 咨询渠道：学术服务助理院长与学术事务副院长直接接受AI与学术诚信问题咨询。
+
+——————
+描述：在规则显性化维度，NYU采取典型的美式去中心化模式：全校仅确立一条底线规则——未说明使用AI产出即违反学术诚信（挂靠既有作弊定义中"提交他人创作冒充本人作品"条款），其余规则制定权下放至学院与教师；教务长办公室提供三档标准教学大纲政策选项（整合/避免/禁止）供教师选择，使课程层面的显性化有章可循；私有AI试点则以负面清单明确数据禁区，规则颗粒度粗细结合。在认知协同维度，NYU的透明度建设突出：FAQ公开解释"为何不许可AI检测器"这一争议性决策，将政策理由置于社区讨论之下；教务长办公室持续组织全校AI对话、2025年1月举办"Learning to Teach with GenAI"会议；学院领导以视频形式直面师生说明期望；设genai-support邮箱与院长级咨询渠道，争议处理机制明确。在能力内化维度，NYU的"工具+资源"体系完整：向师生提供Gemini、NotebookLM、Copilot机构版及私有ChatGPT试点，形成分层工具矩阵（公共用途/机构用途/敏感项目）；"Student Learning with Generative AI"资源面向学生，"Teaching with Generative Tools"与Brightspace入门课程面向教师；图书馆指南训练学生评估AI文本的批判性方法（来源、引用真实性、可验证性），将AI素养嵌入信息素养教育；明确禁用Turnitin AI检测并说明理由，引导教师以评核设计而非监控技术维护诚信。
+校内AI沙盒：是（提供Google Gemini、NotebookLM、Microsoft Copilot机构版；并通过Private Generative AI Pilot提供校内私有OpenAI ChatGPT实例，供研究、教学与行政使用）
+AI检测立场：谨慎限制（明确不许可任何AI检测器，TurnItIn AI写作检测已在NYU禁用；认定检测工具不可靠，主张以课程政策沟通与评核设计应对）

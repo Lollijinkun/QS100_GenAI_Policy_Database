@@ -1,0 +1,44 @@
+【普林斯顿大学 - Princeton University】
+QS排名：#27 | 国家/地区：美国 | 区域：北美
+发布日期：2023年1月（本科学院院长与研究生院院长联合指南邮件）、2023年8月（教务长工作组澄清备忘录）、2024年（现行GenAI政策正式纳入《Rights, Rules, Responsibilities》学术规章2.4.7节，2025年仍在讨论第二次更新）
+发布机构：本科学院院长办公室（Dean of the College）、研究生院（Graduate School）、McGraw教学中心（McGraw Center for Teaching and Learning）、学术诚信网站（Scholarly Integrity）
+政策来源：https://scholarlyintegrity.princeton.edu/students/disclosing-generative-ai-use
+https://mcgraw.princeton.edu/guidance-aichatgpt
+https://paw.princeton.edu/article/generative-ai-advances-princeton-tries-keep-policies-updated
+官方文件名称：《Rights, Rules, Responsibilities》§2.4 Academic Regulations（含§2.4.7 Generative AI条款）
+《Guidance on AI/ChatGPT》（McGraw Center）
+《Disclosing Generative AI Use》（Scholarly Integrity网站学生指引）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Rights, Rules, Responsibilities》§2.4.7及校级政策（2024年正式采纳）】
+1. 三项核心规则：
+- 学生不得提交AI生成内容以完成学业要求，不得将AI生成或衍生的内容当作自己的成果；
+- 教师有权自主决定本课程的GenAI政策（可完全禁止、有限允许或作为课程主题广泛实验）；
+- 凡以获准方式使用GenAI，学生必须披露（disclose）其使用。
+2. 违规界定：在任何学业提交作品中不当使用GenAI结果——直接复制输出、冒充本人成果、超出教师规定参数、未披露使用——均构成学术诚信违规；既有的学术诚信期望不因GenAI出现而改变（如不得借助"外部辅导"，无论该辅导是否AI）。
+3. 披露而非引用：依据§2.4.7，GenAI不是"来源"（source），因其输出非人所产生；获准使用（如头脑风暴、列提纲）时须"披露"而非引用/致谢；即使在允许使用的课程中，未披露同样构成学术诚信违规；改述、改写、编辑类使用也须披露。
+4. 学生责任：主动了解并遵守课程与院系的GenAI政策是学生的首要责任。
+
+【文件2：《Disclosing Generative AI Use》（Scholarly Integrity网站）】
+1. 官方披露模板："This document was created with assistance from AI tools. Specifically, I used [AI工具] for [用途：头脑风暴/列提纲/生成某页文本/修改校对/格式化引文等]. I have reviewed and edited this work and have retained records of my generative AI use..."——要求声明工具、用途、已审校并保留使用记录。
+2. 学科差异提示：不同领域披露/引用规范不同（如MLA要求提供类似文献的完整信息及AI对话URL），图书馆提供专门披露指南。
+3. 职业能力衔接：在校适应多样化AI政策是为职业世界差异化规范做准备。
+
+【文件3：《Guidance on AI/ChatGPT》（McGraw Center，面向教师）】
+1. 鼓励教师在大纲、Canvas及课堂上明确写明AI政策，提供大纲声明模板（如"未经教师事先许可不得使用ChatGPT等AI写作软件，未经许可使用将危及学术诚信"）。
+2. 政策制定建议：对照课程学习目标与学科需求（AI是否有助于达成教学目标、是否为学生未来职业技能）；权衡AI对学习的促进与削弱（独立思考与批判性思维）。
+3. 检测工具立场：McGraw中心不支持任何声称能防止或检测GenAI使用的技术方案，认为其可靠性证据不足且可能存在偏见；建议以明确政策+师生对话维护学术诚信。
+4. 对话指引：建议教师向学生解释政策理由、给出可接受/不可接受使用的具体示例、明确披露形式要求（是否需提交提示词或完整输出）、教师自身透明示范，并在学期中持续提醒。
+5. 教学创新示例：让学生对比自写草稿与ChatGPT草稿并讨论优劣；将AI内容纳入修改时给予恰当引用指导；AI不得列为学术作品合作者。
+
+【实施与动态】
+- 2023年起新生入学教育加入GenAI案例研讨，三年级设学术诚信单元；McGraw开设系列教师工作坊。
+- 2023-24学年42起学术违规中10起涉及GenAI不当使用（多为带回家的作业）；多数教师已将take-home考核改为现场考核。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，普林斯顿采取"校级底线+教师裁量"结构：2024年将GenAI条款正式写入校规RRR §2.4.7，明确三条不可让渡底线——不得提交AI生成内容充抵学业要求、教师拥有课程政策自主权、获准使用必须披露；"披露而非引用"的规则设计基于"AI非来源"的法理界定，逻辑自洽且具辨识度；违规情形（直接复制、冒充、超参数、未披露）逐一列举，与既有学术诚信框架无缝衔接，但具体边界高度依赖教师在大纲中的明示，校级层面规则颗粒度相对粗疏，学科差异完全由课程消化，部分学生反映政策"不够清晰"。在认知协同维度，政策形成过程体现协商治理：2023年暑期由院长召集跨部门工作组向全校师生发布澄清备忘录，并持续开展政策更新讨论；Scholarly Integrity网站提供标准化披露模板降低执行摩擦；McGraw中心明确反对AI检测工具（证据不足且可能有偏见），主张以"明确政策+持续对话"替代技术威慑，要求教师解释政策理由、示范透明使用；校内媒体（PAW）公开报道违规数据与师生争议，政策透明度高。在能力内化维度，新生教育嵌入AI案例研讨、三年级设学术诚信单元实现纵向素养课程化；McGraw工作坊为教师提供"安全试错空间"实测生成文本/图像/代码工具；教师普遍主动重构考核（take-home转现场）体现评估改革的自下而上发生。整体呈现常春藤"信任文化+荣誉准则"传统的适应性治理样态。
+校内AI沙盒：否（未检索到学校统一提供的自研或采购校园AI工具平台；AI工具使用由课程层面依政策自行决定）
+AI检测立场：谨慎限制（McGraw教学中心明确不支持任何AI检测/防范技术工具，主张以政策明示与师生对话维护诚信）

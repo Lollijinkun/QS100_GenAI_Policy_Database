@@ -1,0 +1,38 @@
+【利兹大学 - Leeds】
+QS排名：#77 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024年1月（学生版GenAI指南向学生发布，第二学期起全面生效）；2025年12月（指南更新至v1.2）；2025–2026学年（《学术诚信与协助政策》）
+发布机构：主管学生教育副校长办公室（DVC Student Education）、学生教育AI工作组（WAISE）、教务处（Secretariat）
+政策来源：https://generative-ai.leeds.ac.uk/wp-content/uploads/sites/134/2023/12/UoL-GenAI-guidance-for-taught-students.pdf
+https://forstaff.leeds.ac.uk/news/article/8356/generative-ai-guidance-for-taught-students-published
+https://secretariat.leeds.ac.uk/home/academic-regulations-and-taught-student-policies-and-procedures/academic-integrity-and-assistance-policy/
+https://secretariat.leeds.ac.uk/policies-procedures-and-codes-of-practice/guidance-to-staff-on-the-use-of-artificial-intelligence/
+https://library.leeds.ac.uk/info/1401/academic_skills/46/academic_integrity_and_plagiarism/3
+官方文件名称：《Generative AI Guidance for Taught Students》（v1.2）
+《Academic Integrity and Assistance Policy》
+《Guidance to Staff on the Use of Artificial Intelligence》
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《Generative AI Guidance for Taught Students》（授课型学生GenAI指南，v1.2，2025年12月更新）】
+1. 总原则：可以用GenAI辅助学习，但不得用AI生成或伪造作品；违反考核指南使用AI将损害学习并构成学术不端。
+2. 三级"红绿灯"分类：RED类（禁止AI，多为有监考考核，如闭卷考试、课堂测验、口试、部分实验与实操、讨论式考核）；AMBER类（允许AI担任辅助角色，范围由模块教师与考核说明指定，如数据分析、模式识别、生成见解）；GREEN类（AI可深度参与考核过程）。
+3. 全体学生须在Minerva平台完成必修的"Gen AI at Leeds"培训课程与测试，未完成将收到提醒。
+4. 使用AI时须保存AI工具生成的输出副本，在考核或学术不端程序中可能被要求提供。
+5. 披露要求：须在学术论文"致谢"部分记录AI辅助情况，明确说明用了什么工具、如何使用；未恰当声明AI使用构成学术不端。
+6. 数据安全：全校师生处理学业工作应使用大学企业许可提供的Microsoft Copilot，以降低数据保护与隐私风险。
+7. 指南每六个月审查更新一次；由WAISE工作组联合教师、专业服务职员与学生代表共同制定；设AI@leeds.ac.uk反馈邮箱。
+
+【文件2：《Academic Integrity and Assistance Policy》（学术诚信与协助政策）】
+8. 以"协助通常允许"为前提：同伴协助、亲友非正式协助、技术工具（含GenAI与翻译工具）可用于准备考核，但仅起支持作用，不得替代学生本人的学习、理解与技能；限制条件由考核说明（assessment brief）明确列出。
+9. 禁止使用付费服务（代写等）；学生须负责起草与修改全过程，可能被要求证明作者身份；须引用所有外部来源并声明所获协助；残疾学生经残疾服务部门推荐可使用付费服务与辅助技术。
+10. 提供强制AI课程与培训支持学生负责任地使用GenAI；Turnitin教程说明学生为何不应使用AI检测或查重网站自查。
+
+【文件3：《Guidance to Staff on the Use of Artificial Intelligence》（教师AI使用指南）】
+11. 一切AI输出必须独立核实真实性（AI"事实"看似可信但可能毫无根据）；用户数据与提示词可能被商业供应商记录。
+12. 明确禁止教师使用在线AI检测工具：准确率不足以为据、提交作业可能构成数据安全泄露、被检文档会成为其他AI工具的训练数据；怀疑AI滥用应走正式学术不端程序。
+13. 处罚：学生AI滥用可致作业全部分数取消乃至开除学籍；教师滥用可面临纪律程序与职业影响。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：规则显性化方面，利兹的"红绿灯"三级分类把AI使用边界直接嵌入每项考核设计，RED-AMBER-GREEN从禁用、辅助到深度参与梯度分明，考核说明承担限制条件的法定告知功能；披露义务具体（致谢部分声明+保存AI输出备查），处罚明确（失分直至开除），学科差异通过模块教师指定类别实现，显性化程度高。认知协同方面，指南由WAISE工作组联合教师、专业服务职员与学生代表共同制定，每六个月迭代更新，设有专门反馈邮箱，副校长以公开信形式推动全校共识；"协助通常允许"的政策前提体现了与学生信任共建的立场，争议经由正式学术不端程序处理，学生会咨询团队提供支持。能力内化方面，全体学生须在Minerva完成必修GenAI培训与测试，学校提供企业版Microsoft Copilot作为安全工具底座，图书馆与学习发展团队提供学术与数字素养支持；教师侧有AI输出核实义务、检测工具禁用指引与教学支持安排，评估改革通过三级分类的课程设计机制落地，形成"培训—工具—设计"三位一体的能力建设路径。
+校内AI沙盒：是
+AI检测立场：禁止

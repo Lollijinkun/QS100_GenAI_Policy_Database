@@ -1,0 +1,49 @@
+【德克萨斯大学奥斯汀分校 - UT Austin】
+QS排名：#72 | 国家/地区：美国 | 区域：北美
+发布日期：2023年（《Acceptable Use of ChatGPT and Similar AI Tools》于2023年11月更新；课程AI政策声明自此成为大纲必备项）；2024–2026年持续实施（教务长办公室大纲指南现行版本）
+发布机构：教务长办公室（Office of the Executive Vice President and Provost，学术事务）/ 信息安全办公室（Information Security Office）/ 学生行为与学术诚信办公室（Student Conduct and Academic Integrity）/ 教学创新中心（CTL）与学术技术办公室
+政策来源：
+https://provost.utexas.edu/the-office/academic-affairs/your-syllabus-at-ut-austin/
+https://fisd.utexas.edu/generative-ai-teaching-and-learning-policies
+https://fisd.utexas.edu/teaching-faqs-ut-instructors
+https://innovate.it.utexas.edu/using-ai-responsibly/
+官方文件名称：
+《Course Artificial Intelligence Policy》（课程AI政策大纲声明，必修项）
+《Acceptable Use of ChatGPT and Similar AI Tools》（信息安全办公室）
+《Generative AI in Teaching and Learning: Policies》（教师政策指引）
+《Texas Statement on Academic Integrity》
+政策模式：混合（校级不设统一许可规则：教师在三档——允许/部分允许/禁止——中选定并写入大纲；未授权使用或未按披露政策使用即构成学术不端）
+
+—— 完整政策内容 ——
+
+【文件1：《Course Artificial Intelligence Policy》（教务长办公室大纲要求）】
+1. 强制大纲声明：教师有权在其课程中允许、部分允许或禁止使用GenAI；所有课程在教学大纲发布时必须包含课程AI政策；政策须包含大学统一的"课程AI政策大纲声明"（Course AI Policy Syllabus Statement），并明确指定本课程AI为①允许、②禁止或③部分允许，同时描述所选档次下的关键使用条件。
+2. 披露要求：若教师允许或部分允许使用AI，还须就何为允许、何为不允许及期望学生如何披露使用提供书面说明（披露政策为强制配套）。
+3. 统一声明要点：依据大学《Institutional Rules on Student Services and Activities》第11章，学生须始终维护学术诚信与荣誉准则；全体大学成员对其学术工作中的任何产出完全负责；须遵循《Texas Statement on Academic Integrity》并避免信息安全办公室《Acceptable Use of Generative AI Tools》中列明的禁用行为。
+4. 三档示例措辞：
+   - 允许档：学生可为本课程学术工作使用GenAI，条件是①负责任使用、②审慎甄别并对AI输出进行有意义的人工审查、③按本大纲披露政策适当披露；即便允许，未遵守披露政策也可构成学术不端，移交教务长学生办公室下属Student Conduct and Academic Integrity处理；
+   - 部分允许档：在上述同样条件下有限度允许，教师将书面告知哪些作业的哪些环节可用AI及使用方式，学生也可就任何作业事先申请批准；未授权使用或未按披露政策披露可构成学术不端；
+   - 禁止档：严格禁止——不得使用AI生成想法、拟定思路、回答问题、解决问题或以任何GenAI工具创造任何产品或输出；所有作业须完全独立完成（允许的小组作业除外）；违规可构成学术不端并移交处理。
+
+【文件2：《Acceptable Use of ChatGPT and Similar AI Tools》（信息安全办公室）】
+1. 禁止使用ChatGPT或类似AI工具生成被视为"非公开"的输出，包括但不限于：专有或未发表的研究；法律分析或建议；招聘、人事或纪律决策；以教师不允许的方式完成学术作业；创建非公开教学材料（不得用GenAI生成属于教师知识产权的材料）；评分（GenAI不得用于直接评估学生作业质量，尤其是直接影响课程或作业成绩的情形）。
+2. 负责任使用边界：不得将AI用于蓄意虚假信息与欺骗、侵犯他人隐私（非法追踪监控识别）、未经同意描绘他人声音或肖像、伤害未成年人、骚扰伤害个人或群体、蓄意绕过安全过滤机制、在无人工授权下执行武器致命功能等。
+3. 数据合规：所有AI使用须遵循《Acceptable Use of AI Tools》指南与UT数据分类标准；机密或专有信息（如学生记录、内部战略）不得输入免费或非UT管理的AI工具，UT批准的工具（如UT管理的Copilot）方可用于此类信息。
+
+【文件3：《Generative AI in Teaching and Learning: Policies》（面向教师的政策汇编，2023年11月更新）】
+1. 学术诚信衔接：以学生课程教师不可接受的方式使用GenAI工具生成作业答案，可被大学认定为学术不端；强烈建议教师在作业说明中写明个人期望（小组作业边界、授权资源、引用要求等）——清晰详细的期望既降低违规可能性，也有助于学生行为团队对未遵守者追责。
+2. 教学/课程要求：教师如拟将GenAI工具作为"课程材料"使用（尤其涉及学生费用时），须明确表明意图并审慎权衡成本收益；课程材料申报须遵守州立法与教材报告要求。
+3. 技术与数据政策：重申信息安全办公室对GenAI工具的可接受使用界定（同上）；并建议教师研读美国教育技术办公室报告《AI与教学学习的未来》（2023），思考教育体系中人类能动性与自动化的平衡。
+
+【文件4：《Teaching FAQs for UT Instructors》（教师问答）】
+1. 学生在UT课程中能否使用GenAI？"由每门课的教师裁量"；学生行为与学术诚信办公室和学术技术办公室建议在课程中写入AI声明，并提供三档许可度措辞模板（严格禁止/有限允许/允许），教师可按需裁剪。
+2. 有限允许档模板要点：学生将被告知哪些作业可用AI及如何可用，也可就任何作业事先申请批准；GenAI须谨慎使用并适当引用，未授权使用或未按引用政策引用（即便在允许情形下）可构成违反UT Austin机构规则，移交学生行为部门处理。
+3. 配套资源：CTL《5 Things to Know about ChatGPT》速览、《Generative AI for Teaching and Learning》指南（AI工具、面向AI的课程设计、AI视角下的评估设计）；学术技术办公室的负责任采用指南。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度上，UT Austin的制度特色是"强制披露载体+裁量内容"：学校不统一规定允许与否，但强制每门课程大纲必须包含AI政策声明、必须从三档中明示选择并描述条件，允许档还必须配套书面披露政策，从而在结构上保证了100%课程的规则可见性；校级底线由信息安全办公室划定（不得用AI生成非公开研究、人事决策、未授权作业、非公开教材、评分），违规出口统一指向Student Conduct and Academic Integrity；责任原则表述为"全体成员对其产出100%负责"。学科差异通过教师裁量自然实现，但依赖教师个体的规则意识，显性化程度在校级层面弱于"默认禁止"型大学。
+认知协同维度上，学校以统一措辞模板降低教师政策制定成本、以FAQ直面"学生能否用AI"这一核心困惑；声明文本内置教育性表述（"AI工具的创造是令人兴奋的创新……鼓励负责任地接触AI并理解其局限"），将合规要求包装为共识引导；教学FAQ、CTL指南、学术技术办公室指引多入口互链，且预留学生"事先申请批准"的协商通道，体现规则可谈、须明示的协商文化。
+能力内化维度上，教师侧有CTL的ChatGPT速览、AI课程设计与评估设计指南及学术技术办公室的负责任采用框架；学生侧主要通过课程内指引落实素养培养；技术支持层面区分UT管理工具（UT-managed Copilot可处理机密信息）与公共工具，并与数据分类标准联动，隐私治理较成熟；评估改革方面，政策明确禁止以GenAI直接给学生作业评分，从制度上守住人的评价责任，同时鼓励教师重新思考评估设计以应对AI环境。
+校内AI沙盒：是（UT管理的Copilot等UT批准工具，可处理机密或专有信息）
+AI检测立场：未明确

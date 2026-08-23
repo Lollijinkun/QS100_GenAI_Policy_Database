@@ -1,0 +1,42 @@
+【布朗大学 - Brown University】
+QS排名：#66 | 国家/地区：美国 | 区域：北美
+发布日期：2023年（教务长公告"Potential impact of AI on our academic mission"）；2025年10月（GAITL委员会社区反馈问卷）；2025–2026年（GAITL委员会最终报告）；传播部门AI指南另发
+发布机构：教务长办公室（Office of the Provost）/ 教学与学习谢里登中心（Sheridan Center for Teaching and Learning）/ 教学中的生成式AI委员会（GAITL Committee）/ 图书馆 / 信息技术办公室（OIT）/ 研究副校长办公室（OVPR）
+政策来源：https://today.brown.edu/announcements/163242
+https://provost.brown.edu/sites/default/files/GAITL_Committee_Report_FNL.pdf
+https://www.brown.edu/university-communications/ai-guidelines
+https://dld.brown.edu/a/1761126-overview-learning-technologies-and-academic-integrity
+官方文件名称：《Potential impact of AI on our academic mission》（教务长公告）
+《Generative AI in Teaching and Learning (GAITL) Committee Final Report and Recommendations》
+《AI Guidelines for Brown Communicators》
+《Overview: Learning Technologies and Academic Integrity》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Potential impact of AI on our academic mission》（教务长Frank J. Doyle公告）】
+1. 教师自主原则：教师对AI的实践各不相同，任课教师可自行决定是否允许及在何种程度上允许AI工具；学校不开具统一的具体AI政策（"the University is not prescribing specific AI policies"），但教师必须在课程中清楚、无歧义地说明允许与禁止事项；Sheridan中心提供教学大纲范例措辞与课堂整合建议。
+2. 学术诚信：未经批准使用AI完成作业属于学术不端，适用《Brown学术准则》（Academic Code）及其研究生版；学生提交的作业署名即视为保证成果出自本人思考与表述，获得非本人成果学分即违反学术准则。
+3. 引用与署名：在课程作业、学术工作或发表写作中使用生成式AI，须按图书馆指南（含三大引文体例）恰当致谢与引用AI输出。
+4. 信息保护：OIT发布指南，提醒勿向AI服务暴露重要或敏感数据。
+5. 科研环节：OIT计算与可视化中心发布《生成式AI作为科研工具参考指南》（附术语表）；OVPR发布《研究者初步指南》，提示生成式AI与知识产权、公开披露、可专利性的交叉问题。
+6. 社区对话：数据科学研究所（DSI）与教务长办公室合作举办"AI与数据驱动社会"月度全校对话；图书馆每周举办AI主题讨论与工作组。
+
+【文件2：《GAITL委员会最终报告与建议》】
+1. 价值立场：秉承开放课程（Open Curriculum）精神，学生是自己教育的最佳设计者，应在可能范围内拥有包括GenAI使用决定在内的自由；教师拥有学科专长，应对其课程、指导中的GenAI使用保有重要裁量权；尊重社区成员对GenAI的不同观点。
+2. 诚信底线：GenAI被不当用于代学生完成练习时，会损害学术诚信、威胁学校使命；学术评估的有效性必须受到保护，教师应审视评估程序、避免使"未经授权的帮助"易于发生。
+3. 制定过程：委员会分五个工作组开展调研，包括对Ivy Plus/Public Ivy院校（哥伦比亚、康奈尔、达特茅斯、杜克、哈佛、西北、普林斯顿、斯坦福、UCSF、密歇根、宾大、耶鲁）50余份政策文件的同行基准分析，并于2025年10月通过GAITL社区反馈问卷收集师生意见（师生最关注学术诚信与GenAI回避式使用对认知发展的负面影响）。
+
+【文件3：《AI Guidelines for Brown Communicators》（行政传播领域）】
+1. 传播工作中AI为可选增强工具；体现Brown专业权威的内容须由人原创；危机时刻须以人本声音回应；禁止向AI工具输入专有信息；纯AI生成内容不得标Brown版权；AI生成内容须经人工核查准确性；AI使用须按情形披露引用。
+2. 该文件声明不是政策文件，校级AI政策领导由新设的AI副教务长（Associate Provost of Artificial Intelligence）统筹。
+
+【文件4：《学习技术与学术诚信概览》】
+1. Brown授权Turnitin供教师筛查学生提交物与既有文字的匹配及潜在AI生成文本；明确提示Turnitin无法确定性识别抄袭或AI写作，高匹配结果须谨慎解读；鼓励教师在课程早期与学生讨论并设定对Turnitin与AI工具的预期；建议学生提交前用Draft Coach自查。
+2. Canvas数据不得作为不端行为的确凿证据；Gradescope等工具相关疑虑对接各学院学术准则负责人。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，Brown刻意选择"校级原则+教师裁量"模式：校级不明文规定统一允许或禁止，而是显性化两条底线——未经批准使用AI完成作业违反《学术准则》、使用AI须恰当引用披露；具体使用边界由教师在课程大纲中"清楚无歧义"地设定，学科差异因此制度化。科研与行政传播领域则分别由OVPR指南与传播AI指南补充规则，形成分领域的规则拼图。在认知协同维度，Brown表现突出：专设GAITL委员会开展系统的同行基准研究（分析12所Ivy Plus院校50余份文件）、2025年10月面向全校发放社区反馈问卷，最终报告公开透明；教务长公告配套DSI月度全校对话与图书馆每周讨论组，形成常态化的师生对话与争议协商渠道；设AI副教务长统筹政策演进。在能力内化维度，Sheridan中心提供大纲范例与教学整合培训，图书馆发布AI引用指南与素养活动，OIT发布数据保护与科研工具指南并推荐学生用Draft Coach自查，但对教师评估改革的支持主要体现为"审视评估程序"的倡导而非强制措施。
+校内AI沙盒：否（未检索到学校统一提供的校内GenAI平台，主要为工具使用指导）
+AI检测立场：谨慎限制（授权Turnitin但明示其无法确定性识别AI写作、高匹配须谨慎解读，Canvas数据不得作为不端证据）

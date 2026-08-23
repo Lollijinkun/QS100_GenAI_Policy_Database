@@ -1,0 +1,44 @@
+【杜伦大学 - Durham】
+QS排名：#85 | 国家/地区：英国 | 区域：欧洲
+发布日期：2025年6月（校级机构政策）；2023年12月（院系政策制定指南）；2023年3月（初版教学指南）；2024—2026年持续更新
+发布机构：杜伦大学学术评议会（Senate）/ 杜伦学术发展中心（DCAD, Durham Centre for Academic Development）/ Common Awards委员会
+政策来源：
+https://dur.ac.uk/departments/academic/common-awards/policies-processes/assessment/academic-misconductai-policy-and-guidance/
+https://dcad-resourcebank.webspace.durham.ac.uk/2024/07/16/generative-ai-in-learning-teaching-assessment
+https://dur.ac.uk/about-us/notices/rebuttal-of-spectator-article/
+官方文件名称：
+《Institutional Policy on Generative Artificial Intelligence for Learning, Teaching and Assessment》（2025年6月）
+《Common Awards Policy, Guidance and Advice on Generative AI》（Academic Misconduct: AI Policy and Guidance）
+《Guidance on writing a departmental Generative AI policy》（2023年12月）
+《A student guide to generative AI》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Institutional Policy on Generative Artificial Intelligence for Learning, Teaching and Assessment》（校级机构政策，2025年6月）】
+1. 该政策由杜伦大学学术评议会（Senate，全体系主任为成员）正式批准，确立了对AI合伦理、透明使用的明确期望，并要求评估设计在AI环境下保持稳健与公平。
+2. 政策通过各系Boards of Studies（负责课程与评估设计）在学科层面具体实施，各系积极审查和调整本学科评估。
+3. 学校同步推进全校性的Academic Programme Frameworks项目，将"AI安全且教学适当的评估"要求直接嵌入本研课程设计，该框架经全体Boards of Studies审议并由Senate三次审查。
+
+【文件2：《Academic Misconduct: AI Policy and Guidance》（Common Awards学术不端AI政策与指南）】
+1. 性质定位：这是一项学术不端政策，适用于学生在总结性评估中使用生成式AI的行为，其唯一目的是界定哪些AI使用构成学术不端；形成性评估中的AI问题由教学单位非正式处理。学生与员工应注意区分"学术不端"与"不明智或不合伦理的使用"。
+2. 为避免学术不端，学生必须遵守：
+   - 不得使用生成式AI为评估作业创建实质性内容并将其作为自己的创作提交；
+   - 不得向生成式AI提供他人创作的文本或材料（包括教师的讲义和幻灯片），除非该材料属于公有领域、获得明确许可、或确认内容不会被用于训练AI；"可公开获取"不等于"公有领域"；
+   - 不得向生成式AI提供任何机密信息，包括可识别个人的个人信息。
+3. 其他有限的AI辅助使用一般不构成学术不端，前提是：最终作品仍反映学生自己对资料的理解、推理与判断；对实质影响作品内容或呈现的AI使用作出明确声明；并对工具局限保持适当谨慎。
+4. 例外规则：限时考核（如某些考试、限时对话评估）中若通常不允许查阅资料，则应默认也不允许使用AI，除非有明确的相反指示。
+5. 教师可以针对具体作业以书面指导覆盖核心政策；若无明确书面指导，则默认适用核心政策规则。
+6. 对有特定学习差异、残疾或特殊需要的学生可作合理调整，并以书面形式告知。
+7. 政策附详细指南表，区分AI使用类型（如文体改进与生成实质文本之间界限模糊），供评分教师判断学生是否尽到"适当谨慎"义务，并供学术不端委员会裁决参考。
+
+【文件3：《A student guide to generative AI》（学生指南）及配套资源】
+1. 探讨学生能否以及如何在日常学习、模块评估和考试中使用AI工具，涵盖相关风险、伦理问题与提示词工程。
+2. DCAD另发布《Assessment and marking in light of generative AI》，讨论文献中一致推荐并已在实践中证明成功的评估与评分方法；并汇集各专业及认证机构对生成式AI的学科化回应。
+3. 配套研究活动：学校持续开展GenAI教学案例研究（如AI聊天机器人辅助实验课、现代语言学习中的GenAI影响、学生体验与态度调查），并举办教学会议专题研讨。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，杜伦的规则体系具有高度的法律化与精细化特征：Common Awards政策以"构成学术不端"为唯一界定目标，明确区分"不端行为"与"不明智使用"，避免过度刑事化；禁止事项列举具体（实质性内容代写、上传他人版权材料、泄露机密信息），并给出"有限使用合法化"的三要件（反映自身理解、明确声明、适当谨慎）。限时考试默认禁用AI、教师书面覆盖、残障学生合理调整等例外条款使规则体系严密完整。在认知协同维度，杜伦2026年对《旁观者》杂志指控的公开驳斥展示了罕见的制度性自我辩护：教务副校长详述Senate批准流程、Boards of Studies参与机制和三次Senate审查记录，将政策制定过程的正当性公之于众，这种程序透明本身就是共识建设；政策同时承认"文体改进与实质生成的界限模糊"，主张师生咨询与专业判断而非机械适用。在能力内化维度，DCAD提供学生指南、教师评估设计资源、学科案例库和年度教学会议研讨，并通过Academic Programme Frameworks将AI安全评估嵌入课程改革，实现从"规则约束"到"课程重构"的深层内化。不过，杜伦未见统一的校内AI工具平台，检测立场也未在公开政策中明确宣示。整体而言，杜伦模式以"学术不端界定+评估改革"双轮驱动，治理风格严谨而制度化。
+校内AI沙盒：否（公开政策中未见学校统一提供的自研或采购AI工具平台信息）
+AI检测立场：未明确（校级教学评估政策中未见对AI检测工具的明确立场；学校更强调评估设计的"AI安全性"而非事后检测；仅在招生申请场景中提及评分者可使用AI检测工具作为参考）

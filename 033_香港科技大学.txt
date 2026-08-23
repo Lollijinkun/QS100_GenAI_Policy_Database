@@ -1,0 +1,47 @@
+【香港科技大学 - HKUST】
+QS排名：#33 | 国家/地区：中国香港 | 区域：东亚
+发布日期：2023年4月（《Guidelines & Principles on Using Generative AI for Higher Education》初版）；2023年秋季学期起（课程层面政策强制书面告知）；2026年3月（Faculty Companion及AI素养导航工具发布）；2026年7月（指南手册更新版）
+发布机构：教育创新中心（Center for Education Innovation, CEI）；信息技术服务办公室（ITSO）；教务注册处（Academic Registry）
+政策来源：
+https://cei.hkust.edu.hk/en-hk/education-innovation/generative-ai/guidelines
+http://itso.hkust.edu.hk/node/2212
+官方文件名称：
+《Guidelines & Principles on Using Generative AI for Higher Education》
+《Policy for GenAI Integration in Teaching and Learning》
+《Generative AI Usage Guidelines》（ITSO）
+《GenAI in Higher Education — Faculty Companion (HKUST)》
+政策模式：混合
+
+—— 完整政策内容 ——
+逐条提炼政策要点（中文）：
+
+【文件1：《Policy for GenAI Integration in Teaching and Learning》】
+1. 鉴于GenAI工具快速演变，HKUST允许教师灵活设定各自的课程层面（course-level）GenAI政策，不实行全校一刀切。
+2. 自2023-24学年秋季学期起，教师必须以书面形式向学生告知其课程所选定的政策选项。
+3. 该政策在制定过程中咨询了本科生和研究生课程的教师与学生，旨在提供对学生友好、可适应AI技术快速发展的框架。
+
+【文件2：《Guidelines & Principles on Using Generative AI for Higher Education》（CEI指南手册，2026年7月更新）】
+1. 手册围绕三个核心问题展开：第一章讨论HKUST语境下GenAI的治理，提出教师需关注的五大治理领域，强调建立适当的课程层面规则的重要性。
+2. 第二章介绍制定课程层面GenAI政策的方法论及相应决策过程的学理依据。
+3. 第三章回答如何实施课程层面GenAI规则并确保其有效性，提出帮助学生以支持而非削弱有意义学习的方式使用GenAI的评估设计策略。
+4. 该手册由CEI通过香港大学教育资助委员会（UGC）教学创新基金（FITE）资助项目开发，另有快速查阅版（walkthrough version）。
+
+【文件3：《GenAI in Higher Education — Faculty Companion (HKUST)》（2026年3月）】
+1. 作为教师的"思考伙伴"，帮助教育者基于原则性判断决定AI何时、如何支持学生学习。
+2. 围绕"Snap-to-Solve"五步评估重设计流程构建，配套CRAFT治理框架、诊断网格、就绪度反思和评估策略库。
+3. 引入AI使用地图（AI Usage Map）：按作业阶段（规划、检索、创作、编辑、反思）逐项标注"允许/受限/禁止"，将AIAS（AI评估量表）等级操作化为对学生的具体指引。
+4. 提出"双优先方法"：平衡保障人的能力（AIAS 1-2级）与发展人机协作技能（AIAS 3-5级），课程前期侧重前者，后期引入后者；并警示"认知投降"（cognitive surrender）风险。
+
+【文件4：《Generative AI Usage Guidelines》（ITSO）】
+1. HKUST鼓励师生使用GenAI工具提升生产力、支持知识进步与创新，ITSO提供一组校内可访问的GenAI工具（HKUST GenAI Platform， centrally supported and secure）。
+2. 负责任与伦理使用：不得将GenAI用于欺诈、骚扰、诽谤或侵权等违法有害活动；须仔细核实AI生成内容，警惕"幻觉"；注意AI可能反映训练数据中的偏见，使用者有责任批判性评估并举报偏见内容；在适当场合应标注AI生成内容以保持透明、维护学术诚信。
+3. 数据隐私与安全：多数商用GenAI工具会将用户提交数据用于训练，涉密校务文件脱敏前不得输入；避免输入机密、敏感或个人数据；使用AI工具须遵守学校数据保护政策和相关法律。
+4. 课程执行层面（据课程大纲实例）：学生在评估中使用AI须遵守学术诚信原则并在每份评估末尾作出声明（是否使用AI、用了什么工具、如何使用），虚假声明视为违反学术诚信并产生严重后果。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，HKUST采取"校级原则+课程自主"的混合治理：校级政策仅规定教师必须书面告知课程层面政策，具体使用边界由各课程在"禁止—限制—允许"光谱上自定，学生层面则以评估声明制度和虚假声明追责实现硬性约束；ITSO使用指南从数据安全、伦理使用角度划定底线。这种模式下边界显性化依赖课程层面落实，校级规则以程序性要求（书面告知、声明）为主，学科差异被充分尊重和制度化。
+认知协同方面，政策制定前咨询师生意见，CEI持续发布指南手册、Faculty Companion、AI素养框架导航等公共资源，并设意见与投诉渠道；2026年新版指南引入CRAFT治理框架和诊断工具，引导教师就"何时用AI支持学习"形成专业共识；声明制度本身即是一种师生间的透明化对话机制。
+能力内化方面，学校2023年6月即上线校内GenAI平台， centrally supported and secure，保障师生公平接入；CEI提供系统化的评估重设计方法论（Snap-to-Solve五步法、AI Usage Map、双优先方法），将AI素养细化为可操作的课程设计能力；ITSO指南强化数据安全素养。整体上HKUST呈现"平台先行、课程自治、设计赋能"的特征，在三维框架中能力内化维度尤为突出。
+校内AI沙盒：是（2023年6月上线校内GenAI平台，由ITSO集中支持，师生可安全访问多种GenAI工具）
+AI检测立场：谨慎限制（政策以声明制度和评估重设计为核心；相关指引指出Turnitin等传统查重工具难以有效识别AI生成内容，建议教师改用提交逻辑流程/原稿、口头或现场评估等方式应对）

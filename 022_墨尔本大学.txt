@@ -1,0 +1,50 @@
+【墨尔本大学 - The University of Melbourne】
+QS排名：#22 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2023年（University of Melbourne AI Principles）、2024–2025年（AI at Melbourne指导体系及学术诚信政策配套指导持续更新）
+发布机构：校长办公室/学术委员会（AI Principles）、学术诚信办公室（Academic Integrity）、教务与学生事务部门、研究伦理与诚信办公室（Chancellery Research & Enterprise）
+政策来源：https://www.unimelb.edu.au/ai/university-of-melbourne-ai-principles
+https://www.unimelb.edu.au/ai/home/students
+https://academicintegrity.unimelb.edu.au/
+https://students.unimelb.edu.au/academic-skills/academic-integrity
+https://research.unimelb.edu.au/strengths/ethics/research-integrity-and-digital-assistance-tools
+官方文件名称：《University of Melbourne AI Principles》
+《Student Academic Integrity Policy (MPF1310)》
+《GenAI @ Melbourne / AI at Melbourne – Guidance for Students》
+《Statement on Responsible Use of Digital Assistance Tools in Research》
+《Acknowledging, Citing and Referencing Use of AI Tools and Technologies》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《University of Melbourne AI Principles》（校级十大原则）】
+1. AI素养：支持学生与教职员工具备AI素养，确保毕业生熟练掌握负责任使用AI工具的能力。
+2. 学术与科研诚信：提高师生对使用AI工具准备作业时责任的认识，管理AI带来的诚信风险。
+3. 研究与创新：在AI研究及新技术影响研究领域保持领先。
+4. 可及性：为学生广泛提供相关AI工具，确保经济困难、残障等因素不构成使用障碍。
+5. 公平：企业级AI工具部署前须审慎评估，不得对个人或群体造成不公平歧视。
+6. 隐私与安全：开展风险评估，确保AI使用不危及数据安全与知识产权。
+7. 责任与人类监督：对AI工具保持人类监督与责任，为错误或滥用提供申诉渠道，受影响者可获得相关决策的解释。
+8. 协作与持续审查：就AI使用广泛征求意见（包括高风险群体），定期审查并更新政策。
+
+【文件2：《AI at Melbourne – Guidance for Students》（面向学生）】
+1. 课程裁量制：是否允许使用GenAI由科目协调人（subject coordinator）按科目性质与学习成果具体规定，部分科目可禁止某些用途；学生须逐一确认每项考核的规则。
+2. 强制披露：任何情况下，在考核作业准备过程中使用GenAI工具均须声明；未声明使用构成学术不端，按学校常规学术不端程序处理。
+3. 声明（Declaration）规范：声明置于作业末尾、参考文献之后，须包含：使用的具体AI工具名称及链接、输出如何被使用（如讨论选题、生成表格、语法校对等）、是否可按需向教师提供完整的提示词与输出记录；提供标准模板（"I acknowledge the use of [tool] to generate... / I have not used any AI tools..."）；即使未使用AI也可按要求作出未使用声明。
+4. 引用规范：若将AI输出直接引用或转述进作业，须按所用引文格式（APA等）列入参考文献，Re:cite平台提供各格式示例。
+5. 使用定位：GenAI应"增强能力"而非替代挑战性任务；询问教师AI使用规则是正当权利而非"承认有罪"。
+
+【文件3：《Statement on Responsible Use of Digital Assistance Tools in Research》（面向研究人员）】
+1. 研究写作中使用AI生成或修改文本须明确说明具体哪些段落或图像由AI创建或修改，可用脚注注明工具名、版本、使用日期与确切提示词文本。
+2. 用AI伪造、捏造数据违反《研究诚信与不当行为政策（MPF1318）》及《澳大利亚负责任研究行为准则（2018）》。
+3. 未声明使用AI生成文本并暗示为本人成果，可能构成违反国家准则的科研不端；即使已声明，也可能影响学位论文原创性认定并引发抄袭审查。
+4. 警示版权风险：输入在线工具的内容不受版权保护，生成文本亦可能侵犯版权。
+
+【其他要点】
+- 新生教育：新生自动注册非强制性"Introduction to GenAI"LMS模块，涵盖GenAI概念、伦理问题及对学习与就业的影响。
+- 翻译与编辑工具另有专项指导；学术技能中心、图书馆指南提供配套支持。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，墨尔本大学采用"课程裁量+校级底线"结构：科目协调人拥有按学习成果设定AI使用边界的权力，校级则划定统一披露红线——任何考核准备中的AI使用均须声明，未声明即构成学术不端，并与MPF1310政策及常规不端处理程序衔接，处罚路径清晰。声明模板高度操作化（工具名、用途、提示词记录备查三要素齐备），科研端另以MPF1318及国家准则锚定数据造假禁区，规则颗粒度在澳洲高校中属较高水平。在认知协同维度，学校以十大AI原则宣示治理价值观，强调广泛协商（含高风险群体）与定期审查更新；通过Melbourne Student Forum等渠道让学生参与政策塑造；"询问AI规则不是认罪"的表述主动消解师生对话的心理障碍；对争议性的AI写作检测设有专门建议页面，持审慎立场，不将其作为唯一判定依据。在能力内化维度，新生自动修读GenAI导论模块实现素养教育的全覆盖前端嵌入；学术技能中心、Re:cite引文平台、图书馆指南构成学生支持网络；为全体学生提供Microsoft Copilot（MS365许可），以普惠准入兑现"可及性"原则；科研端提供专项声明与讨论文件支持研究人员。三维协同体现"原则引领—规则落地—素养支撑"的成熟治理路径。
+校内AI沙盒：是（通过学校MS365许可向全体学生提供Microsoft Copilot网页版企业级访问）
+AI检测立场：谨慎限制（设有Turnitin AI写作检测专项建议，不将AI检测结果作为学术不端判定的唯一依据）

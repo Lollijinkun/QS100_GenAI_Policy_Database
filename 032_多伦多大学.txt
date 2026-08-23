@@ -1,0 +1,55 @@
+【多伦多大学 - U of T】
+QS排名：#32 | 国家/地区：加拿大 | 区域：北美
+发布日期：2024年（ai.utoronto.ca机构AI网站上线）；2025年6月（AI Task Force最终报告发布；OVPIUE课堂FAQ更新至2025年6月18日）；研究生院SGS指南2023年首发并持续更新
+发布机构：教务长AI顾问及AI Task Force（Provostial Advisor on AI / AI Task Force）；副教务长本科教育创新办公室（OVPIUE）；研究生院（School of Graduate Studies, SGS）；学术诚信办公室（Academic Integrity Office）；信息安全委员会（Information Security Council）；教学支持与创新中心（CTSI）
+政策来源：
+https://ai.utoronto.ca/guidelines/
+https://www.utsc.utoronto.ca/ctl/node/741
+https://www.sgs.utoronto.ca/about/guidance-on-the-use-of-generative-artificial-intelligence/
+https://www.viceprovostundergrad.utoronto.ca/16072-2/teaching-initiatives/generative-artificial-intelligence/
+https://ai.utoronto.ca/students
+官方文件名称：
+《Toward an AI-Ready University: AI Task Force Report (2025)》
+《Generative Artificial Intelligence in the Classroom: FAQs》（OVPIUE）
+《Guidance on the Appropriate Use of Generative Artificial Intelligence for Graduate Academic Milestones》（SGS）
+《Coursework and GenAI: A Practical Guide for Students》
+《Academic Integrity: Using a GenAI tool on a marked assessment》
+《Guideline on the Use of AI by University Administrative Staff》
+《Information Security Council: Use AI Intelligently》
+政策模式：混合
+
+—— 完整政策内容 ——
+逐条提炼政策要点（中文）：
+
+【文件1：《Toward an AI-Ready University: AI Task Force Report (2025)》】
+1. 学校于2024年春成立AI Task Force，由教务长AI顾问Susan McCahan教授召集，2025年6月发布最终报告《Toward an AI-ready university》，下设6个工作组分别就教学与学习、研究、行政等议题提交分报告。
+2. Task Force目标并非推广AI，而是预判GenAI对各领域的影响，确保其使用体现大学"以人为本"的根本立场，提出建设"AI就绪型大学"（AI-Ready institution）的战略优先事项。
+3. 教学与学习工作组报告就如何支持教师、员工和学校应对GenAI提出建议，报告建议的实施进展在同一网站持续公布。
+
+【文件2：《Generative Artificial Intelligence in the Classroom: FAQs》（OVPIUE，2025年6月18日更新）】
+1. 鉴于大语言模型技术现状，传统作业可能已无法有效评估学生学习，建议教师重新设计失效的作业，各教学中心可协助此过程。
+2. 建议教师在教学大纲中加入AI使用声明，学校提供研究生与本科生课程通用的声明样例（Sample Syllabus Statements，2025年6月修订），明确告知学生何种AI技术允许或不允许使用。
+3. 学校师生可使用符合学校隐私与数据保护标准的企业版Microsoft Copilot和ChatGPT Edu。
+4. 提供CTSI"Teaching with Generative AI"资源，包括AI虚拟助教计划（AI Virtual Tutor Initiative），支持教师设计实施课程专属的GenAI虚拟助教；提供可定制的GenAI素养OER模块，帮助教师培养学生的GenAI素养。
+
+【文件3：《Guidance on the Appropriate Use of Generative Artificial Intelligence for Graduate Academic Milestones》（SGS）】
+1. 研究生在综合考试、候选资格、语言要求、博士论文、最终口试等学术里程碑中使用GenAI必须全程透明：学生、导师与研究生单位须事先就GenAI使用方式达成一致；须向成果受众清晰完整描述并引用GenAI的使用。
+2. 建议学生在研究、写作或其他学术活动中使用GenAI前，以书面形式获得导师和导师委员会明确批准并存档。
+3. 未经授权使用GenAI可能构成《学术事务行为准则》（Code of Behaviour on Academic Matters）下的违规，以及《研究伦理行为政策》和《研究不端指控处理框架》所定义的研究不端。
+4. 即使经授权使用，也须按学科规范适当引用和说明GenAI在检索、设计、提纲、起草、写作、编辑或音视频内容制作中的使用；使用者对AI生成内容负最终责任。
+5. 各研究生单位可就文献综述、文本写作、分析工作、结果报告、代码编写、语言能力证明、综合考试和口试等环节发布学科特定的补充指南。
+
+【文件4：学生层面文件（Academic Integrity Office等）】
+1. 《Academic Integrity: Using a GenAI tool on a marked assessment》通过情景案例、策略和后果说明，指导学生理解在计分评估中使用GenAI的边界与学术不端后果。
+2. 《Coursework and GenAI: A Practical Guide for Students》为学生提供课程作业中使用GenAI的实用指导；总体原则是：如对作业或其他学术工作中是否应使用AI有任何疑问，应始终联系课程教师或研究生导师确认。
+3. 图书馆提供《Citing GenAI tools》引用指南和GenAI版权注意事项资源；学习策略支持中心提供学生何时及如何使用GenAI辅助学习的指导。
+4. 信息安全指南要求师生智能、安全、负责任地使用AI（Use AI Intelligently），注意个人与机密信息保护。
+5. 行政人员另有《Guideline on the Use of AI by University Administrative Staff》专门规范行政场景AI使用。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，多伦多大学采取"机构框架+分角色指南"的多层规范体系：2025年AI Task Force报告确立"AI就绪型大学"总体战略，OVPIUE课堂FAQ、SGS研究生里程碑指南、学术诚信办公室计分评估指南分别覆盖教学、科研、考核环节，使用边界以"未经授权使用即构成学术违规"为核心，披露要求明确（须事先书面获导师批准、须引用说明AI使用），违规后果直接挂钩《学术事务行为准则》。但本科课程层面的具体允许/禁止边界交由教师通过大纲声明确定，学校提供声明样例而非统一禁令，学科差异性通过各单位补充指南体现，显性化程度较高但呈分布式。
+认知协同方面，学校通过ai.utoronto.ca统一门户汇集全部指南提高透明度；Task Force本身即是全校参与的共识建构机制，强调"非推广AI而是预判影响"的中立立场；FAQ、情景案例、学生实用指南等均以问答和对话形式降低理解门槛，学生被明确引导"有疑问先问教师"，形成师生协商的争议预防渠道。
+能力内化方面，学校提供企业版Microsoft Copilot与ChatGPT Edu作为受控工具环境；CTSI虚拟助教计划、OER素养模块、图书馆GenAI素养框架构成系统的师生AI素养培养体系；同时明确建议教师重新设计失效作业，推动评估改革。三个维度上，多大呈现"战略引领、分布实施、素养先行"的成熟治理特征。
+校内AI沙盒：是（向师生提供符合学校隐私与数据保护标准的企业版Microsoft Copilot和ChatGPT Edu）
+AI检测立场：谨慎限制（政策以披露与评估设计为核心，不依赖AI检测工具）

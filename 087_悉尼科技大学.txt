@@ -1,0 +1,49 @@
+【悉尼科技大学 - UTS】
+QS排名：#87 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2024年—2025年（教师科目指南持续更新；2025年4月、6月发布评估审查指导；2025年秋季推出教师GenAI入门课程）
+发布机构：UTS教育组合（Education Portfolio）/ LX教学体验中心 / 学术诚信与学生申诉团队 / UTS图书馆
+政策来源：
+https://lx.uts.edu.au/collections/artificial-intelligence-in-learning-and-teaching/resources/developing-guidelines-for-generative-ai-in-your-subject/
+https://educationexpress.uts.edu.au/blog/2025/06/30/5-steps-assessment-review-academic-integrity-spring-2025
+https://www.uts.edu.au/current-students/support/academic-support/academic-integrity/create-something-original
+官方文件名称：
+《Developing guidelines for generative AI in your subject》
+《5 steps for assessment review and academic integrity for Spring 2025》
+《Create something original》（学术诚信学生指南）
+《UTS Library Generative AI Study Guide》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Developing guidelines for generative AI in your subject》（教师科目指南）】
+1. 总体立场：UTS对生成式AI工具（如ChatGPT、DALL-E、Copilot、Midjourney）在教学中的使用采取鼓励和支持合伦理、知情参与的态度；各课程和科目根据学科与情境采取不同方法。
+2. 底线规则：大学学术不端规则适用于评估中的AI使用；学生必须声明对AI工具的使用，且只有在教师明确指示适当时，才可用AI生成评估的原文材料。
+3. 默认假设：学生不应默认评估中允许使用生成式AI，除非教学人员明确说明；学生还应知晓其作业可能被分析是否含AI生成文本。
+4. 科目设计五要素：教师在制定科目指南时应考虑——科目学习目标（适当的AI使用不妨碍学习目标的达成）；评估中是否允许AI以及如何声明；AI在本学科领域的新兴机会与影响；学生批判性使用AI所需的技能；并参照"有效合伦理使用生成式AI五原则"。
+5. 沟通要求：关于评估的指南须以书面形式提供，明确期望并指出具体的滥用形式；教师应在Canvas中明确科目级GenAI指南，并与学生经常讨论、邀请学生协助迭代完善指南。
+
+【文件2：《5 steps for assessment review and academic integrity for Spring 2025》（2025年6月）】
+1. 核心立场：UTS优先培养学生批判性、合伦理地使用GenAI的能力；学生始终须提交自己的作品，但教师应清楚说明GenAI在何处、如何使用；部分评估可设计为"安全评估"并限制GenAI使用，且须向学生清楚传达。
+2. 五步要求：
+   - 第一步：明确每项作业允许的GenAI使用范围（不同科目、不同任务的允许范围不同，须课堂讨论澄清灰色地带）；
+   - 第二步：决定是否/如何要求学生声明GenAI使用（一般不鼓励学生将GenAI引用为信息来源，但可鼓励声明使用方式以便教师反馈其过程）；
+   - 第三步：让学生负责核实参考文献（虚构参考文献无论是否使用GenAI均构成学术不端，每条文献应有DOI或超链接）；
+   - 第四步：明确学生对作品负责（无论GenAI使用如何，学生始终对作品质量和准确性负责，且须按UTS政策对自己的学习负责）；
+   - 第五步：帮助学生理解何谓合伦理、有效的AI使用。
+3. 禁止性限制：不能在整个科目层面全面禁止GenAI——学生必须有机会在明确参数内使用GenAI；如某项评估确需禁用，应采用"安全评估"策略（口试、演讲、OSCE、实时互动实践等更能确信学生展示自身能力的评估形式）。
+
+【文件3：《Create something original》（学生学术诚信指南）】
+1. 学生应遵循科目协调员关于评估中使用GenAI工具（如ChatGPT、DALL-E）的建议，并记得声明使用情况。
+2. 考试场合：未经科目协调员允许，考试（含限时、带回家的考试）中不得使用生成式AI工具；若被允许使用，不得复制或改写AI产出内容冒充自己的作品而不声明。
+3. 拼写语法检查器和短词翻译工具一般可用，但某些评估（考试、测验）中可能被禁。
+
+【配套资源】
+1. 教师培训：教育组合开设自 paced 在线课程《Assessment in the Age of GenAI》（评估安全设计）和《Introduction to GenAI in Learning and Teaching》（2025年秋季推出）；设GenAI特别兴趣小组（SIG）每周线上研讨。
+2. 学生资源：UTS图书馆《Generative AI Study Guide》及HELPS学习资源，含AI引用规范；学术诚信Canvas模板与幻灯片工具包。
+3. 统一工具：全校师生可通过UTS凭证使用Microsoft Copilot（企业数据保护版），要求学生使用GenAI时应引导至该安全环境。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，UTS采用"底线+授权"的双层结构：全校层面以学术不端规则为底线（未声明使用AI产出内容即违规、虚构文献即违规），将具体允许范围的设定权授予科目协调员，并要求书面化、课堂讨论双重传达。"科目层面不得全面禁止GenAI"是一条罕见的反向规则，防止教师以简单禁令逃避评估改革；同时以"安全评估"概念为禁用场景提供正当化路径（口试、实操等实时互动形式）。在认知协同维度，UTS强调教师与学生就AI使用开展常态化对话，邀请学生参与迭代科目指南，将规则制定过程本身变成素养教育；学校公开承认"连教师也不确定何为有效使用"，以谦逊姿态建立师生共同探索的共识文化。争议处理依托既有的学生不端与申诉流程（Student Misconduct and Appeals团队）。在能力内化维度，UTS的支持体系相当完整：教师端有两门Canvas在线课程（GenAI入门+评估安全）、每周GenAI兴趣小组、院系咨询；学生端有图书馆学习指南、HELPS资源和引用规范；技术端统一提供企业版Microsoft Copilot并引导学生优先使用；评估改革端以课程转型（curriculum transformation）进程推动深层设计变革，形成"培训-工具-制度"三位一体的内化路径。整体而言，UTS模式在鼓励与规范之间保持了精细平衡，是澳大利亚高校中"积极拥抱+底线管控"路线的典型代表。
+校内AI沙盒：是（全校师生通过UTS凭证使用Microsoft Copilot企业数据保护版，学校引导师生在该安全环境内使用GenAI）
+AI检测立场：谨慎限制（学校告知学生作业可能被分析是否含AI生成文本，但政策重心放在明确沟通、声明义务与评估设计上，不将检测工具作为主要管控手段）

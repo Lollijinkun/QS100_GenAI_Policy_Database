@@ -1,0 +1,39 @@
+【悉尼大学 - The University of Sydney】
+QS排名：#28 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2022年（《Academic Integrity Policy 2022》）、2023–2024年（负责任AI使用指南系列）、2025年（第1学期起AI默认立场调整，第2学期起实施"双轨"考核框架）
+发布机构：教务与教育副校长办公室/教育创新团队（Educational Innovation）、教育诚信办公室（Office of Educational Integrity）、学术委员会
+政策来源：https://www.sydney.edu.au/students/responsible-ai-use.html
+https://www.sydney.edu.au/content/students/academic-integrity/artificial-intelligence.html
+https://canvas.sydney.edu.au/courses/63765/modules/items/2588429
+https://canvas.sydney.edu.au/courses/51655/pages/using-generative-ai-responsibly?module_item_id=2407428
+官方文件名称：《Academic Integrity Policy 2022》
+《Using Artificial Intelligence Tools Responsibly》
+《University of Sydney Guidelines for Use of Generative AI in Learning & Assessment》
+《New Assessment Framework (Two-Lane Approach)》
+政策模式：完全允许（在学习与开放式考核中默认允许，安全考核中原则禁止）
+
+—— 完整政策内容 ——
+
+【文件1：《Academic Integrity Policy 2022》及2025年默认立场调整】
+1. 2025年第1学期起默认立场转变：学生可使用GenAI完成考核（考试与学期内测验除外），除非单元协调人明确禁止；考试与学期内测验中禁止使用GenAI，除非单元协调人明确许可；学习活动中使用GenAI不受限制。
+2. AI使用失当构成违反《学术诚信政策2022》，包括：未恰当声明即提交AI生成内容；在secure（有监督）考核等禁止场景使用AI；向AI工具输入学校教学/课程材料、其他学生生成的内容、外部合作方知识产权或任何人的个人/健康信息。
+3. 伪造（编造数据或来源）与捏造（虚构材料）无论是否借助AI均属欺骗行为；因未核查AI输出而引用不存在的文献不可接受，将面临诚信违规调查与扣分。
+
+【文件2：《New Assessment Framework》——"双轨"考核模式（2025年第2学期起全面实施）】
+1. Lane 1——安全考核（Secured Assessments）：有监督的现场考核，验证学生个人达成学习成果，属"对学习的考核"（assessment of learning）；原则上禁止使用AI，仅在单元协调人将AI使用整合为考核组成部分时受控允许。
+2. Lane 2——开放考核（Open Assessments）：无监督考核，借助包括GenAI在内的有益资源提供真实学习反馈机会，属"促进学习/作为学习的考核"（assessment for/as learning）；学生可在教师指导下使用AI完成，且AI使用原则上不得被禁止（*法律或科研诚信要求除外）。
+3. 立法依据：政策旨在同时实现两项目标——让学生为AI无处不在的未来做好准备（须在校内使用AI），并确保学生真正达成课程学习成果；要求单元协调人不得在校级政策之上自行叠加规则，以保证规则的一致性与连贯性。
+4. 单元大纲设置"Use of AI"专栏，逐考核标注：AI prohibited / AI allowed / AI limited（特定现场任务中指定工具与方式）/ Not applicable。
+
+【文件3：《Using AI Tools Responsibly》及学习与考核指南】
+1. 声明（Acknowledgement）义务：凡按单元大纲获准使用自动写作工具或GenAI，提交作品中须附声明，包括：使用了AI工具完成该作品、工具名称与版本、出版商、URL、使用方式的简要说明；单元协调人可附加要求（如提交AI输入输出日志）；翻译、转述、引文类含GenAI的工具也须声明；仅做文字处理或基础拼写语法纠正的工具无须声明；未声明即构成违反《学术诚信政策2022》。
+2. 输入限制（护栏规则）：不得向ChatGPT等公开云端GenAI平台输入机密、个人、专有或敏感信息（含个人身份信息、未发表研究数据、生物识别、健康医疗信息、未公开试题、原住民文化敏感信息、安全凭证等）；使用学校部署的工具须经unikey登录以确保企业级保护版本；图书馆电子资源受版权与许可协议约束，不得投喂GenAI工具；建议关闭聊天记录以退出数据收集。
+3. 最佳实践：全程记录AI使用方式并保存AI输出副本作为研究与写作过程证据；对最终作品承担全部责任；核查AI输出的准确性。
+4. 检测机制：Turnitin AI检测工具可在教师怀疑未授权/未声明使用AI时用于评估，但AI检测分数不会作为学术诚信案件的唯一证据，将与其他相关证据结合考量。
+5. 支持资源：由学生为学生建设的"AI in Education"Canvas站点（含学科化提示词示例）；教育诚信办公室咨询邮箱（educational.integrity@sydney.edu.au）；科研研究生另有专门指导。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，悉尼大学是澳大利亚规则重构最激进的高校之一：2025年起从"默认禁止"翻转为"默认允许"，并以"双轨考核框架"将边界显性化——安全考核原则禁用、开放考核原则不禁用，单元大纲"Use of AI"专栏逐考核四档标注，且明令教师不得在校级规则上自行加码，从制度上消除规则碎片化；声明义务细化到工具名、版本、出版商、URL、用途五要素，并可要求提交提示词日志；违规情形（未声明、禁域使用、投喂受保护材料）与《学术诚信政策2022》逐一挂钩。在认知协同维度，政策公开阐释"双轨"逻辑（面向AI未来培养与学位价值保障的双重目标），通过迎新周师生论坛、评估改革专项邮箱等渠道开展对话；引用"多数学生对规则感到困惑"的研究证据论证统一规则的必要性，体现循证治理；对AI检测采取"可用但非唯一证据"的审慎表述，平衡威慑与误判风险。在能力内化维度，学校提供带企业级数据保护的Microsoft Copilot（unikey登录），由学生共建"AI in Education"学习站点并沉淀学科化提示词库，将AI素养明确写入开放考核的设计目标（assessment as learning）；考核框架改革本身即是大规模教学评估重构，教师考核设计培训同步推进。三维协同使悉尼大学成为"评估改革驱动型"AI治理的代表样本。
+校内AI沙盒：是（学校统一部署带企业级数据保护的Microsoft Copilot网页版，师生经unikey登录使用）
+AI检测立场：谨慎限制（允许教师使用Turnitin AI检测工具评估疑似违规，但检测分数不得作为学术诚信案件的唯一证据）

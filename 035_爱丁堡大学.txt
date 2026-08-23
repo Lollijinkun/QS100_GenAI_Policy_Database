@@ -1,0 +1,40 @@
+【爱丁堡大学 - Edinburgh / UoE】
+QS排名：#35 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024年10月（《Guidance for working with Generative AI in your studies》PDF版，注明2025年1月31日前复审）；2025年4–5月（学术委员会SEC讨论修订方向）；2026年3月（研究生研究类PGR指南修订版）
+发布机构：信息服务部（Information Services）；学术委员会（Senate Education Committee, SEC）；注册服务处（Registry Services）
+政策来源：
+https://www.ed.ac.uk/information-services/computing/comms-and-collab/elm/guidance-for-working-with-generative-ai
+https://information-services.ed.ac.uk/computing/communication-and-collaboration/elm/generative-ai-guidelines-for-students/generative-ai
+https://registryservices.ed.ac.uk/sites/default/files/2024-10/Generative%20AI%20Guidance%20for%20Students%20October%202024.pdf
+官方文件名称：
+《Using generative AI in your studies: guidelines for students》
+《Guidance for working with Generative AI ("GenAI") in your studies》（October 2024）
+《Generative AI Guidelines for Postgraduate Research Students》（Revision March 2026）
+政策模式：混合
+
+—— 完整政策内容 ——
+逐条提炼政策要点（中文）：
+
+【文件1：《Using generative AI in your studies: guidelines for students》】
+1. 总体立场：大学信任学生以诚信态度使用GenAI，不全面禁止GenAI，但在评估中限制其使用；各课程可另有其他限制，学生必须始终查阅课程层面的具体指南。
+2. 明确禁止并构成学术不端的行为：将AI产出冒充为自己的原创成果；使用AI翻译工具将非英文作业译为英文提交（英语为爱丁堡教学与评估语言，机器翻译视为虚假作者身份false authorship）；提交含AI生成文本、图像、音频、视频、数学公式/推理或代码而未予声明的作业；引用AI检索到但本人未阅读和核实的文献。
+3. 违反者将按大学学术不端调查程序处理，可能面临调查与处罚，对学业产生严重影响。
+4. 允许用于支持学习的方式（但需注意课程层面规定）：头脑风暴、快速查询概念定义、通过对话克服写作障碍、检查语法、组织或概括信息、重排参考文献格式等；部分课程可能鼓励甚至要求特定方式的使用，另一些课程可能完全禁止。
+5. 警示过度依赖风险：以"认知卸载"（cognitive offloading）、"元认知惰性"研究证据说明过度使用会削弱批判性思维与分析复杂文本的能力；AI存在偏见与不准确问题，AI模型并非人类意义上的"智能"。
+
+【文件2：《Guidance for working with GenAI in your studies》（2024年10月PDF）】
+1. 提出GenAI使用"黄金七则"：学习而非抄袭（不得将GenAI产出复制粘贴进评估作业，否则构成学术不端）；不确定就问课程组织者；提交前声明AI工具使用情况；保护个人数据（除非使用学校安全平台ELM并遵守数据保护政策，否则不得上传个人数据）；尊重版权（未经授权不得上传版权材料）；核实事实（核查AI输出包括参考文献的准确性）；多元信源（不得仅依赖GenAI）。
+2. 全体学生免费使用ELM（Edinburgh access to Language Models）——学校自建的AI接入与创新平台，与OpenAI签有零数据保留协议（Zero Data Retention），可访问包括最新版ChatGPT在内的多种大模型，聊天历史与文档下载仅本人可见，且支持通过API自行开发AI应用。
+
+【文件3：《Generative AI Guidelines for Postgraduate Research Students》（2026年3月修订）】
+1. 将PGR学生指南与《学术不端调查程序》《研究不端政策》配套适用；用于会议论文、海报和出版物时须同时遵守会议主办方/出版方指南并作出声明；受资助学生须核查资助方附加限制。
+2. 新增Agentic AI（智能体AI）条款：不允许在Learn或任何需登录的大学学习/评估平台内使用AI智能体或AI浏览器；与智能体共享登录凭据违反《大学计算可接受使用政策》，将导致数字服务访问权限被移除并受到纪律处分。
+3. 职业认证项目学生若构成学术不端，可能被移送执业适格性（fitness to practice）审查。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，爱丁堡的规则体系以"负面清单+课程分层"为特征：校级指南穷尽式列举六类构成学术不端的AI使用行为（冒充原创、机器翻译、未声明的AI生成文本/图像/公式/代码、未核实引用），并将边界细化到"英语作为评估语言"的机器翻译禁令；2026年修订版前瞻性地把Agentic AI纳入规制，禁止智能体在学习平台内代为操作；同时明确"课程层面指南优先"，允许课程进一步限制乃至完全禁止，学科差异通过课程机制落地，显性化程度在英国高校中较为突出。
+认知协同方面，指南以"信任学生诚信"为叙述基调，而非禁止性话语；2025年SEC会议文件公开讨论修订中的"争议点"（如机器翻译条款与既有校对指南的不一致），邀请委员会成员表态，展现透明的政策协商过程；政策文本本身反复引导学生"查看课程文件、咨询课程组织者"，将对话义务前置。
+能力内化方面，学校自建ELM平台并与OpenAI签订零数据保留协议，为全体师生提供安全、免费、平等的AI接入，同时开放API鼓励创新开发；指南用相当篇幅开展"认知卸载"风险教育，把AI素养与批判性思维培养绑定；图书馆提供GenAI学术使用与引用指导。三维度上，爱丁堡呈现"底线清晰、信任前置、平台支撑"的治理形态。
+校内AI沙盒：是（自建ELM平台——Edinburgh access to Language Models，全校师生免费使用，与OpenAI零数据保留协议，支持API二次开发）
+AI检测立场：谨慎限制（政策以声明义务与课程层面评估设计为核心，未将AI检测工具作为认定不端的依据）

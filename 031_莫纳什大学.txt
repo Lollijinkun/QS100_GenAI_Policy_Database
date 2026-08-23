@@ -1,0 +1,49 @@
+【莫纳什大学 - Monash University】
+QS排名：#31 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2022年（《Student Academic Integrity Procedure 2022》）、2023–2024年（《Assessment and Academic Integrity Policy》增订GenAI条款1.17；《Artificial Intelligence Operations Policy and Procedure》）、2023–2025年（研究生院GenAI指导说明与Teach HQ/Learn HQ配套资源持续更新）
+发布机构：教务长办公室/教育副校长条线（Teach HQ教学中心、Learn HQ学生学业成功中心）、研究伦理与诚信办公室（Monash Office of Research Ethics and Integrity）、研究生院（Graduate Research）、首席主考官制度下的各学院
+政策来源：https://publicpolicydms.monash.edu/Monash/documents/1935748
+https://www.monash.edu/student-academic-success/learning-with-ai/academic-integrity-and-ai/ai-and-assessments
+https://www.monash.edu/graduate-research/support-and-resources/guidance-on-generative-ai
+https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/artificial-intelligence/communication-with-students
+https://guides.lib.monash.edu/apa-7/artificial-intelligence
+官方文件名称：《Assessment and Academic Integrity Policy》（含§1.17 Generative AI条款）
+《Student Academic Integrity Procedure 2022》
+《Artificial Intelligence Operations Policy and Procedure》
+《Guidance Note on the Use of Generative AI in Research Training & Examination》
+《AI and Assessments》（Learn HQ学生指南）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Assessment and Academic Integrity Policy》§1.17–1.18（课程考核GenAI核心规则）】
+1. 总原则：学生在考核中使用GenAI须诚实、负责任且合乎伦理。
+2. 强制声明：凡使用GenAI创作提交考核的作品，必须始终声明（must always be acknowledged）。
+3. 禁用明示制：当某考核任务不允许使用GenAI时，首席主考官（Chief Examiner）须明确列出禁用的GenAI工具类型（如文本生成、图像生成、翻译器），并记录在LMS（Moodle）考核文档中。
+4. 资源保障：大学须为师生提供理解与使用GenAI工具的指导资源。
+5. 限时考核：仅可使用经授权的资源、软件与工具，并在LMS中记录。
+6. 与既有诚信原则衔接：作品须为本人完成（除经首席主考官许可）、不得伪造、所有协作须声明；未按考核条件使用或未正确声明AI使用，构成违反考核条件（依《Student Academic Integrity Procedure 2022》处理），并可能衍生抄袭或欺诈问题。
+
+【文件2：《AI and Assessments》（Learn HQ，面向学生）】
+1. 逐考核确认制：每项考核的详细说明（Moodle）中含AI使用声明，分三大类允许程度；学生须逐项核查——因学位认证机构可能要求独立证明特定知识技能，部分考核会限制AI。
+2. 声明义务全覆盖：获许使用AI的考核中，声明使用是必要组成部分；作为信息来源使用还须引用；值得注意的是——即使最终未使用AI，在允许AI的考核中也须作出未使用声明。
+3. 过程留痕建议：记录向AI提出的请求及输出使用方式，以便准确声明；学校提供声明模板。
+4. 责任定位：AI生成内容未必正确归属或原创，须批判核查；AI应"支持而非替代"本人作品。
+
+【文件3：《Guidance Note on the Use of Generative AI in Research Training & Examination》（研究生院，面向HDR师生）】
+1. 学生端：HDR学生须与导师讨论任何拟用GenAI的事项并恰当声明引用；每次进度管理审查（milestone）均会被询问GenAI使用情况，须确认符合学校政策并已声明；论文在线提交表含GenAI使用系列问题，论文前置页将提示学生与导师共同声明AI使用。
+2. 导师端：导师须熟悉研究伦理与诚信办公室的科研GenAI指南及《AI Operations Policy and Procedure》，并将原则与风险传达给学生。
+3. 评审端禁令：为保守论文评审机密，评审专家不得使用ChatGPT等GenAI技术辅助、准备或撰写评审报告；评审时须适当考量学生所作的AI使用声明。
+4. 合规框架：一切科研GenAI使用须符合《澳大利亚负责任研究行为准则》及ARC科研诚信政策。
+
+【文件4：Teach HQ教师沟通指南】
+1. 要求教师在每单元、每考核任务中清晰记录并解释何为负责任使用，说明禁用理由的 pedagogical 依据（人类须独立展示的技能与知识）。
+2. 提供分场景示例话术：允许生成初始文本但须修改并提交修改痕迹（Tracked Changes）；允许学习准备但终稿不得含任何AI材料；允许全程使用但须声明所有工具及使用位置并附示例句式。
+3. 教育学生区分合同作弊网站与AI：前者商业模式即教唆违规、已被校园网屏蔽，AI是否违规取决于使用方式与是否遵守考核条件。
+4. 素养教育：解释LLM不是一手信息源而是语言处理模型，输出须批判审校；学校提供的企业级受保护工具之外的免费AI工具可能将用户输入用于训练。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，莫纳什将GenAI条款（§1.17）直接嵌入《考核与学术诚信政策》正文而非另行发文，使AI规则与"作品须本人完成、协作须声明"等既有诚信原则同构衔接；"禁用明示制"要求首席主考官在Moodle考核文档中列明禁用工具类型（文本/图像/翻译），边界颗粒度精细到工具类别；声明义务覆盖"使用—引用—未使用"三种情形（允许AI却未使用者也须声明），在澳高校中属最严格的披露设计；研究生端更将AI使用核查制度化嵌入每次进度审查与论文提交流程，并对评审专家下达评审过程禁用AI的反向禁令，规则双向约束师生两端，显性化程度极高。在认知协同维度，Teach HQ为教师提供逐场景的示范话术与"解释禁用理由"的沟通脚本，强调以教育对话而非监控为主轴；明确区分合同作弊与AI使用的伦理差异，防止污名化认知；Learn HQ设学生反馈渠道持续改进资源。在能力内化维度，学校构建Teach HQ（教师）与Learn HQ（学生）双平台资源体系，图书馆提供APA等格式的AI引用细则，研究生院实施AI能力与参与战略（GRAICE）；提供企业级受保护AI工具并警示免费工具的数据风险；考核改革强调真实性与脚手架式设计。三维协同体现"政策嵌入式"的精细治理风格。
+校内AI沙盒：是（提供企业级受保护的AI工具——以Microsoft Copilot为主的校园环境，并明示免费公共工具与校内受保护工具的边界）
+AI检测立场：未明确（公开政策文件未明确Turnitin AI检测等工具的立场，主要依靠考核条件约束、全过程声明制度与进度审查问询执行）

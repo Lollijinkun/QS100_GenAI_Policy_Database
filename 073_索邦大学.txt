@@ -1,0 +1,28 @@
+【索邦大学 - Sorbonne Université】
+QS排名：#73 | 国家/地区：法国 | 区域：欧洲
+发布日期：未检索到正式政策文件（2024年教学创新中心年度教学日以"IA et enseignement supérieur, enjeux et limites"为主题；2026年面向教师开展"L'IA générative à Sorbonne Université"问卷调查）
+发布机构：未检索到正式发布机构（相关教学活动由CAPSULE教学创新中心、索邦人工智能中心SCAI组织）
+政策来源：
+http://capsule.sorbonne-universite.fr/
+https://scai.sorbonne-universite.fr/public/sorbonneai
+官方文件名称：未检索到相关政策（校级正式GenAI使用政策/指南）
+政策模式：未明确
+
+—— 完整政策内容 ——
+
+未检索到相关政策。以下为检索过程中确认与GenAI治理相关、但非正式使用政策的官方信息，供参考：
+
+【检索到的相关动向（非政策文件）】
+1. CAPSULE教学创新中心（索邦大学理学院教学创新平台）于2024年将年度教学日主题定为"IA et enseignement supérieur, enjeux et limites"（AI与高等教育：议题与局限），并举办"Conf CAPSULE: Repenser les pratiques pédagogiques et scientifiques à l'ère de l'IA générative"（GenAI时代重思教学与学术实践）、"Café CAPSULE: Penser l'usage de l'IA générative avec les étudiantes et les étudiants"（与学生共同思考GenAI使用）等研讨活动；2026年面向全校教师发布"L'IA générative à Sorbonne Université"问卷调查，征集教师对GenAI的看法——表明校级正式政策或处于酝酿阶段，但目前公开渠道未见成文规范。
+2. SORBONNE.AI项目（由SCAI索邦人工智能中心运营，法国ANR"France 2030"计划资助）主要面向AI能力培养：为三大学院学生提供50余门在线模块化AI/机器学习课程（与Openclassrooms合作，可获职业能力证书）、开设数据科学与AI辅修、扩展硕士层次AI课程、面向在职人员的AI培训（MLIA等）——属于AI教育项目而非AI使用规范。
+3. 索邦大学阿布扎比分校（SUAD，独立治理）已实施《AI Usage Policy》、2025年9月起开设AI伦理使用必修课并改革考试规则，但该校区政策不适用于巴黎本部。
+4. 法国高等教育通行框架下，学术欺诈（fraude/plagiat）适用国家《教育法典》及大学纪律规定；巴黎本部各学院（UFR）可能在考试规章（règlement des examens）或课程层面有个别规定，但公开检索未见统一的校级GenAI条款。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+本次检索通过"sorbonne-universite.fr官网+法语关键词（charte IA générative / intégrité académique / évaluation fraude）"等多组查询，未能在索邦大学巴黎本部公开网络中定位到2024–2026年间正式发布的校级GenAI使用政策、指南或章程，故按"未检索到相关政策"处理。
+规则显性化维度：目前无可查证的校级成文边界、披露要求或处罚条款；检索证据显示学校仍处于政策酝酿期——2026年正对教师开展全校GenAI问卷调查，可推断正式规则尚在形成过程中，使用边界大概率暂由考试纪律的一般性反欺诈条款与院系裁量覆盖。
+认知协同维度：学校选择了"先对话、后立规"的路径——CAPSULE以年度教学日（2024年"AI与高等教育：议题与局限"）、专题研讨会、师生咖啡馆沙龙等形式持续搭建讨论场域，并通过全校问卷征集教师意见，呈现明显的共识建构取向，但尚未沉淀为透明可查的成文共识。
+能力内化维度：索邦的重心显著偏向AI能力供给而非使用规制——SORBONNE.AI以国家资助大规模铺设AI课程（5000名学生、50余门模块课、证书化培养），数据科学辅修与硕士AI课程扩容同步推进；但面向"负责任使用"的素养培训、技术支持平台（校园版AI工具）与评估改革措施均未检索到公开信息。
+校内AI沙盒：否（未检索到巴黎本部自研或采购的校园版AI工具平台）
+AI检测立场：未明确

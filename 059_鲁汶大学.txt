@@ -1,0 +1,46 @@
+【鲁汶大学 - KU Leuven】
+QS排名：#59 | 国家/地区：比利时 | 区域：欧洲
+发布日期：2023年–2025年（2023年发布欧洲首批GenAI教育与研究指南；现行教师版与学生版指南为2025-2026学年版）
+发布机构：鲁汶学习实验室（Leuven Learning Lab）、教育政策副校长办公室（Vice Rector for Educational Policy）、研究政策副校长办公室（Vice Rector for Research）
+政策来源：https://www.kuleuven.be/english/education/leuvenlearninglab/support/genai
+https://www.kuleuven.be/english/education/student/educational-tools
+https://nieuws.kuleuven.be/en/content/2023/ku-leuven-opts-for-responsible-use-of-generative-artificial-intelligence-in-research-and-education
+https://theo.kuleuven.be/en/students/genai-code-of-conduct-aj-2526-en-ftrw.docx
+官方文件名称：《Responsible use of Generative AI in our education - Guidelines for teaching staff 2025-2026》
+《Responsible use of generative Artificial Intelligence - Guidelines for students 2025-2026》
+《Code of conduct and transparency statement on the use of GenAI for KU Leuven-students (2025-2026)》
+《Guidelines for researchers on the use of GenAI》（2023）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Responsible use of Generative AI in our education》（教师指南，2025-2026学年）】
+1. 总体决策：KU Leuven决定在教育中促进负责任地使用GenAI，而非禁止（promote responsible use instead of banning）。
+2. 教师义务：教师应明确告知学生是否允许在作业（图像、写作、编程类作业）中使用GenAI；校级指南为兜底规则，仅在学院、课程项目或教师未作补充规定时适用。
+3. 透明度原则：学生须对GenAI使用保持透明，以便其知识、理解与技能得到公平正确的评估；使用GenAI而不透明披露，可依《教育与考试条例》（OER）第84条被认定为违规行为（irregularity）。
+4. 指南结构：信息告知与透明度指引、评估指引（如何评核结果、GenAI检测、OER相关规定）、面向未来的准备指引三大部分，每学年更新（2025-2026版附变更摘要演示文稿）。
+
+【文件2：《Responsible use of generative Artificial Intelligence》（学生指南，2025-2026学年）】
+1. 两条基本原则：（1）学生对所提交内容负全部责任；（2）学生应确保作业能使教师评估其已习得的能力。
+2. 科研诚信联动：欧洲科研诚信行为准则（2023修订版）同样适用——良好研究实践要求以符合学科规范的方式报告AI及自动化工具的使用；隐瞒AI使用构成科研诚信违规。
+3. 使用分级：（1）与既有工具用途类似、无需额外透明披露的使用（如语言助手、翻译工具）；（2）需要额外透明披露的使用（如生成代码）；（3）禁止的使用——因无法检验学生自身能力（如用释义工具改写非本人文本以掩盖抄袭）。
+4. 具体允许情形（2023年校级立场延续）：可用GenAI改进或重写写好的本人文本（不增加新内容）；可作为搜索机器人收集信息；经教师明确允许可由GenAI编写代码；逐字采用生成输出时必须正确标注来源（正文与参考文献表）。
+5. 课程差异：若作业目标是"学术写作"或"翻译"，可禁止使用GenAI；作业说明或课程无进一步规定时适用校级指南。
+6. 检测与核查：存在形式与内容上的多重指标可指向GenAI使用；学生随时可能被要求解释作业（部分）的创作过程，建议保留中间版本记录创作过程；考试委员会可要求学生就提交作业进行口头说明。
+7. 工具与隐私：使用M365 Copilot Chat须以KU Leuven账号登录，仅正确登录时隐私与数据才受保护。
+
+【文件3：《Code of conduct and transparency statement on the use of GenAI》（学生行为准则与透明声明，2025-2026学年）】
+1. 数据安全：不得在免费GenAI工具中输入敏感或个人数据；机密数据优先使用KU Leuven账号登录的M365 Copilot Chat，使用其他工具须绝对确定其不存储或复用输入数据；个人数据应匿名化或假名化；严格机密数据须先与教师或论文导师讨论；涉及NDA（保密协议）的数据或主题禁止使用GenAI；论文 embargo 期间须先与导师确认。
+2. 学术态度：以科学批判态度与GenAI互动并解读其输出；遵守OER第84条，报告或论文应反映本人的知识、理解与技能；抄袭规则同样适用于GenAI辅助成果。
+3. 披露建议：不确定是否应申报时，与教师或导师讨论；申报永远是更安全的选择——但申报不代表使用被允许，仍须遵守允许范围的规定。
+4. 演进声明：AI能力快速扩展，负责任的用法尚无全部答案；应保持开放而谨慎的心态，与教师、助教、导师及同伴沟通，共同学习。
+
+【文件4：2023年校级决策声明（研究+教育）】
+1. KU Leuven以开放心态将GenAI整合进研究与教学，是欧洲率先出台GenAI研究指南的大学；透明披露与输出核验为关键要求，特别关注个人数据与机密研究数据（AI平台不保证数据安全与保密）。
+2. 违规处理：OER第84条规定，任何（部分）妨碍或企图妨碍对本人或他人知识、理解或技能正确评估的行为均属违规，可处以适当处罚；未经授权的GenAI使用纳入此条款；依第85条程序处理。
+3. 核查手段：教师可要求学生额外口头说明以考察其知识或解释文本形成过程；大学所用抄袭检测软件持续演进并可筛查GenAI使用。
+
+——————
+描述：在规则显性化维度，鲁汶大学是欧洲规则体系最完备的高校之一：2023年即出台研究与教育双线指南，确立"负责任使用而非禁止"的校级立场；现行2025-2026学年版将规则分为"无需披露/需要披露/禁止"三级，配合OER第84条（违规）与第85条（程序）提供明确的处罚依据；教师须明示课程规则，校级指南兜底，学院与课程可基于学习目标加码（如学术写作课禁用），层级清晰。在认知协同维度，学校以荷兰语/英语双语发布全部文件，每年更新并附变更摘要（2025-2026版提供演示文稿），保持政策与社区同步；学生行为准则采用"申报永远更安全"的引导性表述，鼓励不确定时与教师对话；校长、教育与研究两位副校长公开阐释立场，Learning Lab持续运营支持页面，对话渠道制度化。在能力内化维度，学校将AI使用与欧洲科研诚信准则衔接，把"能解释自己的创作过程"作为学术诚信能力的一部分，建议学生保留中间版本；提供受数据保护的M365 Copilot Chat作为合规工具入口；教师指南包含评估设计与"面向未来"的课程改革指引，承认AI能力演进未定，以持续学习姿态推进教学评估适应，学生素养培养聚焦批判性输出评估与透明披露习惯的养成。
+校内AI沙盒：是（师生以KU Leuven账号登录使用M365 Copilot Chat，数据受大学保护；作为处理机密数据的推荐工具）
+AI检测立场：谨慎限制（承认存在指向AI使用的形式与内容指标，所用抄袭检测软件可持续筛查GenAI；但主要核查手段为教师口头质询与学生创作过程举证，强调综合判定）

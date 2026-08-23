@@ -1,0 +1,36 @@
+【哥伦比亚大学 - Columbia】
+QS排名：#43 | 国家/地区：美国 | 区域：北美
+发布日期：2024年（教务长办公室政策，2024年8月前已发布并经国际比较研究确认）；2024–2025年（教学中心配套指南持续更新）
+发布机构：教务长办公室/高级副教务长办公室（Office of the Provost / Office of the Senior Vice Provost）；教学中心（Center for Teaching and Learning, CTL）；CUIT与AI Team
+政策来源：https://provost.columbia.edu/content/office-senior-vice-provost/ai-policy
+https://provost.columbia.edu/content/generative-ai
+https://ai.ctl.columbia.edu?p=4658/
+https://ai.ctl.columbia.edu/explore/transparent-ai-guidance
+官方文件名称：《Generative AI Policy》
+《Developing AI Syllabus Statements and Communicating with Students about AI》
+《Clear and Transparent AI Guidance》
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《Generative AI Policy》（教务长办公室）】
+1. 学生规则：若任课教师未明确声明许可，禁止使用生成式AI工具完成作业或考试；未经授权使用AI将按"未经授权的帮助和/或抄袭"处理（《Standards and Discipline》第11页）。鼓励学生主动与教师沟通课程期望。
+2. 教师规则：至少应在学期初通过教学大纲、政策文件与课堂讨论明确AI工具的适当使用方式；允许使用时应鼓励学生注明并引用AI应用；建议制定课程级AI政策，明确何为适当与不适当使用；鼓励与学生共同讨论、建立伙伴关系。
+3. 科研规则：适用于全校科研活动——使用生成式AI须在方法、致谢等处透明披露；研究者对AI生成内容的准确性负全责；须遵守期刊、资助机构与专业学会政策（如Science明确禁止AI生成的文本、图像）；不得向AI工具上传未发表研究数据或机密信息；NIH、NSF等禁止使用生成式AI进行同行评审；不得输入研究对象的个人信息。
+4. 工具治理：AI Team公布经CUIT与采购部门审核的"大学批准应用"清单，社区成员须在批准范围内使用；有说服力业务需求可申请例外；获批工具应选择退出训练数据收集（opt out of training）。
+5. 数据保护：机密信息不得输入未获批AI工具。
+【文件2：CTL《Developing AI Syllabus Statements》等教学指南】
+1. 三档大纲声明模板：完全鼓励型（允许所有作业使用AI，但须注明引用，违规视为学术不端）；混合型（默认不允许，特定作业允许或鼓励，须注明引用）；最严格限制型（任何阶段严禁使用AI工具，违规视为学术不端）。
+2. 建议按作业逐项细化政策（如允许用AI做学习指南但不许生成论文回答）。
+3. 五级AI评估量表（AIAS）：No AI / AI Planning（构思提纲）/ AI Collaboration（修改反馈）/ Full AI / AI Exploration。
+4. 技能型AI许可表：按技能标注"自由允许无需披露/允许但须披露/禁止"（如Grammarly校对可自由使用；AI研究助手Perplexity禁止；AI生成完整初稿须披露）。
+5. 沟通机制：政策应在学期初说明、贯穿学期反复提醒；鼓励师生共同制定政策；疑似违规须通过Academic Integrity Violation Referral form尽快上报Student Conduct。
+6. AI检测工具立场：存在误识别风险，应谨慎使用、仅作为多种手段之一；检测结果只能作为参考线索而非评分依据；使用检测工具须纳入课程政策讨论并告知学生。
+7. 支持体系：CTL提供个人咨询、Faculty AI Labs、AI Learning Communities；《Promoting Academic Integrity》教师手册。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，哥伦比亚大学采取"校级默认禁止+教师授权例外"的清晰规则：未经教师明确许可使用AI完成作业或考试即构成学术不端，并直接挂钩《Standards and Discipline》的抄袭条款，处罚路径明确。CTL进一步提供三档大纲模板、五级AIAS量表与技能许可表，使披露要求、使用边界可细化到每门课、每项作业乃至每个技能；科研场景的规则（透明披露、准确性责任、期刊与资助机构合规、机密数据禁入）也逐条列明，学科差异通过"课程自主+院系数规"方式容纳。
+认知协同方面，政策由教务长召集跨部门教师与高级行政人员工作组制定，具备校级共识基础；指南反复强调师生对话——教师需在学期初、作业布置前持续沟通政策理由，鼓励师生共同定义"适当使用"；违规处理经由Student Conduct正式举报程序，学生亦被鼓励主动询问期望，形成双向反馈渠道；检测工具的使用被要求事先告知学生，体现程序透明。
+能力内化方面，CTL形成较完整支持体系：AI教学入门指导、一对一咨询、Faculty AI Labs、AI Learning Communities及大纲模板库；学校以AIAS等框架引导教师将评估设计从"防AI"转向"分级用AI"，推动评估改革；工具层面由CUIT审核公布批准清单并退出数据训练，兼顾安全与创新。整体上哥大完成了从原则宣示到操作工具的转化。
+校内AI沙盒：是
+AI检测立场：谨慎限制

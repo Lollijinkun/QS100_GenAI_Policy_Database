@@ -1,0 +1,36 @@
+【香港理工大学 - PolyU】
+QS排名：#50 | 国家/地区：中国香港 | 区域：东亚
+发布日期：2023年（《学生指南》自2022/23学年夏季学期起生效）；2025年2月21日（更新版，澄清AI翻译工具立场）；2026年5月（图书馆引用版本更新）
+发布机构：副校长（教育）办公室（VP(EDU)）；教务处（Academic Registry, AR）；教育发展中心（Educational Development Centre, EDC）；大学图书馆
+政策来源：https://www.polyu.edu.hk/ar/students-in-taught-programmes/notices-to-students/2025/2025-02-21_guidelines-for-students-on-the-use-of-generative-artificial-intelligence/
+https://www.polyu.edu.hk/ar/Students-in-Taught-Programmes/Use-of-GenAI?sc_lang=tc
+https://www.polyu.edu.hk/edc/Explore-a-topic/Academic-Integrity
+https://libguides.lb.polyu.edu.hk/c.php?g=933647&p=7187940
+官方文件名称：《Guidelines for Students on the Use of Generative Artificial Intelligence》（Effective from 2022/23 Summer Term；Updates 2025）
+《Honour Declaration Form for Works Submitted for Assessment》
+政策模式：混合（总体采取开放允许立场，教师保留限制权，使用须声明）
+
+—— 完整政策内容 ——
+【文件1：《Guidelines for Students on the Use of Generative Artificial Intelligence》及2025年更新】
+1. 基本立场：PolyU对GenAI在教育中的应用持开放与前瞻立场，视其为教育中的积极与创造性力量；自2023/24学年第一学期起，GenAI成为学习、教学与评估的常态组成部分；在拥抱新技术的同时，坚持学生在一切考核形式中遵守高标准的学术诚信，《学生行为守则》与学术诚信政策适用于GenAI使用。
+2. 核心原则：学生提交考核的作品必须是本人作品（YOUR OWN WORK）——即须为原创性智力创造，整体内容代表学生自己的思想表达，而非他人作品或AI生成材料的复制件；作品中使用的任何AI生成材料（包括文本、图像与翻译）均须恰当引用标注。
+3. 教师酌情限制权：科目教师有权限制AI工具和/或AI生成材料的使用；如有限制，教师会在作业简介（assignment briefs）中清晰告知学生；学生有疑问应咨询任课教师。
+4. 2025年2月更新要点：澄清学校对AI翻译工具在考核中使用的立场——AI翻译与AI生成文本同等对待，须引用；更新荣誉声明（Honour Declaration）模板。
+5. 作弊界定：让GenAI代做作业等同于让他人代做作业；复制AI生成内容等同于抄袭他人作品，两者均属作弊并可被处罚（可致减分、科目不及格、停学乃至开除）。
+6. 使用建议：可用GenAI头脑风暴与生成想法；使用前核实AI内容的事实准确性；AI内容须与其他来源结合；不得仅依赖AI作为信息来源；不得让AI代写论文或作业；不得向AI工具输入个人或机密信息；AI协助须列入参考文献。
+7. 过程留痕：建议保留研究过程痕迹（草稿、批注文献、图表、笔记），可用云端工具（Google Docs、OneDrive）版本历史记录进展以证明真实性。
+【文件2：EDC学术诚信专题与荣誉声明制度】
+1. 荣誉声明表（Honour Declaration Form）：供学系、课程与科目教师使用，向学生传达学术诚信要求与违规后果，教育学生负责任地使用GenAI生成文本与媒体；表格非强制，但可帮助教师了解学生作业中GenAI使用情况，支持学生正确、合乎伦理地使用。
+2. 评估设计指导：教师设计考核时应认真考虑学术诚信；若允许学生使用GenAI辅助完成作业，须明确说明可使用程度；可采用Furze等开发的AIAS（AI Assessment Scale）五级框架沟通允许程度；应重新设计作业使GenAI"辅助而非代做"。
+3. 引用要求：学生须按公认学术惯例声明作业中GenAI工具的使用；教师须明确所需引用格式（图书馆提供APA、MLA等AI引用指南；另提供aiTARAS学术写作AI披露框架模板）。
+【文件3：支持设施】
+1. AI Playground（BC401室）：学校设立并维护一组最新GenAI工具，供教师与学生获得实践经验，支持学生探索GenAI的可能性。
+2. 教师专业发展：EDC开设"生成式AI时代的考核再设计"等工作坊与CPD活动。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，PolyU是亚洲高校中规则文本最完整的案例之一：以"开放允许+教师限制权"为总体架构，"作品必须是本人作品"原则与"AI生成材料（含翻译）必须引用"的披露义务表述明确；作弊界定采用类比规则（AI代做=他人代做，复制AI=抄袭），直接衔接既有《学生行为守则》与学术诚信政策的处罚体系（减分、不及格、停学、开除）；2025年更新专门针对AI翻译工具澄清立场，显示规则随实践问题迭代；使用边界通过作业简介、AIAS五级框架细化到具体考核任务。
+认知协同方面，指南由副校长（教育）署名向全体学生发布，渠道正式权威；更新版直接回应"AI翻译是否算数"的真实争议，体现反馈响应；荣誉声明表作为师生沟通工具而非强制措施，强调教育功能；EDC、图书馆、教务处多部门协同发布配套资源；教师被要求向学生说明限制理由，学生被引导主动咨询，沟通机制双向畅通。
+能力内化方面，支持体系立体：AI Playground提供免门槛的最新工具体验环境；EDC为教师开设考核再设计工作坊；图书馆建设AI素养与引用指南资源；学校倡导过程留痕（草稿与版本历史）以训练学生证明学习真实性的能力；评估改革上以AIAS框架引导教师精确分级授权，从"能否用"转向"用到什么程度"，实现规则与能力培养的耦合。
+校内AI沙盒：是（学校于BC401设立AI Playground，维护一组最新GenAI工具供师生使用）
+AI检测立场：未明确

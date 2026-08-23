@@ -1,0 +1,45 @@
+【苏黎世联邦理工学院 - ETH Zurich】
+QS排名：#8 | 国家/地区：瑞士 | 区域：欧洲
+发布日期：2024年秋季学期（《Generative AI in Teaching and Learning – Guidelines》正式发布）；2024年12月（指南更新：关于GenAI声明的澄清与文字修订）；原创性声明同步修订
+发布机构：校长委员会/教学部（Rectorate）牵头；教学与学习单位（Unit for Teaching and Learning, UTL）负责教师培训；ETH图书馆负责学术写作与剽窃指导；纪律事务依《ETH纪律处分条例》（Disziplinarverordnung）
+政策来源：https://ethz.ch/en/the-eth-zurich/education/ai-in-education.html
+https://ethz.ch/en/the-eth-zurich/education/ai-in-education/academic-integrity.html
+http://library.ethz.ch/en/scientific-writing/plagiat-und-kuenstliche-intelligenz-ki.html
+https://news.ethz.ch/d/d.html?l00b7x3y00wfkubid0000l3i000000000zvdq4l2nvhv7yosgemhzqt0000bvq00b000000codiwdo
+官方文件名称：《Generative AI in Teaching and Learning – Guidelines》
+《AI in Teaching and Learning》（专题页面，分学生/教师/校方立场）
+《Academic Integrity》（AI in Education专页）
+《Declaration of originality》（含AI使用声明选项，本硕与博士版本）
+《Plagiarism and generative Artificial Intelligence》（ETH Library）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative AI in Teaching and Learning – Guidelines》与专题页面（2024年秋发布，2024年12月更新）】
+1. 三原则：ETH倡导在教学情境中主动而负责任地使用GenAI，以"责任（Responsibility）、透明（Transparency）、公平（Fairness）"维护学术诚信。
+2. 对学生的要求：（责任）对提交内容负责，与教师讨论是否及如何使用GenAI并明确声明方式，彻底核查AI生成内容的正确性与剽窃风险；考核（performance assessments）必须独立、亲自完成，GenAI仅起辅助作用，不得替代个人努力。（透明）公开GenAI使用情况，按正确格式规范说明所用工具及用于工作的哪一部分。（公平）尊重所处理内容的隐私与版权，未经许可不得向商用GenAI客户端披露受版权保护、私人或机密信息。
+3. 对教师的要求：理解GenAI功能与工具并相应调整教学与考核策略；AI生成的教学材料须经教师质量把关（含偏见检查）；由教师决定课程与考核中是否及如何使用GenAI；向学生清晰说明允许情形并指导如何透明使用；以身作则在自己的文档与教学材料中公开AI使用；确保所用工具符合数据保护与学校政策。
+4. 校方立场：鼓励创新并优先责任、透明、公平；开设专门课程支持师生提升GenAI技能；通过Innovedum基金资助AI教学项目；使学生与员工适应AI化劳动市场；持续监测技术与伦理监管发展并定期修订指南。
+
+【文件2：《Academic Integrity》专页与《Declaration of originality》】
+1. 规则制定分权：教师应为课程作业、项目与考核制定GenAI使用规则，无放之四海皆准的方案，师生清晰沟通至关重要；规则制定可作为课程讨论的一部分，共同商定务实公平的方案并记录在案。
+2. 原创性声明修订：ETH的本硕与博士原创性声明均已加入AI条款，提供两个选项——"未使用生成式AI技术"或"已与导师约定将生成式AI作为工具使用并完成来源声明"；选项及执行须事先明确约定。
+3. 违规处理：违反教师规定使用AI工具或未声明使用，按《ETH纪律处分条例》给予纪律处分。
+4. AI检测立场：谨慎限制（对GenAI生成内容的技术识别目前不可靠且未来可能仍不可靠，因此不应信任此类方法。）
+5. 培训资源：博士项目开设伦理与科研诚信课程（含GenAI负责任使用）；ETHics资源平台提供GenAI科研案例库；ETH研究文集出版《Cases for Research Integrity: Generative AI》两卷。
+
+【文件3：《Plagiarism and generative Artificial Intelligence》（ETH图书馆）】
+1. 作者责任：作者须批判审查AI工具的每一项输出，核实事实、来源、引用、链接与格式；AI工具不能满足ETH诚信准则（RSETHZ 414, Art. 14）对作者身份的要求（须对研究计划、执行、控制或评估作出重要个人贡献），故AI不能列为作者。
+2. 声明义务：本硕学生每篇学位论文（视情况含学期论文）须附签署的原创性声明，其中包含AI技术使用披露；未声明使用构成特殊形式的代笔（ghostwriting），除非与导师有明确书面约定不声明，否则构成对读者的欺骗，可能触发纪律程序。
+3. 声明要素：所用工具、时间、任务与用于作品的哪些部分；可将聊天记录、提示词或生成文本作为附录；建议使用AI Usage Cards等工具制作声明表。
+4. 科研延伸：研究者还须遵守资助机构（如SNSF）、院系、学科与出版方的AI指南；警惕幻觉与虚构引用，直接引语须逐字核对；文献检索建议使用专门科研AI工具。
+
+【配套支持】UTL自2024年秋季开设"GenAI in Teaching and Learning"工作坊；ETH图书馆开设"用AI工具改进学术写作"课程；Microsoft Copilot纳入标准微软许可，ETH账号登录后处于受保护环境，输入不用于模型训练；咨询邮箱 ai-edu@ethz.ch。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：ETH的规则显性化以"三原则＋双轨制度"呈现：责任、透明、公平三原则统领全校；制度层面将AI使用嵌回既有法律框架——考核规则、原创性声明（新增"未使用/经约定使用"二选一选项）与《纪律处分条例》，使违规（未授权使用或未声明）直接对接正式处分，无需另立新法。使用边界显性分权给教师（课程自定规则）并要求书面约定；作者身份规则（AI不得为作者，援引诚信准则Art.14）与声明要素（工具、时间、任务、部分、聊天记录附录）高度细化。对AI检测的立场亦显性声明"技术识别不可靠、不应信任"，排除技术定罪路径。
+认知协同维度：指南源于前期全校调查（教师疑问与支持需求），发布后持续监测修订（2024年12月澄清声明条款）；鼓励教师将规则制定作为课堂讨论内容、师生共同商定务实方案，共识建构直接嵌入教学过程；设 ai-edu@ethz.ch 咨询通道；图书馆、UTL、纪律事务网站多入口公开政策，透明度与可及性俱佳。
+能力内化维度：培训体系完整——UTL教师工作坊、图书馆"AI学术写作"课程、博士伦理与科研诚信课程；ETHics资源平台与两卷《Cases for Research Integrity: Generative AI》提供案例教学；技术上提供ETH账号受保护的Microsoft Copilot（输入不用于训练）与图书馆科研AI工具导航；Innovedum基金资助AI教学创新；评估改革通过"教师自定考核规则＋原创性声明AI条款＋反检测立场"引导院系重新设计考核与声明流程，将诚信建设落在制度文件而非技术监控。
+校内AI沙盒：是（Microsoft Copilot纳入ETH标准微软许可，ETH账号登录即处受保护环境，输入不用于模型训练；另有ETH图书馆AI工具与服务导航）
+AI检测立场：谨慎限制（官方明确声明：GenAI生成内容的技术识别目前不可靠、未来可能仍不可靠，不应信任此类方法）

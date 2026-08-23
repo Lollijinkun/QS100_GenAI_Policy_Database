@@ -1,0 +1,33 @@
+【法赫德国王石油与矿业大学 - KFUPM】
+QS排名：#63 | 国家/地区：沙特阿拉伯 | 区域：中东
+发布日期：2025年（2025年初宣布与OpenAI合作引入ChatGPT Edu；2025年8月OpenAI团队到访，"教学周2025"主题活动"Teaching with AI"）
+发布机构：KFUPM校长办公室 / 校新闻中心（学术使用规范细则未见公开发布）
+政策来源：https://news.kfupm.edu.sa/news/kfupm-becomes-first-saudi-university-to-launch-chatgpt-edu/75/
+http://news.kfupm.edu.sa/news/kfupm-hosts-openai-a-new-era-for-ai-education/171/
+https://sponsored.chronicle.com/kfupms-reinvention/index.html
+官方文件名称：《KFUPM becomes first Saudi University to launch ChatGPT Edu》（官方新闻公告）
+《KFUPM Hosts OpenAI: A New Era for AI Education》（官方新闻公告）
+政策模式：未明确（面向课堂/作业/考试的显性GenAI使用规范未检索到；学校整体战略为积极拥抱AI）
+
+—— 完整政策内容 ——
+
+【文件1：《KFUPM becomes first Saudi University to launch ChatGPT Edu》（2025年）】
+1. KFUPM宣布与OpenAI合作，成为沙特阿拉伯第一所引入ChatGPT Edu（教育专用AI平台）的大学，面向全体教职员工、学生和研究人员开放安全访问。
+2. 该平台旨在支持个性化学习、加速学术研究、促进协同创新；双方承诺合作将AI伦理、数据隐私和学术诚信置于优先位置，确保校园内负责任的AI采用。
+3. 校长Muhammad Al-Saggaf表示："我们相信AI之于这一代人，正如数学之于前几代人——是所有学科的基础素养。"
+
+【文件2：《KFUPM Hosts OpenAI: A New Era for AI Education》（2025年8月）】
+1. 2025年8月10日OpenAI团队首次正式访问沙特，到访KFUPM，主题为"Teaching with AI"，属学校"Reporting Week 2025"活动。
+2. 公告重申：在引入ChatGPT Edu之前，KFUPM已推出AI+X™教育模式，将AI与所有学科融合，全体学生毕业时需同时具备AI专长与本专业学识。
+
+【文件3：AI+X™课程体系（背景性制度安排）】
+1. AI+X™框架要求所有学生无论专业，先夯实AI基础（Python/C编程、数据科学导论、AI导论等课程）再进入专业学习。
+2. 学校新设95个AI相关学术项目（人工智能与机器学习、网络安全与区块链、量子计算、机器人与自主系统等），并支持沙特2030年培养2万名AI技能人才的国家目标。
+
+说明：经检索，KFUPM未公开发布针对课堂、作业、考试、论文环节的生成式AI使用细则（如允许/禁止边界、披露要求、违规处罚等）。学校官网公开的主要是AI战略与ChatGPT Edu部署信息。学术诚信具体规范可能通过内部教务系统或课程大纲（syllabus）层面管理，公开网页未检索到。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+检索过程：以"KFUPM generative AI policy""KFUPM artificial intelligence academic integrity ChatGPT（site:kfupm.edu.sa）"等关键词检索两轮，命中结果集中于学校AI战略新闻与ChatGPT Edu部署公告，未发现公开的GenAI学术使用细则文件。在规则显性化维度，KFUPM公开政策未明确课堂、作业、考试中的AI使用边界、披露要求与违规处罚，仅在ChatGPT Edu合作公告中原则性承诺"AI伦理、数据隐私与学术诚信优先"，规则显性化程度低，具体边界可能下沉至课程大纲层面。在认知协同维度，学校通过高规格新闻传播（校长公开表态、OpenAI高层互访、承办2026年RHE全球高教大会）塑造"AI是基础性素养"的校园共识，透明度主要体现在战略层面而非规则层面；争议处理与反馈渠道未见公开。在能力内化维度，KFUPM表现突出：AI+X™模式将AI课程设为全体学生必修基础，ChatGPT Edu全校部署提供统一技术平台，95个新设AI学位项目与SDAIA-KFUPM人工智能研究中心构成完整培养链条，体现"工具+课程+学位"三位一体的能力内化路径。
+校内AI沙盒：是（全校部署ChatGPT Edu，沙特首所；另有AI+X™平台）
+AI检测立场：未明确

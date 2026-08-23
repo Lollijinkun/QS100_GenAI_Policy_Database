@@ -1,0 +1,47 @@
+【都柏林圣三一学院 - TCD】
+QS排名：#75 | 国家/地区：爱尔兰 | 区域：欧洲
+发布日期：2024年（《College Statement on Artificial Intelligence and Generative AI in Teaching, Learning, Assessment & Research》）；2025年7月、2026年7月（语言文文化学院SLLCS指南先后更新）；2025/26学年（本科手册模板纳入统一AI声明文本）
+发布机构：学院层面（College，校级声明）/ 三一学院图书馆（Library，引用与承认指南）/ 各学院（如语言文文化学院SLLCS、数学学院）
+政策来源：
+https://www.tcd.ie/langs-lits-cultures/current-students/ai-guidelines
+https://libguides.tcd.ie/gen-ai/
+https://www.tcd.ie/media/tcd/about/policies/docs/ug-handbook-template-25_26.docx
+https://maths.tcd.ie/courses/Postgrad_Handbook_2526.pdf
+官方文件名称：
+《College Statement on Artificial Intelligence and Generative AI in Teaching, Learning, Assessment & Research (2024)》
+《Library guidelines on acknowledging and referencing GenAI》（图书馆LibGuide）
+《Guidelines on the use of GenAI》（School of Languages, Literatures and Cultural Studies）
+《Academic Integrity Policy》
+政策模式：混合（校级默认允许——"除非项目手册另有说明，允许使用GenAI"，但须承认并引用；学院/模块可加严直至禁止）
+
+—— 完整政策内容 ——
+
+【文件1：《College Statement on Artificial Intelligence and Generative AI in Teaching, Learning, Assessment & Research (2024)》及本科手册统一声明】
+1. 校级默认规则：与学院2024年声明一致，"允许使用GenAI，除非（项目手册）另有说明"；凡以GenAI输出为学生的文档或工作成果提供素材的，该使用须按图书馆《承认与引用GenAI指南》予以承认并适当引用。
+2. 学术诚信定性：从学术诚信角度，学生若将GenAI工具生成的内容作为自己的作品提交，即构成抄袭（plagiarism），属于《College Academic Integrity Policy》定义的学术不端。
+3. 院系裁量：教师/学院若希望对特定模块的GenAI使用施加其他限制，必须在Blackboard虚拟学习环境的模块描述和/或项目手册中明确说明；各本科项目手册被要求"立即更新"纳入上述统一声明文本。
+
+【文件2：《Library guidelines on acknowledging and referencing GenAI》（图书馆LibGuide）】
+1. 使用前提：GenAI的使用是被允许的，除非课程手册另有说明；但必须（至少）按本LibGuide的指引承认其使用。
+2. 承认与引用规范：GenAI尚在快速演变，如何承认与引用尚无普遍共识，本指南将持续审查更新；引用GenAI须遵循作业所用引文体系（Chicago、Harvard、APA、MLA等）的相应格式；图书馆提供针对GenAI的承认（acknowledging）与引用（referencing）的具体做法。
+3. 配套资源：三一学院设"Generative Artificial Intelligence (GenAI) Hub"提供GenAI概念、原理、局限与风险的总体介绍；学术诚信另有专门LibGuide及提交作业的封面声明（coversheet declaration）。
+
+【文件3：《Guidelines on the use of GenAI》（语言文文化学院SLLCS，2025年7月更新，2026年7月再更新）】
+1. 学院收紧规则：大学政策规定"除非项目手册另有说明，允许使用GenAI"；但SLLCS不允许在评估性学生作业中使用GenAI，除非模块协调员对该特定评估明确允许。
+2. 违规情形：GenAI输出用于评估作业，若替代或欺骗性地冒充学生本人作品，或在明确允许的评估中未清楚标明，即构成违反学术诚信；由于GenAI输出不归属于学生，不能作为评估论证的基础——不得用GenAI输出构建论文的论点（thesis）、引言或结论。
+3. 封面声明：所有评估作业须附SLLCS评估封面页，要求学生声明在评估过程中是否以任何方式使用过GenAI——包括规划、搭脚手架或编辑环节；该问题须如实、足够详细地回答；若学生否认使用而评分者发现使用证据，仅此一项即按违反学术诚信处理。
+4. 允许情形下的义务：若模块允许，使用须在封面页声明，且所有使用实例须在正文中以文内引用或脚注适当标明；所有提示词（prompts）及对输出的修改须列入附录（位于参考文献后、标题"Citations of AI"，逐条编号列出每个prompt及其AI回复全文），以便评分者判断哪些工作是学生本人的；该附录不计入字数；未做到即构成违反学术诚信，按《Trinity's Academic Integrity Policy》处理。
+5. 教育理念：评估意在让学生基于既有知识与模块所学展示理解；用GenAI虚报知识技能水平会颠覆学习过程，最终使学生无法发展学位所要求的批判技能，是在欺骗自己；学院期望学生依靠自己的头脑完成作业，发展自身技能与能力，以思想的灵活性与独立性面对快速变化的世界。
+6. 写作技能倡议：正因为某种（较低层次的）写作已可由GenAI完成，未来雇主将寻找写作、研究与论证能力超越GenAI工具的人；学生更应磨炼这些技能，不应让AI抑制好奇心与学习成长的决心。
+7. 检测与调查程序：若评分者怀疑未声明/不当使用GenAI，学生可能被要求参加调查会议，就作品的形式与内容及所属学科总体接受考察；若评分者仍不满意，可升级为学术诚信调查，适用大学标准程序；评分者会留意可疑信息与体现GenAI典型弱点的段落，错误和/或编造的信息将被扣分——恰当引用GenAI可保护你不被认定抄袭，但不能保护你免受其错误之害，故应独立核实GenAI提供的信息（核实后宜直接引用核实所用来源，而非GenAI本身）。
+
+【文件4：学院执行示例——数学学院研究生手册（2025/26）】
+完全采用校级统一声明：与学院2024年声明一致，允许使用GenAI除非另有说明；使用须按图书馆指南承认并适当引用；将GenAI生成内容冒充本人作品即抄袭；学院如对特定模块设限，须在Blackboard模块描述和/或项目手册中明确。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度上，TCD确立了爱尔兰高校中较典型的"默认允许+声明引用"校级模式：2024年学院声明将默认规则统一为"除非项目手册另有说明即允许"，并把"承认+按图书馆规范引用"设为最低义务，冒充作品即抄袭的定性清晰；同时以"立即更新手册"的行政指令保证规则在所有项目中显性落地。院系可加严：SLLCS反转为"默认禁止、模块允许例外"，且规则颗粒度极高——覆盖规划、脚手架、编辑全环节的封面声明、文内引用、附录全文留存prompt与输出、不计字数等，披露制度在本批高校中最为细致；违规出口统一为学术诚信政策与调查会议程序。
+认知协同维度上，学校承认"GenAI如何承认与引用尚无普遍共识"，以指南持续审查更新的开放姿态与技术演进保持对话；通过GenAI Hub、图书馆LibGuide、教学声明等多渠道公开政策；SLLCS的指南还直接对学生进行价值沟通（解释为何虚报技能是"欺骗自己"、为何雇主会寻求超越AI的能力），将规则教育与学习意义建构结合；调查会议机制给予学生当面申辩与接受考察的机会，体现程序性对话。
+能力内化维度上，图书馆提供跨引文体系（Chicago/Harvard/APA/MLA）的AI引用指南与封面声明模板，将素养培养落实为可操作的学术技能；GenAI Hub承担概念普及职能；院系指南明确倡导"独立核实AI信息并改引原始来源"的高阶学术习惯，并以"雇主期待超越AI的写作研究能力"激励学生主动锤炼能力；但检索未见学校提供自研或采购的校园版AI工具平台，也未见系统的教师培训项目信息，技术支持体系相对薄弱。
+校内AI沙盒：否（设有GenAI Hub资源平台，但未检索到自研或采购的校园版AI工具）
+AI检测立场：未明确（SLLCS采用"评分者识别+调查会议考察"的人工核实路径，未见对Turnitin AI等检测工具的统一立场）

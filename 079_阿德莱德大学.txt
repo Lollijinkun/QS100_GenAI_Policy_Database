@@ -1,0 +1,31 @@
+【阿德莱德大学 - Adelaide】
+QS排名：#79 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2025年1月14日（《学术诚信政策》及《学术不端程序》生效）；2024–2025年（研究型高等学位GenAI使用指南）
+发布机构：学术副校长办公室（Deputy Vice Chancellor – Academic）、研究生院（Graduate Research School）、教育政策与合规部门
+政策来源：https://www.adelaide.edu.au/about/policies/academic-integrity-policy/academic-misconduct-procedure/
+https://www.adelaide.edu.au/student/academic-skills/academic-integrity-for-students/academic-integrity-ambassadors
+https://www.adelaide.edu.au/graduate-research/ua/media/4102/guidelines-for-use-of-generative-ai-in-the-higher-degree-by-research.pdf
+https://adelaide.edu.au/research/graduate-research-school/graduate-research-handbook/conduct-of-research
+官方文件名称：《Academic Integrity Policy》
+《Academic Misconduct Procedure》
+《Guidelines for Use of Generative AI in the Higher Degree by Research》
+政策模式：混合
+
+—— 完整政策内容 ——
+（注：阿德莱德大学与南澳大学合并组建新阿德莱德大学（Adelaide University），以下政策自2025年1月起以新大学名义生效，适用于原阿德莱德大学体系学生。）
+
+【文件1：《Academic Integrity Policy》及《Academic Misconduct Procedure》（2025年1月14日生效）】
+1. "AI不当使用"被明确定义为学术不端，包括：将GenAI生成（或部分生成）的作品当作本人成果提交；使用AI生成信息而不致谢或标注来源；利用AI或数字工具提交严重失实反映本人能力水平的作品；利用数字工具掩盖剽窃、串通、抄袭、合同代写等任何学术不端行为。
+2. 违规认定采用"或然性权衡"（balance of probabilities）证明标准，保障自然公正与程序公平；区分"学术实践不良"（技能不足、教育性处理）与"学术不端"。
+3. 课程层面：教师可就AI或翻译软件等工具设定课程规则；任何AI使用须合乎伦理、负责任并遵守各考核任务条件，超出考核条件使用即违反学术行为准则。
+4. 政策适用于全体大学社区成员；承诺以公平透明、无偏见方式处理不端指控，任何人可善意提出关切而不受歧视。
+
+【文件2：《Guidelines for Use of Generative AI in the Higher Degree by Research》（研究型高等学位GenAI使用指南）】
+5. 必须事项：与导师讨论AI使用；自行留存使用记录（所用程序/应用、日期、提示词），导师、校方人员、考官等提出关切时须出示；在学位论文致谢页加入"AI使用声明"（提供标准句式，如"本论文使用GenAI改进表述清晰度，含日期的使用记录可应要求提供"）；在内部研究产出（报告、研究计划等）与外部发表中按适当方式声明AI使用，出版方有要求的从其要求。
+6. 禁止事项：不得用AI生成学位论文内容（除非作为引文并加以引用）；不得用AI翻译大段文字；不得向AI工具上传敏感、受版权保护或机密信息及未受保护的知识产权。
+7. 配套资源：图书馆《How Do I Guide: Artificial Intelligence》、《Academic Integrity: Working with Artificial Intelligence》学生资源、《Integrity in Research Writing》课程（含GenAI研究写作模块）；研究生须完成Epigeum研究诚信必修课程。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：规则显性化方面，阿德莱德大学将"AI不当使用"直接写入学术诚信政策的学术不端定义，四种禁止情形（冒名提交、未声明使用、能力失实、掩盖不端）边界清楚；研究型学位指南对"必须做"（与导师商议、留痕、致谢声明）与"禁止做"（生成论文内容、大段翻译、上传敏感数据）作出双向列举，披露要求细至声明句式与记录要素，处罚标准（或然性权衡）与程序保障明确；课程层面授权教师设定细则以容纳学科差异。认知协同方面，政策经副校长层级批准、教育政策与合规部门统一管理，区分"实践不良"与"不端"体现教育优先的共识导向；研究生院通过手册、课程与导师制构建沟通渠道，学生可通过学术诚信大使等机制参与文化建设，但学生参与政策制定的公开机制与专门反馈渠道在检索材料中体现有限。能力内化方面，研究生须完成Epigeum研究诚信必修课，配套图书馆AI指南、学术诚信AI专题资源与研究写作诚信课程（含GenAI模块），形成"课程+指南+导师"的培养链；技术支持上提供LabArchives电子实验记录等合规工具；教学评估改革信息相对较少，整体呈"研究培养环节先行、课程教学跟随"的布局。
+校内AI沙盒：否
+AI检测立场：未明确

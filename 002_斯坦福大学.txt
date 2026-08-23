@@ -1,0 +1,51 @@
+【斯坦福大学 - Stanford】
+QS排名：#2 | 国家/地区：美国 | 区域：北美
+发布日期：2023年2月16日（BJA/BCA《Generative AI Policy Guidance》正式采纳）；2023年起CTL/Teaching Commons持续发布配套指导；PWR政策与《AI and Your Learning: A Guide for Students》持续更新
+发布机构：司法事务委员会/行为事务委员会（Board on Judicial Affairs / Board on Conduct Affairs）、社区标准办公室（Office of Community Standards, OCS）、教学中心（Center for Teaching and Learning / Teaching Commons）、写作与修辞项目（PWR）等
+政策来源：https://communitystandards.stanford.edu/policies-guidance%23policies-guidance-links/bca-guidance-recommendations
+https://teachingcommons.stanford.edu/news/ai-tools-teaching-and-learning
+http://teachingcommons.stanford.edu/news/guidance-technology-tools-academic-integrity
+https://ctl.stanford.edu/node/3721
+http://pwr.stanford.edu/about-pwr/pwr-policies/pwr-policy-use-genai-and-llms
+官方文件名称：《Generative AI Policy Guidance》（BCA/BJA，2023年2月16日采纳）
+《AI Tools in Teaching and Learning》（CTL/Teaching Commons）
+《Guidance on technology tools for academic integrity》（Teaching Commons）
+《AI and Your Learning: A Guide for Students》（CTL）
+《PWR Policy on the Use of GenAI and LLMs》（写作与修辞项目）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative AI Policy Guidance》（2023年2月16日采纳，校级核心指导）】
+1. 默认规则：在没有教师明确声明的情况下，使用或咨询生成式AI（如ChatGPT、Bard、DALL-E、Stable Diffusion）将被视同"接受他人帮助"处理；特别是，使用GenAI工具实质性完成作业或考试（如直接输入考题）不被允许。
+2. 披露义务：学生应声明GenAI的使用（附带性使用除外），存疑时默认披露。
+3. 教师自主权：各课程教师可自由制定本课程GenAI政策，包括允许或禁止部分或全部使用；应将政策写入课程大纲并清晰传达给学生。
+4. 澄清义务：对GenAI政策不确定的学生应主动向教师求证。
+5. 动态修订：BCA将持续监测工具发展并更新指导；鼓励社区成员向BCA提供意见与建议。
+6. 检测预告：OCS建议教师如可能使用检测软件审查作业中的GenAI使用，应提前向学生明确告知。
+
+【文件2：《Guidance on technology tools for academic integrity》（Teaching Commons）】
+1. 检测工具定位：抄袭检测工具（Turnitin、Unicheck、Grammarly等）对AI生成文本的检测准确率不一；不建议仅依赖检测工具判定学生是否遵守AI课程政策。
+2. 校级立场：Stanford目前不支持任何全校统一的抄袭检测工具；各学院/系自行承担成本与支持。
+3. 疑似违规处理：教师依荣誉准则应联系OCS咨询，而非先与学生对质；教师在学生被认定违规前不得扣分；疑似AI违规无需检测工具验证即可向OCS提交关注（concern）；教师可请求非纪律性解决方式。
+4. 信任与隐私：检测工具可能侵蚀学生信任感与归属感，采用时应处理学生隐私与知识产权问题。
+
+【文件3：《AI and Your Learning: A Guide for Students》（CTL学生指南）】
+1. 默认假设：除非大纲或作业另有说明，应默认假设不允许使用AI；任何GenAI辅助均须披露。
+2. 校级政策认知：Stanford政策将GenAI使用视同接受他人帮助，用AI实质性完成作业始终被禁止。
+3. 记录与求证：教师可能要求特定的AI使用记录方式；不清楚时"问并记录"（when in doubt: ask and document!）。
+4. 科研场景：须同时弄清实验室、院系、学科及目标期刊的AI政策。
+5. 批判素养：理解GenAI基于统计模式"猜测"，存在幻觉、偏见、虚构引用等局限；AI不能替代导师、学业教练、咨询师等人类支持。
+
+【文件4：《PWR Policy on the Use of GenAI and LLMs》（写作与修辞项目）】
+1. 禁止事项：学生不得使用GenAI/LLM撰写或修改PWR课程任何主要作业的草稿（含从单句到长段落），不得将LLM生成文字的改写纳入作业，不得依赖AI文献摘要代替亲自阅读。
+2. 补充政策空间：任课教师可就头脑风暴、探索性脚手架活动及课堂活动制定补充政策，并在大纲与作业说明中清晰解释。
+3. 违规后果：违反PWR的AI政策视为荣誉准则违规，移交OCS处理。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：Stanford以2023年2月16日BCA/BJA指导确立了三条显性底线：无声明时AI使用视同"接受他人帮助"、实质性代完成作业考试绝对禁止、非附带使用须披露。在此底线之上实行高度分权：教师可自由设定课程政策（PWR等项目层面则进一步收紧，明文禁止AI起草主要作业并界定违规为荣誉准则违纪）。处罚路径显性化——统一经OCS按《学生行为处罚准则》处理，教师不得自行扣分，程序正义清晰。
+认知协同维度：政策制定本身即协商产物（BJA经ASSU学生议会、教师参议院指导后采纳）；BCA公开邀请社区反馈并承诺动态修订；OCS与CTL反复强调"不确定就问教师"，并建议教师提前告知检测软件使用，降低信息不对称；学生指南以"when in doubt: ask and document"将共识责任落到个人。争议处理上，要求教师先咨询OCS再行动、可请求非纪律性解决，体现修复式取向。
+能力内化维度：CTL/Teaching Commons为教师提供咨询、作业设计工作坊与政策模板；学生指南系统培养AI素养（工作原理、幻觉与偏见、批判性使用）；PWR从写作课程学习目标出发细化素养要求。技术支持方面，Stanford推出了面向校园的AI实验平台（AI Playground）；评估改革上明确"不依赖检测工具、无校级检测系统"，引导教师通过评估设计与学术对话保障诚信，将重心放在教学设计而非技术监控。
+校内AI沙盒：是（Stanford AI Playground，面向师生的校园GenAI实验平台；本次检索结果中未直接出现，基于学校公开信息）
+AI检测立场：谨慎限制（官方明确"不建议仅依赖检测工具"，Stanford不设全校统一抄袭/AI检测系统，检测不是违规认定的必要证据）

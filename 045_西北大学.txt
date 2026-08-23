@@ -1,0 +1,41 @@
+【西北大学 - Northwestern】
+QS排名：#45 | 国家/地区：美国 | 区域：北美
+发布日期：2023–2025年（Northwestern IT指导2023年起；教务长GenAI委员会持续发布；Searle教学中心指南2025年8月更新）
+发布机构：教务长办公室生成式AI委员会（Provost's Committee on Generative AI）；Northwestern IT；Searle学习与教学促进中心（Searle Center for Advancing Learning and Teaching）
+政策来源：https://www.ai.northwestern.edu/education/use-of-generative-artificial-intelligence-in-courses.html
+https://www.it.northwestern.edu/about/policies/guidance-on-the-use-of-generative-ai.html
+https://searle.northwestern.edu/docs/20250829-metacognition-gai-course-assessment.pdf
+https://chemistry.northwestern.edu/documents/graduate/academic-integrity-ai.pdf
+官方文件名称：《Use of Generative Artificial Intelligence in Courses》
+《Northwestern Guidance on the Use of Generative AI》
+《In Brief: Metacognition & AI in Course Assessment》（Searle Center, 2025-08-29）
+《Academic Integrity and Use of Generative Artificial Intelligence Technology》（化学系研究生文件）
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《Use of Generative Artificial Intelligence in Courses》（教务长GenAI委员会/ai.northwestern.edu）】
+1. 三档课程政策：教师对整门课程三选一——Closed（禁止使用GAI）；Conditional（经教师明确授权方可使用）；Open（鼓励使用）。学生必须遵守教师设定的期望。
+2. 决策框架：教师先思考GAI与课程学习目标的关系，再定整课政策，最后细化到具体作业；应向学生透明说明政策理由，提供可用与不可用情形的清晰示例，说明引用方法及不恰当引用的后果。
+3. 大纲声明模板（源自Kellogg管理学院）：Closed——"禁止用GAI产出与本课程相关的任何材料，任何使用均视为潜在学术诚信违规"；Conditional/Open——允许范围内使用须在作业末尾披露：(1)用GAI做了什么；(2)使用了何种工具；(3)使用了什么提示词；超出许可范围的使用视为潜在违规。
+4. 注册主任办公室在教学大纲声明页提供可选GAI声明；Cook Family写作项目在Canvas整理GAI资源模块。
+5. 禁止前考量：GAI已深度嵌入各类工具，学生未来学业与职业将被期待使用GAI，教师应审慎决定全面禁止。
+6. 工具选择原则：优先选用学校支持、可及、准确、数据用途透明、数据安全良好、数据留存时间短、不将用户数据用于训练模型的工具。
+【文件2：《Northwestern Guidance on the Use of Generative AI》（Northwestern IT）】
+1. 隐私规则：师生员工不得向未经验证的AI工具输入机构数据（含研究数据）；数据按四级分类管理，使用前应查阅"Tools and Use Guidance"页面确认各工具允许的数据级别。
+2. 治理分工：教学与学习用途由教务长GenAI委员会会同Northwestern IT管理；研究用途咨询Research Computing and Data Services；信息安全、隐私与第三方AI产品评估由IT信息安全办公室负责。
+3. 风险提示：模型可能"幻觉"造假、压制非主流信息；输出须定期重新验证；输入原创作品与知识产权前须获批准；用户有权知情自己正在使用生成式AI（知情同意）。
+【文件3：Searle中心《Metacognition & AI in Course Assessment》（2025年8月）】
+1. 师生共建政策：教师先反思个人理念，再与学生讨论起草课程GAI政策（含目的声明、分活动指南、披露与反思要求），期中根据实施情况修订。
+2. 元认知要求：允许使用AI的作业须附反思文档（paper wrapper/cover letter），说明使用了什么工具、如何使用。
+【文件4：化学系《Academic Integrity and Use of GAI Technology》（研究生）】
+1. 将"允许其他资源（包括但不限于生成式AI）代做并以自己名义提交"列为作弊；未授权使用GAI生成内容冒充本人作品列为抄袭。
+2. 研究生在学位材料（课程作业、资格考试、研究计划、学位论文）中使用GAI写作或图像生成被允许，但须向导师披露并在文档中明确标注引用。
+3. 遵循美国化学会（ACS）指南：AI工具不具备作者资格；使用AI生成文本或图像须在致谢部分说明使用时间与方式。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，西北大学以"教师三档选择"（封闭/有条件/开放）确立课程级规则框架，配套现成的大纲声明模板（源自Kellogg），披露要求具体到"用途、工具、提示词"三要素，超出许可即构成潜在学术诚信违规；IT层面以四级数据分类划定机构数据禁入边界；院系层面（如化学系研究生文件）将GAI明确纳入作弊与抄袭定义，并衔接ACS出版伦理。规则呈"校级框架—IT数据规则—院系细则"三层结构，边界较清晰，但校级未设统一默认立场，学生需在课程间适应差异。
+认知协同方面，Searle中心的指南把"师生共建政策"作为标准流程——讨论、起草、期中修订，并要求学生提交元认知反思文档，将AI使用转化为学习对话的一部分；学校承认课程间政策差异的必然性，故强调教师透明说明理由；咨询渠道（CTL咨询、办公时间、虚拟研讨）畅通。争议处理仍依托既有学术诚信程序，未见专门AI申诉机制。
+能力内化方面，Searle中心提供系列教学指南与课程评估元认知工具；Cook写作项目建立Canvas资源模块；IT部门维护工具与数据指引页；教师被引导思考"GAI与学习目标的关系"而非简单禁止，并在禁止前被要求考量学生未来能力需求；化学系等院系将AI伦理嵌入研究生培养。整体上教师培训与素养培养资源丰富，评估改革以"有条件开放+反思披露"为路径。
+校内AI沙盒：是（Northwestern IT提供经审核的AI工具清单与"Tools and Use Guidance"，推荐机构支持的工具并明确各级数据可用工具）
+AI检测立场：未明确

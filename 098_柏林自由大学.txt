@@ -1,0 +1,33 @@
+【柏林自由大学 - FU Berlin】
+QS排名：#98 | 国家/地区：德国 | 区域：欧洲
+发布日期：2025年（《Guidelines for the Use of AI-Based Systems and Tools in Teaching and Learning》）；2025年11月（KI.Assist@FU上线公告，2025/26冬季学期启用）
+发布机构：KI@FU项目组（校管理层授权）、FUB-IT教学研究部电子学习与电子考试组、大学图书馆、Dahlem Center for Academic Teaching (DCAT)、研究诚信办公室（Dahlem Research School）
+政策来源：https://www.ki.fu-berlin.de/_dokumente/Guidelines-for-the-Use-of-AI-Based-Systems-and-Tools-in-Teaching-and-Learning.pdf
+https://www.fu-berlin.de/en/sites/drs/research-integrity/gwp-news/KI-Chatbot-FU.html
+https://www.fu-berlin.de/en/sites/zb/lern-beratungsangebote/ki-workshops/index.html
+官方文件名称：《Guidelines for the Use of AI-Based Systems and Tools in Teaching and Learning》
+《KI.Assist@FU: Freie Universität's Central AI System》（含于指南及公告）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidelines for the Use of AI-Based Systems and Tools in Teaching and Learning》】
+1. 校级AI平台（KI.Assist@FU）：学校为全体成员提供统一的生成式AI入口，确保教学中AI使用的公平性与合规性；多模型可选，全部托管于欧洲基础设施——开放权重模型经德国国家AI服务中心（如GWDG/KISSKI）运行于德国境内服务器，专有模型（如OpenAI）经欧盟云服务以GDPR合规的加密"数据孤岛"模式处理；未来计划接入校内自托管模型；界面明确告知用户当前处理请求的模型。
+2. 使用规则：KI.Assist@FU仅限校务相关用途，以FU账号单点登录、假名化、最小化数据收集；禁止输入个人或机密信息；用户输入不用于模型训练；费用暂由校级统筹，学校明确推荐教学中优先使用该中央服务（合规、免费平等获取、配套培训支持）。
+3. 课程与考核裁量：依据学校政策文件，AI工具是否可用于课业由各专业（院系）决定，同一专业内亦可因课程而异；学生使用前须咨询任课教师或导师。课程层面须透明规定：哪些AI工具在考核中允许、哪些不允许、使用如何记录；考官应细化"独立性声明"（Eigenständigkeitserklärung），必要时要求申报作业过程中AI工具的使用。
+4. 披露与责任：学生对提交的考核成果负责，须遵守良好学术实践（GwP）原则，按专业惯例或教师要求申报AI使用；毕业论文中AI可点状辅助（措辞、结构、修改），但内容、论证与最终文字的责任完全由作者承担；AI辅助文本须仔细核查；毕业论文中AI使用范围须与导师商定。
+5. 数据保护：无法定依据或合同保障时，不得向AI系统输入个人数据、机密或敏感信息；研究数据按保护需求分级处理；欧盟《AI法案》等法律框架纳入合规考量。
+6. 科研诚信：AI使用不得削弱独立的学术责任，既有良好科研实践规则继续适用。
+
+【文件2：配套支持体系（图书馆L[AI]BRARY工作坊、KI@FU培训）】
+1. 大学图书馆开设系列免费工作坊（90分钟）：生成式AI入门、AI辅助文献检索（RAG与研究助手）、提示词策略等，面向各阶段学生，强调合法、合乎伦理的负责任使用，并反复提示"院系决定是否允许AI用于课业，务必先咨询教师"。
+2. FUB-IT电子学习与电子考试组、大学图书馆、DCAT持续开发技术与教学支持资源；另可借助柏林高校教学中心（BZHL）与德国高校教学发展协会（dghd）资源。
+3. KI@FU项目网站（www.ki.fu-berlin.de / www.fu-berlin.de/ki）集中发布AI模型清单、数据保护法律框架、使用场景与组织规程，并设专门联系邮箱（ki@fu-berlin.de）；为师生提供分级培训课程（ki-kompetenz页面）。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，柏林自由大学采用"校级指南+院系裁量+声明工具"的欧式路径：校级指南明确禁止输入个人/机密数据、限定KI.Assist@FU用途与假名化保护；使用边界显性下放给院系和教师，要求课程层面透明规定允许范围与记录方式，并推动把AI申报嵌入"独立性声明"这一德国高校成熟的法律文书，违规即触及良好学术实践（GwP）与考试法规框架。毕业论文层面给出"点状辅助可、作者负全责、范围与导师商定"的清晰表述，规则与欧盟GDPR、AI法案衔接，合规显性化程度高。
+认知协同方面，KI@FU作为跨部门项目集中发布信息，网站、指南、公告、培训多语同步；政策强调公平获取（免费提供、不得要求学生使用需自费或提交个人数据的工具），把公平性共识制度化；咨询渠道（专门邮箱、图书馆工作坊、DRS开放对话）畅通，争议处理依托院系学术自治与导师商定机制。
+能力内化方面，该校是欧洲高校中"平台+素养"双轮驱动的典型：自建/合建KI.Assist@FU保障合规使用入口，图书馆与DCAT提供从入门到提示词策略的分层工作坊，教师有电子考试与教学设计的专门支持；指南直接引用欧盟AI法案的AI素养要求，把素养培养上升为法定义务层面的能力建设。
+校内AI沙盒：是（KI.Assist@FU——校级中央GenAI平台，2025/26冬季学期启用，多模型、欧洲境内托管、GDPR合规、凭FU账号免费使用）
+AI检测立场：未明确（指南与公开页面未阐明对AI检测工具的立场）

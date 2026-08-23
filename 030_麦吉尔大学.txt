@@ -1,0 +1,47 @@
+【麦吉尔大学 - McGill University】
+QS排名：#30 | 国家/地区：加拿大 | 区域：北美
+发布日期：2023年7月5日（参议院教学与学习委员会AI工作组报告及建议）、2023年（教务长发布《Principles on Generative AI in Teaching and Learning at McGill》）、2024年11月（研究生院《Using Generative AI in Research》指南，英法双语）、2023–2025年（IT服务AI指南持续更新）
+发布机构：教务长与学术副校长办公室（Office of the Provost and Vice-Principal Academic, OPVA）、参议院教学与学习委员会（STL）AI工作组、教学与学习服务处（Teaching and Learning Services, TLS）、研究生院（Graduate and Postdoctoral Studies, GPS）、IT服务部、图书馆
+政策来源：https://www.mcgill.ca/stl/files/stl/stl_recommendations_2.pdf
+https://www.mcgill.ca/provost/files/provost/principles_on_generative_ai_in_teaching_and_learning_at_mcgill.pdf
+https://www.mcgill.ca/it/node/49956
+https://libraryguides.mcgill.ca/c.php?g=698983&p=5417666
+https://mcgill.ca/expmed/policies/guidelines-using-generative-ai-research
+https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning
+官方文件名称：《Principles on Generative AI in Teaching and Learning at McGill》
+《STL AI Working Group Report and Recommendations》（2023年7月5日）
+《Guidelines on Using Generative AI in Research》（GPS，2024年11月）
+《AI Guidelines》（IT服务部）
+《Using Generative AI in Teaching and Learning》（TLS教学知识库）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Principles on Generative AI in Teaching and Learning at McGill》及STL工作组建议（教学与学习）】
+核心原则（摘STL工作组报告第三、四、五原则）：
+1. 教师自主权：与所有获批学习技术一样，教师有权自主决定是否在教学与考核中使用获批的GenAI工具；学习体验质量是首要考量。
+2. 教师责任：教师须以最高学术诚信标准使用GenAI，对全部教学材料（无论自创、第三方生成或AI辅助）承担责任与问责；必须在课程大纲中明示对GenAI使用的期望，并可对考核任务中的使用设限。
+3. 学生责任：学生须保持学术严谨——核实AI生成信息的准确性、在适用时声明AI工具的使用；有责任主动了解并遵守教师明示的期望及考核限制。
+实施建议（Recommendation 2要点）：
+4. 由OPVA授权并配置资源：图书馆与TLS扩展师生教育项目；建议开发类似"It Takes All of Us"的全校必修式在线模块；各学院发展学科化深度课程。
+5. 教学支持：为教师提供培训、工具与持续支持（含考核设计、形成性反馈、评分场景）；不愿在考核中使用AI的教师应获得调整考核方式的支持；TLS建设GenAI教学知识库。
+6. 公平与隐私：所有行动中突出公平、可及性与个人隐私考量；参考SSMU学生调查——学生普遍希望获得明确的作业与学习AI使用规则及学术不端界定。
+
+【文件2：《Using Generative AI in Teaching and Learning》（TLS，含课程大纲声明模板）】
+1. 可接受使用示例：为已写就的观点生成反方论证；对自写草稿提出清晰度、结构、语法改进建议；生成自测练习题（不用于提交）；仍须批判性取舍。
+2. 不可接受使用示例：让AI代写思考题/文献批评/小组案例分析并提交（即使轻度编辑）；以AI摘要替代本人阅读文献；让AI虚构"数据"（访谈记录、问卷结果）或逼真的虚假参考文献；在闭卷或课堂考核中未获明示许可使用AI。此类行为属学术不端（将他人/它物成果冒充己出）。
+3. "AI Use Statement"制度：主要作业须附简短标注的AI使用声明（示例：用Copilot识别反方论证、用Grammarly检查语法、未生成完整段落、接受/拒绝了哪些建议）；声明按诚实与深思程度评分，而非按"用没用"评分；拿不准就问，宁可多披露。
+4. 大纲政策四档模板（文学院2025秋季课程大纲清单）：完全禁止（含Grammarly等语法检查器）；部分考核允许部分禁止（仅在大纲明示允许的考核中使用，须验证输出真实性并声明，违规上报文学院纪律官）；鼓励使用（所有作业各阶段均可用，但须如引用其他来源一样恰当引用）；选择性披露（仅要求提交时标注何处使用）。
+
+【文件3：《Guidelines on Using Generative AI in Research》（GPS，面向研究生与科研人员，2024年11月）】
+- 明确GenAI工具在科研中何时、如何使用及其局限；使用AI生成内容须承担责任；使用前须遵循学校科研AI指南、与导师/项目负责人确认可接受性、遵守目标期刊的作者/审稿人指南（如Sage审稿人指南）；建议制定"AI声明计划"（图书馆提供模板）；知识综合类研究参照RAISE建议。
+
+【文件4：《AI Guidelines》（IT服务部，通用安全规范）】
+- 最佳实践：提示词中去除个人身份信息（如以"XYZ"替代真实姓名）；用户须勤勉核查AI输出的准确性；仅使用自有或公开内容，尊重版权；敏感或受限数据须提交申请评估；个人健康信息（PHI）与支付卡（PCI）数据严禁输入AI工具；公布获批与禁用云服务清单。
+- Microsoft Copilot是McGill唯一获批的AI聊天机器人。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，麦吉尔以"五项原则+四档模板"实现规则的刚柔并济：校级原则将教师大纲明示义务、学生核实与披露义务固化为不可让渡底线，而具体边界（完全禁止—部分允许—鼓励使用—选择性披露四档）由课程层面从标准模板中选用，既保证学科差异合法化，又通过文学院课程大纲清单机制确保每门课规则显性落地；违规直接衔接《学生行为准则与纪律程序》与既有学术诚信框架，声明制度（AI Use Statement）被创新性地设计为"按诚实度评分"的形成性工具而非单纯合规文书。在认知协同维度，政策生成过程高度协商化：STL工作组广泛调研（含SSMU学生调查）后形成建议，OPVA以授权方式分派图书馆、TLS、GPS各司其职；TLS知识库提供师生对话脚本（"拿不准就问、宁多披露"），将披露文化而非侦测文化作为共识核心；英法双语发布体现包容性。在能力内化维度，学校规划全校必修式AI在线模块并推动学院学科化课程；TLS建设教学知识库、提供工作坊与学习社群；图书馆整合引用规范、科研声明模板与RAISE指南；IT端以"唯一获批聊天机器人Copilot+获批云服务清单"提供合规技术底座，PHI/PCI禁令划定数据红线。三维协同呈现加拿大研究型大学"原则引领、分层授权、素养先行"的稳健治理样态。
+校内AI沙盒：是（Microsoft Copilot为全校唯一获批AI聊天机器人，另公布获批/禁用云服务清单供教学科研选用）
+AI检测立场：未明确（校级公开文件未对Turnitin AI等检测工具作统一规定，主要依托大纲规则、AI使用声明与教师考核设计进行管理）

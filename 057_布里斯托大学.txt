@@ -1,0 +1,54 @@
+【布里斯托大学 - University of Bristol (Bristol)】
+QS排名：#57 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023年–2025年（教育GenAI指南2023年起发布；AI原则与评估分类框架2024/25学年实施并持续更新）
+发布机构：布里斯托教学研究院（Bristol Institute for Learning and Teaching, BILT）、学术质量与政策办公室（Academic Quality and Policy Office）、大学教育委员会（University Education Committee）
+政策来源：https://bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai
+https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/
+https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/our-university-ai-principles
+https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/our-key-messages/
+官方文件名称：《University guidance on Generative AI in Education》
+《Using AI in Assessment》（含四类别框架与AI Allowable usage briefs）
+《Our University AI Principles》（七项原则）
+《Guidance for PGR students on the use of AI tools in thesis writing》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《University guidance on Generative AI in Education》（BILT校级总纲）】
+1. 总体立场：负责任地使用GenAI是学校教育愿景的基础，旨在激励学生、培养具备未来技能的全面发展毕业生；采取有原则的立场，主动定义GenAI的使用，而非任由工具定义教学。
+2. 核心界限：GenAI不应取代发展智识严谨性、学生能动性以及学生独立解决复杂问题能力的活动；不应取代学科核心概念的学习——研究表明GenAI有益于学习的前提是学生理解所学问题与概念。
+3. 风险提示：大语言模型可能误导用户相信其"智能"；GenAI会复制偏见与刻板印象、产生幻觉与错误，需要人的辨别与批判能力评估输出；同时须关注环境影响、数据隐私与安全的伦理关切。
+4. 适用范围：指南面向所有教学与支持学习的教职员工，建立共同框架以实现更一致、更系统的GenAI使用方式，同时允许创造与实验空间；PGR学生另适用论文写作专门指南。
+5. 遵循罗素集团（Russell Group）原则承诺。
+
+【文件2：《Using AI in Assessment》（评估中AI使用四类别框架）】
+1. Category 1（禁止）：完全禁止使用，连拼写和语法检查器也不例外，如现场监考考试。
+2. Category 2（最低限度）：允许使用拼写和语法检查帮助识别错误，但不得改写大段文本——此为默认允许水平，与学生版学术诚信页面立场一致。
+3. Category 3（选择性）：AI工具可以有限且明确定义的方式使用（按评核逐项确定），如探索概念、建议结构、总结要点，或在完成评核过程中将AI用作辅导工具；配套《AI Allowable usage briefs》提供示例。
+4. Category 4（深度整合）：AI使用是评核的组成部分，如生成输出供学生批判并以人类智能改进。
+5. 默认规则：依现行学术诚信政策，默认类别为Category 2；仅当单元主任（unit director）明确指定其他类别时才适用不同类别。强烈建议教师在作业说明（assessment brief）中向学生明示每项评核的类别，并解释选择该类别的教学理由；同时检查评分标准与rubric是否与所选AI立场匹配。
+
+【文件3：《Our University AI Principles》（七项原则）】
+1. 批判性、以人为本的AI素养：培养学生批判性理解、评估与质疑本学科AI的能力，恰当使用AI毕业。
+2. 人类学术判断保持中心地位：教学与评核应发展并彰显学术与批判技能；教学、评核与学术标准的决定权属于学术人员与考试委员会。
+3. 教学方法应随AI演进：有意聚焦于人类判断、创造力与批判性思维的培养。
+4. 评核方式必须演进以保持有效、公平与有意义：大学优先采用在AI丰富环境中仍能证明预期学习成果的评核方式，这可能需要变革而非维持现状。
+5. 公平、可及与包容：AI相关做法不得使部分学生占优，不得依赖关于AI使用机会、信心、先验经验或伦理立场的隐性假设。
+6. 鼓励并支持实验：教职员工与学生应能在适度支持与风险意识下探索新方法。
+7. 透明与学术诚信是共同责任：AI使用期望应对师生清晰；诚信应主要通过评核设计与教育来支持。
+
+【文件4：《Guidance for PGR students on the use of AI tools in thesis writing》（研究生论文指南）】
+1. 研究学位要求学生具备用自己的语言撰写研究的能力，该能力通过学位论文与年度进展报告（APM）考核——因此不得使用ChatGPT等生成式AI工具撰写论文或APM报告中的任何文字。
+2. 允许情形：使用Grammarly等工具检查简单错别字与语法错误并按建议修改（仅限纠错校对，不得用于改善结构或可读性）；可让ChatGPT指出文本中可改善清晰度或风格的位置，但不得让其建议修改内容或使用其生成的任何文字；鼓励用AI练习学术写作（练习文本不得用于论文）。
+3. 禁止情形（示例）：改写文献综述使其"更学术"、将要点扩写为完整引言、生成可复制的概念解释、综合改写文献、润色语言至发表水平、代拟摘要、生成反驳论点、压缩结论字数、撰写理论衔接段落、批量语态转换等——凡生成新学术内容或实质改进文本者均属违规。
+4. 咨询渠道：对AI使用是否恰当有疑问，咨询学院研究生主任（School Graduate Director）；担心此前使用不当者亦可寻求补救建议。
+
+【文件5：《Our Key Messages》（执行要点）】
+1. 学院与学部教育主任：与师生讨论评核AI使用类别及默认（最低限度）类别；审查本单位Turnitin AI写作检测的使用，并决定是否延续至24/25学年末的大学检查点。
+2. 课程与单元团队：向学生明确每项评核允许的AI使用类别；审查评核对学生AI使用的敏感程度并相应改进；向学生说明各类AI使用与学习目标的关系；需要通用AI工具时推荐学生通过Edge浏览器使用Microsoft Copilot作为默认工具；在符合教学目的时与学生开展GenAI的趣味性实验使用。
+3. 全体教职员工禁令：不得将学生作业上传至外部托管的AI工具（除非获IT服务授权）；不得向任何AI工具输入机密级及以上数据（除非经IT服务提供）；不得使用AI为学生作业打分或生成反馈（除非事先与学院教育主任及ai-education@bristol.ac.uk讨论并获授权试点）。
+
+——————
+描述：在规则显性化维度，布里斯托的"四类别评估框架"是欧洲高校中结构化程度最高的模型之一：禁止/最低/选择性/整合四类清晰可辨，默认类别（Category 2最低限度）明确，教师须在作业说明中逐项明示类别并解释教学理由，配套《AI Allowable usage briefs》模板使规则落地；研究生论文指南更以正反对照表细化"校对允许、代写禁止"的边界，显性化程度极高。在认知协同维度，七项AI原则由大学层面创建并共享，指南明确其经学院、学部及大学教育委员会多层级持续对话形成；"透明与诚信是共同责任"被确立为专门原则；设立ai-education@bristol.ac.uk专门联络渠道处理咨询与试点授权；Turnitin AI检测是否延续交由学院审查并设24/25学年末检查点，体现了审慎的协商式决策。在能力内化维度，BILT开展AI教学评核教育发展项目与BILT Associates研究，Study Skills部门为学生提供AI学习资源；原则一将"批判性以人为本的AI素养"列为毕业能力目标；默认推荐经大学数据保护审查的Microsoft Copilot作为学生统一入口，兼顾公平与合规；明确禁止教师用AI评分或生成反馈（授权试点除外），坚守人类学术判断的中心地位，推动评核设计从"防AI"转向"为AI时代设计有效评核"。
+校内AI沙盒：是（推荐师生通过Edge浏览器使用经大学授权的Microsoft Copilot作为默认GenAI工具；外部工具须经IT服务授权方可处理大学数据）
+AI检测立场：谨慎限制（Turnitin AI写作检测的使用由学院层面审查决定，设2024/25学年末全校检查点重新评估，未作为校级强制工具）

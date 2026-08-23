@@ -1,0 +1,47 @@
+【帝国理工学院 - Imperial College London】
+QS排名：#2 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023年（GenAI原则，改编自Russell Group 2023年原则）；2023年10月9日（学术不端政策与程序v1.0，剽窃定义纳入AI生成内容）；2025年5月（官方应对说明更新）；2026年7月（校长宣布AI战略、全员培训与教育愿景）
+发布机构：AI教学与评估工作组（AI Tools in Teaching and Assessment Working Party）、AI Futurists团队、学术英语中心（Centre for Academic English）起草原则；大学秘书处（University Secretary）负责学术不端政策；校长办公室发布AI战略
+政策来源：https://www.imperial.ac.uk/students/academic-support/ai-and-study-guidance-hub/generative-ai-principles/
+https://www.imperial.ac.uk/about/university-secretary/institutional-compliance-and-risk-management/request-report-and-access/publication-scheme/frequently-requested-information/
+https://www.imperial.ac.uk/about/leadership-and-strategy/president/writing-and-speeches/messages-to-the-imperial-community-/growing-ai-ambition/
+官方文件名称：《Generative AI Principles》
+《Academic Misconduct Policy and Procedure》（Version 1.0, 09.10.2023）
+《Guidance on the Ethical Use of AI tools as Part of Your Learning》
+《Growing Imperial's AI ambition》（校长公开信，2026年7月10日）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative AI Principles》（GenAI原则，2023年起，定期修订）】
+1. 总立场：Imperial对GenAI采取主动（proactive）应对姿态，原则旨在为全校教学、学习与评估中的GenAI使用提供框架起点，并与《学习与教学战略》对齐，发展数字教育能力与发现式学习。
+2. 素养培养：致力于发展师生GenAI素养相关能力与技能，持续定义"具备GenAI素养的学习者"内涵，覆盖终身学习应用。
+3. 学科差异：承认GenAI的使用与应用因学科而异，支持各学科相互学习。
+4. 员工发展：协同识别、创造并提供与GenAI教学应用相关的员工发展机会。
+5. 价值观底座：以Imperial核心价值观（尊重Respect、协作Collaboration、卓越Excellence、诚信Integrity、创新Innovation）约束GenAI使用——负责任、合伦理、透明地使用，诚实开放地应对挑战。
+
+【文件2：《Academic Misconduct Policy and Procedure》（2023年10月9日）及《Guidance on the Ethical Use of AI tools》】
+1. 剽窃定义明确包含："提交由人工智能或机器学习程序生成的作业（包括翻译应用）"，即将AI生成内容当作本人作品提交构成剽窃。
+2. 学生应展现独立、诚实与透明；不得参与任何使自己获得不公平优势的活动（剽窃、自我剽窃、串通、考试违规、不诚实行为等）。
+3. 疑似违反AI指南的行为按《学术不端政策与程序》处理；有疑问应在提交前咨询教师或查阅图书馆指南（GenAI工具使用指南、剽窃与学术诚信指南、考试违规指南）。
+
+【文件3：学校官方应对说明（FOI公开说明，2025年5月更新）与教师评估指导】
+1. 评估结构防御：Imperial线下、限时、面对面、有监考的正式考试比例高，不易受GenAI影响，仅课程作业（coursework）存在脆弱性。
+2. 评估"压力测试"工作坊：为教师提供案例、策略与工具包，降低课程作业的GenAI脆弱性（Anatomy of Assessment）；配套GenAI & Education Guidance Hub提供评估指导。
+3. 课程作业已随GenAI演进，更侧重高阶思维考核；开发并推广PC机房考试IT"锁屏"方案；博士及多数硕士以面对面答辩（viva voce）考核，对AI具有天然稳健性。
+4. AI检测立场：谨慎限制（目前不存在可靠方法检测学生作业中的AI生成内容；某些软件可提示部分特征但无法确证；如怀疑AI剽窃，可增加真实性访谈（authenticity interviews）等额外评估方式核实。）
+5. 沟通与教育：开发在线课程"Introduction to genAI for Students"，讲授学术诚信、剽窃、偏见、伦理、知识产权、数据安全与信息质量风险；员工版于2025年7月推出；通过Digital Innovation Fund资助GenAI辅助反馈与评估项目；在各学部嵌入5名"AI Futurists"探索课程演进。
+
+【文件4：《Growing Imperial's AI ambition》（2026年7月10日校长信）】
+1. 成立大学管理委员会下属AI战略分委会（商学院院长Peter Todd主持），统筹教育、学生体验、科研与运营的AI战略，并设学术顾问小组。
+2. 推出"AI for the Workplace"全员可叠加培训（秋季学期起，分设员工、教师、学生模块）；鼓励员工先修"Introduction to Generative AI for Staff"。
+3. 师生可继续使用dAIsy——Imperial的校内AI平台，通过单一界面安全访问多种GenAI模型。
+4. 《AI时代教育愿景》承诺"教育优先而非工具优先"（education-first, not tool-first），每位毕业生都能自信、批判、负责任地与AI共事；年内新设AI教学学术中心（Centre for AI in Learning and Teaching）。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：Imperial的规则显性化体现在两个层面。其一，2023年10月修订的《学术不端政策与程序》在剽窃定义中直接写入"提交由AI或机器学习程序生成的作业（含翻译应用）"，边界清晰、后果明确，疑似违规按既有学术不端程序处理；其二，GenAI原则以五项框架性原则和价值观（尊重、协作、卓越、诚信、创新）为全校划定行为基调，并显性承认学科差异，授权各学科细化。评估层面通过"正式考试为主＋coursework压力测试"的结构性安排降低规则执行难度，并向学生显性传达"允许与禁止"的课程级说明要求。
+认知协同维度：政策形成过程具有协商特征——原则由AI Futurists会同AI教学与评估工作组、学术英语中心起草，改编自Russell Group共识原则，并承诺定期修订；校长2026年公开信设立AI战略委员会与学术顾问小组，形成常态化治理与反馈通道；GenAI & Education Guidance Hub和FOI公开说明主动回应社会关切，透明度高。争议处理上，学校明示检测技术不可靠，疑似案例通过真实性访谈对话核实，而非技术定罪，体现以对话求共识的取向。
+能力内化维度：学生端开设"Introduction to genAI for Students"在线课程，覆盖诚信、偏见、伦理、知识产权与数据安全；员工端推出"Introduction to Generative AI for Staff"及"AI for the Workplace"可叠加培训；5名AI Futurists嵌入学部推动课程演进；技术上提供dAIsy校内AI平台（单一界面安全访问多模型）与机房考试锁屏方案；评估改革通过压力测试工作坊、Digital Innovation Fund项目与筹建中的AI教学中心系统推进，能力建设体系完整。
+校内AI沙盒：是（dAIsy——Imperial的校内AI平台，师生可通过单一界面安全访问多种GenAI模型）
+AI检测立场：谨慎限制（官方明确表示"目前没有可靠方法检测学生作业中的AI"，不依赖检测软件，疑似案例通过真实性访谈与学术不端程序处理）

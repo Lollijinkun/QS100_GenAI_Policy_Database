@@ -1,0 +1,44 @@
+【伦敦政治经济学院 - LSE】
+QS排名：#62 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024年（2024/25学年教育GenAI指南，2024年夏季学期教育委员会批准）；2025年6月（Observed Assessment政策）；2025年秋季学期（AI辅助评分与反馈原则）；2025/26学年立场文件（政策延续至2026/27学年）
+发布机构：Eden Centre（伊登教育中心）/ Education Committee（教育委员会）/ Academic Registrar's Division（教务注册处）
+政策来源：https://info.lse.ac.uk/staff/divisions/Eden-Centre/Artificial-Intelligence-Education-and-Assessment/School-position-on-generative-AI
+https://info.lse.ac.uk/staff/divisions/Eden-Centre/Artificial-Intelligence-Education-and-Assessment/Staff-FAQs-on-the-use-of-GenAI-in-teaching-learning-and-assessment
+https://primary.outweb.lse.ac.uk/language-centre/current-students/learning-and-assessment
+官方文件名称：《School position on the use of generative AI in assessment 2025/26》
+《School Guidelines on the use of generative AI in education for the academic year 2024/25》
+《Observed Assessment policy on the use of generative AI in assessment》
+《LSE Principles and Guidance for AI-assisted Marking and Feedback》
+《Staff FAQs on the use of GenAI in teaching, learning and assessment》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《School position on the use of generative AI in assessment 2025/26》（学校立场文件）】
+1. 三档授权定位体系：每学年开始前，所有学术部门必须在部门层面或课程层面，就生成式AI在评估（assessment）中的授权使用选定以下三档之一，并向学生清晰传达：
+   - Position 1（无授权使用）：评估中不允许使用任何生成式AI；但除非部门或课程负责人另有说明，用于语法和拼写检查的AI工具（如Grammarly、DeepL、Word内置编辑器）不在完全禁止范围内。
+   - Position 2（有限授权使用）：允许在评估中有限度地使用生成式AI，学生须按课程要求记录（document）其AI使用情况；已妥善记录但过度依赖AI属于学术质量问题（酌情扣分），不构成学术不端；完全未记录AI使用则可能构成学术不端（违反透明度要求）。
+   - Position 3（完全授权使用）：学生有较大自由度使用AI，但仍须记录AI使用情况；评分按学术质量正常进行，缺乏原创思考的作品得低分。
+2. 评分与诚信分离原则：教师先按学术质量（学习成果达成度、评估标准）评分，学术诚信疑虑另行通过标准学术不端（misconduct）程序处理，两者分离以保证公平。
+3. 政策延续性：2024/25学年教育GenAI指南在2026/27学年继续有效；学校定期与师生协商审查政策。
+4. 学科差异示例：语言中心现代语言学位课程采用Position 1（评估聚焦目标语言的创造性表达，使用AI属学术不端；但LN210/LN220两门课2025/26试点Position 2）；欧洲研究所等允许AI辅助学习与文献检索，但作业须由学生独立完成，不得出现AI文字或引用AI输出为来源，冒充AI作品属抄袭。
+
+【文件2：《Observed Assessment policy》（监督式评估政策，2025年6月引入）】
+1. 2025年6月学校引入监督式评估政策以应对生成式AI对评估诚信的挑战，2025/26学年教育委员会批准延续至2026/27学年。
+2. 部门须在年度课程指南审查（ACGR，2026年5月5日截止）前提交所有评估更新。
+
+【文件3：《LSE Principles and Guidance for AI-assisted Marking and Feedback》（AI辅助评分与反馈原则，2025年秋季学期批准）】
+1. 教育委员会2025年秋批准一套AI辅助评分与反馈的原则、配套指南和应用场景，2025/26学年为试点年，之后审查修订。
+
+【文件4：学生层面通用指导】
+1. 学生使用AI前须阅读学校指南、完成Moodle课程《AI Fluency: Framework & Foundations》，并可通过Digital Skills Lab、LSE LIFE、图书馆提升AI素养。
+2. 学校推荐并免费提供Microsoft Copilot（商业数据保护版）和Claude for Education作为校内授权AI工具；Anthropic保证LSE师生数据不用于模型训练。
+3. 未经允许在学术工作中使用AI属学术不端；将AI生成作品冒充本人作品属抄袭。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，LSE建立了高度结构化的"三档授权定位"规则体系（禁止/有限授权/完全授权），将使用边界的决策权下放至部门与课程层面，同时保留校级底线规则：语法拼写类工具默认豁免、AI使用须文档化披露、未披露即可能构成学术不端、冒充AI作品属抄袭。学科差异被明确承认并制度化——语言类课程与社科类课程可选取不同定位，评分规则中将"过度依赖AI"界定为质量问题而非诚信问题，体现了精细的规则区分。2025年6月增设的Observed Assessment政策进一步从评估形式上显性化应对策略。
+在认知协同维度，LSE政策透明度高：Eden Centre集中发布立场文件、教师FAQ和学生指引，明确2025/26为"过渡年"并承诺持续审查；设有部门AI负责人（departmental AI lead）制度，提供eden@lse.ac.uk等反馈邮箱，鼓励师生提出意见；通过"先评学术质量、再处理诚信疑虑"的程序设计缓和教师与学生间的争议张力，将争议导入既有学术不端程序。
+在能力内化维度，LSE提供Claude for Education与Microsoft Copilot双校内工具保障数据安全，开设《AI Fluency: Framework & Foundations》Moodle认证课程，Digital Skills Lab开设生成式AI工作坊（讲授LLM原理、幻觉与提示技巧），LSE LIFE提供AI批判性阅读与写作辅导；教师端有Eden Centre院系顾问、评估重设计工作坊与"AI教育展示"活动，并将AI辅助评分原则纳入试点，推动教学评估改革。
+校内AI沙盒：是（Microsoft Copilot商业数据保护版 + Claude for Education，师生免费使用）
+AI检测立场：谨慎限制（强调以文档化披露和学术质量评分为主、诚信疑虑走标准misconduct程序，未将AI检测工具作为主要判定依据）

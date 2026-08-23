@@ -1,0 +1,38 @@
+【卡内基梅隆大学 - CMU】
+QS排名：#55 | 国家/地区：美国 | 区域：北美
+发布日期：2023年–2025年（Eberly中心教学指南2023年起发布并持续更新；"Use AI Safely at CMU"随CMU授权AI工具上线后发布）
+发布机构：Eberly教学促进与教育技术中心（Eberly Center for Teaching Excellence & Educational Innovation）、计算服务部（Computing Services/Information Security Office）、各学院（Heinz College、ETC等另有专门规定）
+政策来源：https://www.cmu.edu/teaching/technology/aitools/academicintegrity/index.html
+https://www.cmu.edu/computing/services/ai/meet-ai/secure-ai.html
+官方文件名称：《Examples of possible academic integrity policies that address student use of generative AI tools》（Eberly Center）
+《Use AI Safely at CMU》（Computing Services）
+《Academic Integrity Policy》（"Unauthorized Assistance"条款）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Examples of possible academic integrity policies that address student use of generative AI tools》（Eberly Center）】
+1. 基本架构：CMU不设全校统一的GenAI使用规则，由教师根据教学情境与课程学习目标自行制定课程层面政策；Eberly中心提供五个光谱式课程政策范本供教师改编采用，并要求教师在教学大纲中加入AI使用声明。
+2. 范本一（完全禁止型）：学生不得以任何形式使用生成式AI，所有计分作业须独立完成；将AI生成内容冒充本人作品（复制粘贴或改写）构成对CMU学术诚信政策的违反（改编自Heinz College）。
+3. 范本二（完全禁止·严格型）：明确禁止在包括头脑风暴在内的所有工作阶段使用ChatGPT等生成式AI工具；偏离即视为违反学术诚信（改编自哈佛大学）。
+4. 范本三（完全鼓励型）：鼓励学生在所有作业与评核中探索使用生成式AI，但须按APA格式恰当致谢引用（注明工具具体版本），并在附录中附上所用提示语及AI完整回复；学生须自行评估AI输出的有效性与适用性，内容不准确不得获满分（改编自哈佛大学）。
+5. 范本四（鼓励使用·强调责任型）：欢迎使用ChatGPT、DALL-E等，但学术伦理责任不变——未恰当引用地使用AI内容（复制、改写）均以抄袭论处；允许引用AI原文（加引号）、改写（注明出处）、使用非文本AI内容（须作业说明明确允许）；学生须自行开展研究并生成参考文献，不得将AI内容冒充本人作品；学生对提交内容的准确性、偏见、伦理性负最终责任（改编自Heinz College）。
+6. 范本五（部分允许型）：特定作业允许或鼓励使用AI，其余禁止——按作业逐项规定。
+
+【文件2：《Use AI Safely at CMU》（计算服务部）】
+1. 授权工具清单：CMU与下列AI服务签订大学合同，通过Andrew账号Web Login访问即受机构保障——ChatGPT Edu、Google NotebookLM、Google Gemini Web App、Microsoft Copilot Chat、Zoom AI Companion（含Custom GPTs、Gems、Copilot Agents）；可用于除受控非密信息（CUI）外的任何CMU数据。
+2. 使用前检查清单：遵守数据分类指南；向信息安全办公室报告钓鱼或合成媒体（Deepfake）等可疑活动；注意自动生成内容依现行法律不获版权保护，人工修改可增加获保护可能；须人工复核AI输出准确性（human-in-the-loop）；只使用CMU授权工具，未授权工具"使用风险自负"。
+3. 公共工具与受保护工具的区分：个人邮箱注册的AI工具（Claude、免费ChatGPT等）属公共工具——数据可能被存储、用于训练模型或出售给广告商，仅可用于一般性探索，严禁用于学生数据、机密研究或敏感行政事务；经CMU Web Login访问的授权工具则数据私有、不用于训练、不出售。
+4. 分角色指引：教师应在教学大纲中加入AI使用声明并遵循Eberly中心的课程设计指引；职员应确认可安全输入的数据类型；学生应阅读学术诚信政策（尤其"未经授权协助"条款）；研究人员应查阅资助机构指南。
+5. 共享限制：含私人/受限数据的Custom GPTs、Gems、Copilot Agents只能与具相应访问权限者共享；含数据使用协议（DUA）约束的研究数据须遵守DUA条款。
+
+【文件3：学院层面专门规定（示例）】
+1. Heinz College研究生项目：申请文书中禁止使用AI生成内容，提交虚假、抄袭或AI生成材料可导致自动取消录取资格，并使用筛查工具检测。
+2. 娱乐技术中心（ETC）：明确要求"不要使用ChatGPT或其他AI工具生成回答"。
+3. 本科招生FAQ：允许AI作为"补充工具"润色写作（语法、拼写、结构、词汇层面），但AI绝不应取代申请人独特的声音、经历与个人表达。
+4. 艺术学院：作品集允许提交商业AI工具创作的作品，但须如实说明工具、选择与过程，不得虚构创作方式（如将AI生成画作声称为手绘油画属违反学术诚信）。
+
+——————
+描述：在规则显性化维度，CMU呈现"课程自治+范本引导"的成熟模式：校级不设统一禁令，而是授权教师按课程目标自定规则，Eberly中心提供从"完全禁止"到"完全鼓励"的五档光谱范本并要求写入教学大纲，使规则显性化发生在课程层面；同时计算服务部以数据分类为准绳划出另一条硬性边界（授权工具可用、公共工具禁用敏感数据），学院层面（Heinz、ETC、招生、艺术）另有专门细则，形成多层次的规则网络。在认知协同维度，CMU强调沟通义务——教师须主动告知学生课程政策，学生被要求认识"不同课程期望不同"；政策范本广泛借鉴哈佛等校经验并注明出处，体现校际共识共建；对AI输出版权、偏见、幻觉等风险的公开讨论增强了社区的风险共识。在能力内化维度，学校批量采购ChatGPT Edu、Gemini、NotebookLM、Copilot等主流工具并纳入统一身份认证与数据保护，降低合规使用门槛；Eberly中心提供课程设计与负责任AI使用的教学指导；学生被明确要求对AI输出承担准确性核验责任（human-in-the-loop），将批判性核查能力作为学术诚信的一部分加以培养，CS/ML等技术专业更将AI工具使用与文档记录纳入职业能力训练。
+校内AI沙盒：是（CMU签约提供ChatGPT Edu、Google Gemini、NotebookLM、Microsoft Copilot Chat、Zoom AI Companion等授权校园版工具，经Andrew账号登录受机构数据保护）
+AI检测立场：谨慎限制（校级指南强调人工复核与课程政策沟通；Heinz College等个别学院在招生环节使用筛查工具；未见全校性强制使用Turnitin AI检测的立场）

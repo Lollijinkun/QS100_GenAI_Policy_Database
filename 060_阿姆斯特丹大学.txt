@@ -1,0 +1,36 @@
+【阿姆斯特丹大学 - UvA】
+QS排名：#60 | 国家/地区：荷兰 | 区域：欧洲
+发布日期：2024年–2025年（GenAI教育政策框架及评估附录发布；UvA AI Chat自2025年9月1日启用）
+发布机构：阿姆斯特丹大学校长办公室（Rector Magnificus Peter-Paul Verbeek）、教学中心（Teaching and Learning Centre, TLC）、考试委员会（Examination Boards）及各学院
+政策来源：https://www.uva.nl/en/about-the-uva/policy-and-regulations/education/policy-framework-and-guidelines-on-genai-in-education.html
+https://www.uva.nl/en/about-the-uva/about-the-university/ai/ai-in-education
+官方文件名称：《Policy Framework and Guidelines on GenAI in education》（PDF，17页）
+《Addendum to the Assessment Policy Framework – Focus on GenAI in Assessment》（PDF，3页）
+《Guidelines for lecturers》/《Guidelines for students》（TLC）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Policy Framework and Guidelines on GenAI in education》（政策框架）】
+1. 总体定位：UvA认识到GenAI对高等教育的重大影响与潜力，为谨慎且负责任地嵌入GenAI使用而制定本政策框架，并辅以《评估政策框架附录》；政策基于学术诚信原则，随AI发展定期审查修订。
+2. 框架+学院空间：政策框架包含负责任使用GenAI的一般性与具体性指南，同时为学院与课程项目留出将政策转化为自身教学实践的空间——GenAI需要定制化，其影响与恰当应用因学科而异。
+3. 课程项目层面的任务：课程项目应主动研究GenAI在课程体系中的角色（着眼于GenAI时代劳动力市场的变化）；并被鼓励将GenAI本身作为学习目标——学生应学会批判且负责任地使用GenAI。
+4. 基本原则：学生必须独立完成可证明的学习目标（students must achieve demonstrable learning objectives independently）；AI只可作为教学工具，不得替代学术判断；师生须就教学与评核中的AI使用达成清晰透明的约定。
+5. 校长表态：校长Peter-Paul Verbeek表示，该框架是向负责任整合AI迈出的下一步，既承认GenAI的机会也承认风险，帮助学校在两者之间谨慎导航。
+
+【文件2：《Addendum to the Assessment Policy Framework – Focus on GenAI in Assessment》（评估附录）】
+1. 为课程项目处理评核中的GenAI提供指引，帮助识别风险与可能性，并在必要时调整评核方式。
+2. 与既有《评估政策框架》配套实施（共3页，操作性文件）。
+
+【文件3：学生与教师指南及执行规则（TLC及学院层面）】
+1. 商业AI工具禁令：按UvA隐私规则，ChatGPT等商业AI工具不得在教育场景中使用，因其不符合大学隐私要求。
+2. 校内替代：自2025年9月1日起，UvA启用自研AI工具"UvA AI Chat"——类似ChatGPT但完全自主管理，专为学生、教师与员工设计，符合隐私规则，供在教育情境中负责任地使用生成式AI。
+3. 使用边界：AI只能支持学生，绝不能接管其工作；除非明确另有说明，提交非本人撰写的作品不被允许——教师必须始终能够评估学生本人的洞察力、知识与技能。
+4. 透明度与授权：使用GenAI须经教师明确授权并恰当标注来源；大学的作弊与抄袭规则无条件适用（欺诈与剽窃条例full applicability）。
+5. 素养教育：TLC推出约45分钟的电子学习模块，教育学生负责任地使用GenAI（强调透明度是核心）；教师亦收到相应电子模块，学习如何在工作中负责任地使用GenAI。
+6. 执法情况（以法学院为例）：2024-2025学年法学院报告44起AI相关作弊与抄袭案件，占全部143起违规的近三分之一（2022-2023学年为0起）；制裁按"作弊严重性"与"学生过错程度"裁定——典型案例包括使用ChatGPT生成含虚假文献的小组作业被认定为"严重作弊"，涉事学生被排除出该课程及另两门课程考试，行政法院维持处罚，裁定"使学生技能无法被评估的AI使用违反考试条例"；另一硕士生因大规模使用AI完成写作作业被停学六个月。
+
+——————
+描述：在规则显性化维度，UvA采取"中央框架+学院定制"的联邦式结构：17页政策框架确立基于学术诚信的一般与具体指南，3页评估附录提供评核调整的操作工具，同时明确"GenAI需要定制化、学科差异显著"，将细化权授予学院与课程项目；两条硬性规则高度显性——商业AI工具因隐私不合规在教育场景禁用、提交非本人作品不被允许（除非明示），并以考试条例为执法依据（法院判例已确认）。在认知协同维度，校长亲自为框架背书并公开阐释"机会与风险间谨慎导航"的立场；TLC为师生分别开发电子学习模块，将"透明度"确立为社区共识核心；Folia等校媒持续报道AI作弊案件与制裁结果，形成公开的案例警示机制；考试委员会作为争议裁决主体，司法复核进一步确认规则合法性，争议处理渠道畅通。在能力内化维度，UvA最突出的举措是自研"UvA AI Chat"——以完全自主管理、符合隐私规则的校内平台替代商业工具，从基础设施层面解决合规使用问题；政策将"批判且负责任地使用GenAI"本身列为学习目标，并要求课程项目面向AI时代劳动力市场重构课程；教师指南与电子模块支持教学适应，评估附录推动评核方式改革，构成"平台—素养—评估"三位一体的能力内化体系。
+校内AI沙盒：是（自研UvA AI Chat，2025年9月1日启用，类似ChatGPT但完全自主管理，面向全体师生员工，符合大学隐私规则）
+AI检测立场：谨慎限制（未将AI检测工具作为认定依据；违规认定依靠考试委员会调查、举证与"能否评估学生本人技能"的实质判断，商业AI工具本身因隐私规则被禁用于教育场景）

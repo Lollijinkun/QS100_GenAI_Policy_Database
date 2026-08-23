@@ -1,0 +1,28 @@
+【巴黎理工学院 - IP Paris】
+QS排名：#43 | 国家/地区：法国 | 区域：欧洲
+发布日期：2025年（2025–2026学年硕士项目学术规章）
+发布机构：巴黎理工学院校务机构（学术委员会/教学管理部门）；各成员校（École Polytechnique等）内部规章并行适用
+政策来源：https://www.ip-paris.fr/sites/default/files/pages/documents/Masters/2025-2026%20Academic%20Regulations%20IP%20Paris%20Master%20Programs%201.pdf
+https://www.polytechnique.edu/en/news/new-mandatory-course-ai-cycle-ingenieur-polytechnicien-program-students
+官方文件名称：《Academic Regulations For Master Programs (2025-2026)》（第5章 Discipline, plagiarism and fraud，含5.2 Use of Artificial Intelligence）
+政策模式：混合（默认严格禁止，教师书面授权后方可使用）
+
+—— 完整政策内容 ——
+【文件1：《Academic Regulations For Master Programs (2025-2026)》】
+1. 5.2 人工智能使用条款：在任何形式的考核中（课堂考试、课后作业、项目、实习报告等），严格禁止使用生成式人工智能，除非教师在书面说明（written instructions）中明确授权。任何违反行为均视为学术不端（academic misconduct）。
+2. 披露义务：若生成式AI被明确允许使用，学生必须按照标准引用惯例（standard citation practices）明确声明（clearly acknowledge）其使用。
+3. 5.1 抄袭定义：将他人（包括同学）作品在未恰当引用情况下用于本应原创的考核，即构成抄袭，视为学术欺诈；5.3进一步将"由自动生成工具（automated generative tools）生成而未注明来源的作品、观点、数据"纳入抄袭范畴。
+4. 5.3 学术不端（欺诈）行为清单：考试作弊（抄袭他人、使用未授权材料、未授权通讯、使用电子设备等）；伪造行政或学术文件；抄袭；提交他人代做作品或一稿多投（未经教师明示许可）；替考或冒名顶替。
+5. 5.4 纪律处分：依学校章程第15条，在学术委员会内设立纪律小组；如涉嫌不端行为发生在成员校等合作机构，由该机构纪律组织管辖，IP Paris校长须获知进展；可能制裁依《法国教育法典》R.811-36条，最高可至永久开除出所有高等教育机构。
+6. 总则：学生须遵守IP Paris内部规章、成员校规章及合作机构规则，保持学术诚实与伦理标准；所有考核必须反映学生本人或小组的诚实劳动。
+【文件2：成员校AI教育举措（École Polytechnique）】
+1. 自2024–2025学年起，工程师项目（Cycle Ingénieur Polytechnicien）学生须修读约100小时的必修AI课程，覆盖AI原理与应用。
+2. 学生可衔接IP Paris数据与AI硕士、MVA（数学、视觉与学习）硕士、X-HEC数据科学双学位等项目；高管教育开设"Leading with Data and Artificial Intelligence"证书课程。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，IP Paris是所检高校中规则刚性最强的案例之一：AI使用条款直接写入具有约束力的《学术规章》，覆盖一切考核形式，采取"默认严格禁止、教师书面授权例外"模式；披露义务（按标准引用惯例声明）、违规定性（学术不端）与处罚链条（纪律小组—法国教育法典R.811-36，最高永久开除）完整明确。规则以校级规章形式统一适用于各成员校，减少了学科间的随意性，但也意味着具体允许范围取决于各课程书面说明，学科差异主要由教师授权机制吸纳。
+认知协同方面，规章本身以"书面说明"为沟通载体，要求教师将授权与否明示于考核指令中，学生据此形成稳定预期；纪律程序明确管辖权归属（校级或成员校）与校长知情权，保障程序正义。但检索范围内未见专门的政策咨询、申诉对话或师生共建机制，政策透明度主要依赖规章文本的单向传达。
+能力内化方面，IP Paris呈现"严管+强教"的组合：一方面以规章严控考核诚信，另一方面由成员校École Polytechnique自2024–2025学年起开设约100小时必修AI课程，并通过数据与AI硕士、MVA、X-HEC双学位及高管教育证书项目系统培养AI能力，将AI素养纳入正式课程体系而非仅靠指南倡导。教师培训与考核方式改革未见校级公开文件，是相对的短板。
+校内AI沙盒：否
+AI检测立场：未明确

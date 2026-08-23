@@ -1,0 +1,34 @@
+【代尔夫特理工大学 - TU Delft】
+QS排名：#48 | 国家/地区：荷兰 | 区域：欧洲
+发布日期：2025–2026年（机械工程学院学生指南2026年1月；校级"AI与教育"政策研讨2025年2–3月；SPiCE学生白皮书2025年）
+发布机构：TU Delft教育与学生事务部中央政策部门（ESA Central Policy）；教学学院（Teaching Academy）与教学学习中心；各学院（机械工程学院等）；中央学生理事会SPiCE项目
+政策来源：https://filelist.tudelft.nl/me/Organisatie/Generative%20AI%20Guidelines%20for%20Students%20%E2%80%93%20Faculty%20of%20Mechanical%20Engineering%C2%A02026%20Jan.pdf
+https://www.tudelft.nl/en/tu-delft-teaching-academy/previous-newsletters/the-educator-march-2025/ai-in-education-insights-and-inspiration-for-educators
+https://www.tudelft.nl/en/2025/delft-ai/ai-augmented-engineering-education-at-tu-delft-outcomes-of-the-first-two-projects
+官方文件名称：《Generative AI Guidelines for Students – Faculty of Mechanical Engineering》（January 2026）
+《The What, Why, Who and How of Students using AI in Education at TU Delft》（SPiCE White Paper）
+政策模式：混合（"Yes, unless"原则：默认允许，教师书面声明限制除外）
+
+—— 完整政策内容 ——
+【文件1：《Generative AI Guidelines for Students – Faculty of Mechanical Engineering》（机械工程学院，2026年1月）】
+1. AI作为学习支持工具：可用于解释概念、语言润色、编程与调试辅助、头脑风暴伙伴；此类使用通常能提升学习体验，但AI不得替代学生自己的分析、批判性思维或学术写作。
+2. 指定工具：出于数据安全与一致性考虑，学校推荐现阶段使用网页版Microsoft Copilot，以TU Delft账号登录。
+3. 学生六项责任：(1)许可——查看每门课程关于AI使用的书面声明；(2)透明——始终按教师规定的声明（acknowledgment）文本引用并描述AI使用；(3)批判评估——AI输出可能不准确、有偏见或虚构，学生对所提交作业负全部责任；(4)学术诚信——遵守《行为准则》（Code of Conduct）中的学术诚信原则；(5)安全使用——不得披露个人或敏感信息，警惕AI插件造成的意外泄露；(6)环境意识——考虑AI工具的可持续性与能源效率。
+4. "Yes, unless"原则：在无监督考核中，AI使用的默认规则是"允许，除非教师另有书面限制"；教师可通过书面声明对特定作业或课程环节劝阻、限制或禁止AI使用。
+5. 书面声明（Written Statement）形式：Brightspace课程环境的置顶公告，须在第一次课前发布；2026/27学年起还包括学习指南（StudyGuide）中的课程描述。
+6. 声明（Acknowledgment）机制：教师限制AI使用时，学生必须在任何计入成绩的作品中披露AI使用情况；学院制定两种标准声明——标准版（勾选"未使用任何AI工具"或"使用了[工具]支持本作业：[解释概念/润色语言/编程调试/头脑风暴/提供反馈/其他]"）；深入版（另需列出所输入的提示词）。声明置于文档末尾或作为附件，不计入作业字数限制。
+7. 违规后果：教师已限制AI使用并书面告知，而学生未附声明的，可被视为欺诈（fraudulent behaviour），按学院《Fraud & Plagiarism Regulations》第7条处理；有疑问应随时咨询任课教师。
+【文件2：校级政策研讨与SPiCE白皮书（2025年）】
+1. 治理进程：ESA中央政策部门牵头校级AI教育政策制定；2025年2月举办"AI and Education"全校活动，汇聚教育创新研究、教师专业化、中央政策与学生四方视角。
+2. SPiCE白皮书核心发现：学生在学业中日益依赖AI，重点应从"限制"转向"支持与引导"——学生需要学会如何有效使用AI，而不仅是能否使用；不存在一刀切方案，中央政策与课程级规则细则同等重要。
+3. 评估改革方向：识别需解决的核心问题，制定使考核对AI具有鲁棒性的指南；透明度是关键——师生间的明确约定构成公平有效评估的基础。
+4. 教师专业化：AI素养被视为师生的基础技能，提供多项培训机会，由Teaching and Learning Services支持教师负责任地采用AI驱动的教学与评估方法。
+5. AI增强工程教育项目：TRUGEN项目（土木工程学院）探索负责任GenAI使用能力培养；AS项目（化工）开发AI辅助工程设计教学材料，并贡献课程与论文中GenAI工具使用的指南。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，TU Delft以机械工程学院2026年1月指南为代表，形成高度操作化的规则体系："Yes, unless"默认允许原则、Brightspace置顶书面声明的发布时限（第一次课前）、2026/27学年起写入学习指南的课程描述、两档标准化acknowledgment模板（含提示词列明的深入版），以及"限制后未声明即构成欺诈"与学院欺诈与抄袭条例第7条的明确挂钩，使用边界、披露要求与违规后果均高度显性化；学科差异通过学院自定指南与教师课程声明吸纳。
+认知协同方面，SPiCE项目（教学学院与中央学生理事会共建）以学生为伙伴开展实证研究并发布白皮书，直接参与政策议程；2025年2月全校"AI and Education"活动汇聚研究、教学、政策、学生四方；指南承认灰色地带的存在并鼓励"有疑问随时咨询教师"；校园媒体关于"灰色地带"的公开讨论（写作中心教练撰文呼吁清晰护栏）也反映校内对话渠道活跃。学生从被规范对象转为共治者，是协同维度的突出特征。
+能力内化方面，教师专业化培训由Teaching and Learning Services系统提供；评估鲁棒性改革被列为政策重点；TRUGEN、AS等AI增强工程教育项目将负责任AI使用能力嵌入正式课程；指定机构版Copilot兼顾安全与普惠；可持续使用与环境意识被写入学生责任，体现价值观层面的内化。整体上TU Delft呈"校级引导+院级细则+学生共治"的均衡模式。
+校内AI沙盒：是（学校推荐并提供机构版Microsoft Copilot，以TU Delft账号登录）
+AI检测立场：未明确

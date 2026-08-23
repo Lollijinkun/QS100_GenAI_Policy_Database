@@ -1,0 +1,33 @@
+【西澳大学 - UWA】
+QS排名：#77 | 国家/地区：澳大利亚 | 区域：大洋洲
+发布日期：2024年（成立GenAI智库作为校行政专家咨询组）；2025–2026年（AI评估指南三层级框架实施；2026年2月发布AI治理公开说明）
+发布机构：教务与学生体验副校长办公室（DVC Education & Student Experience）、学术诚信部门、教学卓越诚信与影响力中心（Centre for Integrity and Impact in Teaching Excellence）、GenAI Think Tank
+政策来源：https://ipoint.uwa.edu.au/app/answers/detail/a_id/3432/kw/hdr%20research%20internship/related/1
+https://www.uwa.edu.au/about-us/leadership-and-governance/integrity-and-standards/academic-integrity-for-students
+https://www.uwa.edu.au/news/article/2026/february/what-we-are-doing-about-ai-at-uwa
+官方文件名称：《AI Assessment Guidelines》
+《UWA Academic Integrity Policy》
+《Using AI Tools at UWA: A Guide for Students》
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《AI Assessment Guidelines》（AI评估指南）】
+1. 三层级框架：课程协调员（Unit Coordinator）为每项考核指定AI使用层级——Tier 1完全禁用AI；Tier 2允许AI辅助但须声明致谢；Tier 3 AI深度嵌入考核任务。
+2. 授课型学生仅可在课程协调员明确允许时使用AI，且必须引用、参考并明确说明AI的使用方式；不得提交任何非本人完成的作品。
+
+【文件2：《UWA Academic Integrity Policy》（学术诚信政策）】
+3. 允许将AI作为教育学习工具有限使用于研究、学习与考核，但不得替代学生的真实努力；可用于辅助研究、学习与一般性文字编辑，但不得取代批判性思维与分析能力。
+4. 剽窃定义明确纳入"有意或无意将AI及生成式预训练模型（GPT）语言当作本人作品"，AI滥用直接纳入既有学术诚信框架处理。
+5. 学生义务：在允许使用AI的考核中保留使用证据（提示词历史、AI修改前后的文稿、插入作业的AI输出）；保留作业草稿；完成必修的学术行为规范在线单元（ACE，Academic Conduct Essentials），未完成将被限制查看成绩与注册。
+6. 程序保障：教师发现问题时发出"学术诚信关注通知"（Notice of Academic Integrity Concern），学生可回应举证；对不端认定可在20个工作日内按程序申诉。
+
+【文件3：《What we are doing about AI at UWA》（2026年2月校方公开说明）】
+7. 明确决定不使用任何AI检测工具：证据显示此类工具不可靠、不公平、不适用于高风险评估决定；澳洲八校联盟中至少半数成员持相同立场。
+8. 治理重心转向评估重构：投入资源支持教师重构考核，强化效度、作者身份保障与学术诚信；已分享抗GenAI的考核范例与配套使用指南。
+9. 成立"教学卓越诚信与影响力中心"，将学习与评估设计团队与学术诚信部门合署办公（在澳洲高校中较为独特）；2025年约350人次参加评估与反馈工作坊；全年约9.8万人次参加有监考的线下考试，继续要求学生在安全环境中实质证明学习成果。
+10. 2024年成立GenAI智库（Think Tank）作为校行政专家咨询组，确立"协作责任、数据知情且以人为本的敏捷、可持续创新"三大价值观；正全面审查评估政策与学术诚信政策并将公开征询意见。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：规则显性化方面，UWA以"三层级"框架将AI使用边界细化到每一项考核，从Tier 1禁用到Tier 3深度嵌入梯度清晰，课程协调员拥有指定权；披露要求具体（引用、致谢并保留提示词与修改记录等证据），剽窃定义直接写入AI条款，处罚依托既有学术不端程序且可追溯既往（含毕业后追责），学科差异通过课程层面自主指定实现，显性化程度高。认知协同方面，政策由GenAI智库作为校行政专家咨询组顶层设计，副校长公开撰文向全校及社会说明立场与理由，透明度高；设立"学术诚信关注通知"机制允许学生回应举证，申诉渠道明确；评估政策与诚信政策修订承诺公开咨询，共识引导特征鲜明。能力内化方面，学校弃用检测工具、转向评估重构，为教师提供评估与反馈工作坊（约350人次），学习与评估设计团队与诚信部门合署提供"事前设计"支持；学生侧有ACE必修模块、STUDYSmarter学术技能中心、图书馆AI指南与免费在线AI课程，素养培养体系完整；同时保留大规模监考考试作为底线保障，体现"疏堵结合、以疏为主"的治理哲学。
+校内AI沙盒：否
+AI检测立场：禁止

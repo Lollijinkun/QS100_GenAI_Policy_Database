@@ -1,0 +1,38 @@
+【英属哥伦比亚大学 - UBC】
+QS排名：#45 | 国家/地区：加拿大 | 区域：北美
+发布日期：2023–2025年（GenAI指导原则与教学指南2023年起发布并持续更新；《10 things》学生指南2025年7月）
+发布机构：UBC生成式AI指导委员会（Generative AI Steering Committee）及教学与学习咨询分委会；教学副教务长办公室（Vice-Provost and Associate VP, Teaching and Learning）；CTLT；UBC IT
+政策来源：https://genai.ubc.ca?p=6400/
+https://academic.ubc.ca/teaching-learning/generative-ai-teaching-and-learning
+https://academic.ubc.ca/teaching-learning/10-things-ubc-students-should-know/generative-ai
+https://it.ubc.ca/services/artificial-intelligence/ubc-ai-usage-guidance
+https://canvas.ubc.ca/courses/166966/pages/institutional-policies-and-guidelines
+官方文件名称：《Guidelines for all uses of GenAI in Teaching & Learning》
+《Principles for the Use of Generative AI Tools at UBC》
+《10 things UBC students should know about generative AI》（July 2025）
+《Generative AI Teaching and Learning Guidelines》
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《Guidelines for all uses of GenAI in Teaching & Learning》（genai.ubc.ca）】
+1. 两类使用区分：个人学习使用（学生可自由探索以提升学习，须遵守大学政策）与考核作业使用（由教师与项目设定规则）；不遵守课程既定规则的GenAI使用可构成学术不端，受《Scholarly Integrity Policy》约束。
+2. GenAI素养：师生员工应建立对工具功能、机遇与风险（学术不端、隐私、知识产权与原住民数据主权、偏见与不平等）的基础认知；学校持续建设学习资源。
+3. 课程指南与大纲声明：教师必须清晰传达考核中允许/禁止的GenAI使用及理由；政策应细化到具体考核任务乃至任务的不同阶段（如考试限制AI、论文可用AI拟提纲或校对）；须尽可能具体说明哪类GenAI功能（如语法检查器等嵌入式功能）是否允许。
+4. 引用与署名：允许使用时，教师须明确何时、如何声明AI使用；学生不确定时应主动询问；UBC图书馆LibGuide提供多种引用格式的AI引用方法；推荐参考AID（Artificial Intelligence Disclosure）披露框架。
+5. AI检测：现阶段强烈劝阻（strongly discouraged）使用AI生成内容检测工具，原因包括有效性、准确性、偏见、隐私与知识产权顾虑；教师不得将学生作业或个人信息提交给未通过UBC隐私影响评估（PIA）并获批的检测器。
+【文件2：《10 things UBC students should know about generative AI》（2025年7月，教学副教务长Simon Bates主持，UBC学生AI委员会参与反馈）】
+1. 学生核心须知：仅在课程允许时使用AI于考核；对AI输出保持批判与核实；保护个人数据；保持使用透明——获准使用时须记录与工具的互动过程（如保存对话链接或建立"GenAI实验记录本"）并在作业中声明。
+2. 强调学术诚信资源（Academic Integrity网站自修课程）与研究生院的专项指导。
+【文件3：制度与隐私框架说明（Canvas机构指南页）】
+1. 政策性质澄清：UBC目前没有全校统一的强制性GenAI专项政策，以不具约束力的指南+可执行的《Scholarly Integrity Policy》组合治理；未披露或未获许可提交AI生成作品将违反诚信政策并进入学术不端程序。
+2. 隐私法框架：BC省FIPPA（2023年修订放宽数据驻留要求）允许个人信息在境外存储处理，但第三方AI工具上线前须完成隐私影响评估（PIA）并告知用户数据用途。
+3. 学生权利：不被要求以违反省隐私法的方式共享个人数据；不被要求自费订阅课程所需软件工具。
+4. 获批工具：ChatGPT 4o-mini（免注册，注意数据可能在境外处理，勿输入个人或敏感内容）；机构版Microsoft Copilot（经UBC凭证登录，仅可输入低风险信息）。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，UBC明确区分"无约束力的指南"与"可执行的学术诚信政策"：校级不设统一GenAI禁令，使用边界由教师在课程与考核层面设定，并要求细化到具体任务与阶段；披露、引用规则由教师明示，未遵守课程规则的使用即落入《Scholarly Integrity Policy》的学术不端范畴，实现"软指南+硬诚信政策"的衔接；检测工具被明确强烈劝阻且以PIA审批为前置条件，边界清楚。
+认知协同方面，UBH的治理结构本身即体现协同：GenAI指导委员会统筹、教学咨询分委会研制指南，学生AI委员会直接参与《10 things》学生指南的反馈修订，学生从治理对象变为共治者；政策文本公开说明"指南非政策"的性质与加拿大AIDA立法进程，透明度高；教师被要求向学生说明规则背后的理由，学生被鼓励主动询问期望，形成双向沟通；隐私法（FIPPA/PIA）为工具引入提供公开的合规程序。
+能力内化方面，资源体系完整：GenAI专题网站、AI教学网站、CTLT专业发展、图书馆引用指南、学术诚信自修课程、学生AI委员会；指南以"发展GenAI素养"为开篇目标，强调批判性使用、过程留痕与透明披露；《10 things》由副教务长牵头、以第一人称面向学生，注重可理解性；评估改革上引导教师将AI限制细化到任务阶段并重新设计考核。整体呈现"素养优先、规则下沉"的成熟模式。
+校内AI沙盒：是（学校批准并接入ChatGPT 4o-mini免注册版与机构版Microsoft Copilot，经PIA合规审查）
+AI检测立场：谨慎限制（官方措辞为"strongly discouraged"，未经PIA批准不得将学生作业提交检测器）

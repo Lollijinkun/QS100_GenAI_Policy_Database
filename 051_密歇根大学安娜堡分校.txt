@@ -1,0 +1,40 @@
+【密歇根大学安娜堡分校 - U-M】
+QS排名：#51 | 国家/地区：美国 | 区域：北美
+发布日期：2023–2025年（校级GenAI资源与教师指导2023年起发布；各学院学术不端政策持续更新；LSA教学咨询指南现行有效）
+发布机构：U-M生成式AI专项工作组/教务长办公室（U-M Generative AI Committee）；信息技术部（ITS）与信息保障办公室；LSA学院（文学、科学与艺术学院）教学咨询中心；学术创新中心（Center for Academic Innovation, CAI）
+政策来源：https://genai.umich.edu/resources/faculty
+http://genai.umich.edu/resources
+https://academictechnology.umich.edu/instructional-resources/generative-ai/academic-integrity-resources
+https://sites.lsa.umich.edu/learningteachingconsulting/home/teaching-methods/guidelines-for-using-generative-ai/general-approaches-to-genai-in-the-classroom/
+https://online.umich.edu/learner-resources/academic-innovation-policy-on-learner-engagement-conduct/
+官方文件名称：《U-M Guidance for Faculty/Instructors (Generative AI)》
+《U-M Guidelines for Secure AI Use (Third-Party Tools)》
+《General Approaches to GenAI in the Classroom》（LSA Learning and Teaching Consulting）
+《Academic Innovation Policy on Learner Engagement Conduct》（CAI）
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：《U-M Guidance for Faculty/Instructors》（genai.umich.edu）】
+1. 课程政策沟通：教师在教学大纲中写明可接受的GenAI使用方式；在学期初（最好第一天）直接、反复地与学生谈论课程GenAI政策、制定理由及违规后果；在Canvas课程迎新内容中加入GenAI说明；允许部分作业使用AI的课程，须逐作业说明期望。
+2. 政策制定原则：各校园、院系乃至每门课的政策可能不同，教师必须清晰阐明自己的期望；思考"我真正关心什么、真正想评估什么"；在信任学生有效、伦理使用工具与不依赖工具之间取得平衡。
+3. 学术不端政策更新方向：建议将GenAI界定为应注明来源的"来源"（source）而非提供帮助的"人"——"人"的进路错误地赋予AI感知与推理能力；未授权的GenAI使用可构成作弊（将聊天机器人输出冒充本人原创）和/或抄袭（复制来源输出而未注明来源）；各学院应会同学术司法机构更新作弊、抄袭、伪造文件、不当合作等既有定义。
+4. AI检测工具立场：委员会认定检测工具不可靠且可能误报（false positives），建议不采用；完全禁止GenAI的做法无法完美执行，部分因为检测工具不可信，部分因为AI可在构思、提纲、初稿等任何阶段被无痕迹使用；若在特定情境禁止，必须保障学生的公平与可及性。
+【文件2：LSA学院《General Approaches to GenAI in the Classroom》】
+1. 教师自主权：在合理边界内，每位LSA教师可自行决定是否在课堂或作业中使用GenAI工具——与LSA学术自由政策一致；如有更具体的课程要求，以系所为权威单位。
+2. 课程政策三类型：鼓励特定用途（生成想法、编辑、翻译、拟提纲等）；允许使用但须清晰区分原创与GenAI输出（如高亮AI部分、详细记录所用提示词及其对作业的改变）；声明任何GenAI使用均构成学术不端。
+3. 大纲政策要求：教师应制定明确的GenAI大纲政策，向学生充分解释政策决定背后的"为什么"，以获得学生配合。
+4. 疑似违规处理：教师应有所准备——先与学生谈论其作品、询问创作过程而不直接指控；按学院学术不端解决程序处理，分教师解决（instructor resolution，仅适用于后果不超过单份作业零分的情形）与向学生学术事务办公室（SAA）正式投诉两路径。
+5. AI检测：LSA不认可（does not endorse）任何AI检测工具——因其深度不可靠、营造敌意与怀疑氛围，且涉及对学生知识产权的侵害；大学亦已拒绝为此类工具采购许可；学院另提供"减轻未授权GenAI使用的策略"替代方案。
+【文件3：ITS《U-M Guidelines for Secure AI Use (Third-Party Tools)》】
+1. 数据分级：第三方AI工具（如ChatGPT）仅可用于LOW级机构数据；不得用于FERPA学生信息、人体受试者研究信息、健康信息、人事记录等敏感信息；AI生成代码须经人工审查并符合安全编码要求方可用于校级IT系统。
+2. 校级AI服务：U-M GPT、U-M Maizey、U-M GPT Toolkit符合大学隐私与安全标准，可用于包括FERPA数据在内的中危（Moderate）机构数据。
+【文件4：CAI《Academic Innovation Policy on Learner Engagement Conduct》（在线学习项目）】
+1. 将"提交AI生成作品（如ChatGPT输出）代替本人作品"明确列为学术不端，除非作业本身要求使用生成式AI；课程材料可提供关于允许用途的补充指引。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，U-M呈"校级原则+学院自治"格局：校级教师指导明确"逐课、逐作业阐明政策"的披露义务与沟通时限；学院层面自主形成规则谱系——LSA确认教师三类型政策选择权，CAI在线项目则将"提交AI生成作品代替本人作品"直接写入学术不端定义；校级建议把GenAI定位为应注明来源的"source"，为作弊与抄袭认定提供法理基础；ITS以LOW/Moderate数据分级划出安全红线，校级AI服务与第三方工具规则分野清晰。使用边界与披露要求显性化程度高，处罚则依托各学院既有学术司法程序。
+认知协同方面，政策制定强调"为什么"的沟通——教师须向学生解释政策理由以获得配合；疑似违规处理以"先谈话、不指控"的教育性对话为起点，并区分教师解决与正式投诉两级路径，兼顾修复与程序正义；LSA公开说明拒绝AI检测工具的三重理由（不可靠、氛围、知识产权），政策透明度极高；委员会对"全面禁止不可执行"的坦率论证也体现了以证据引导共识的姿态。
+能力内化方面，支持资源丰富：教师GenAI行动指南、"Teaching with GenAI"自助式教师课程、LSA教学咨询中心的场景化指导、Canvas迎新模板；学生侧有学术诚信FAQ与图书馆ChatGPT素养资源；学校自研U-M GPT、U-M Maizey与GPT Toolkit构成安全合规的校内AI基础设施；评估改革以"记录提示词、高亮AI贡献、区分原创与生成"等过程性设计替代对检测的依赖。
+校内AI沙盒：是（自研U-M GPT、U-M Maizey、U-M GPT Toolkit，符合校级隐私安全标准，可处理FERPA级数据）
+AI检测立场：禁止（校级委员会建议不采用；LSA不认可任何检测工具；大学拒绝采购许可）

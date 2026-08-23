@@ -1,0 +1,44 @@
+【东京大学 - UTokyo】
+QS排名：#39 | 国家/地区：日本 | 区域：东亚
+发布日期：2023年4月3日（执行副校长太田邦史发布《关于生成式AI》声明）；2023年4月28日制定/5月16日公布（《Policy on the use of AI tools in classes》ver.1.0）；2023年5月26日制定/5月29日公布（《Notification to Students on the Use of AI Tools in Classes》ver.1.0）；2024年3月12日（《Security Guidelines for the Use of Generative AI》）；2024–2026年持续更新全校GenAI服务供给信息
+发布机构：东京大学执行副校长（Executive Vice President）；大学信息基础中心/utelecon（信息中心）；信息安全部门
+政策来源：
+https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes
+https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes-students
+https://utelecon.adm.u-tokyo.ac.jp/en/online/topics/generative-ai/
+官方文件名称：
+《Policy on the use of AI tools in classes (ver. 1.0)》
+《Notification to Students on the Use of AI Tools in Classes (ver. 1.0)》
+《Security Guidelines for the Use of Generative AI at the University of Tokyo》（2024年3月12日）
+《Regarding Generative AI (ChatGPT, BingAI, Bard, Midjourney, Stable Diffusion, etc.)》（2023年4月3日，执行副校长声明）
+政策模式：混合
+
+—— 完整政策内容 ——
+逐条提炼政策要点（中文）：
+
+【文件1：《Policy on the use of AI tools in classes (ver. 1.0)》（教师向）】
+1. 总体立场：东京大学不在教育场景中一律禁止使用ChatGPT等自然语言生成AI工具；在认识相关问题的同时，积极探索其在教育、研究和校务中的应用潜力，并持续就使用知识与注意事项及其长期影响开展对话。但在特定情境（尤其教育场景）下，根据各情境的教育目的与目标，禁止使用此类工具也可能是适当的。
+2. 课程自主原则：AI工具政策应由各课程、各作业适当决定；无论采取何种政策，都应被视为相关教师所认为最有效的教学方法的组成部分。东大教育历来依靠教师（及学部、学科等教师团体）的主动性、个性与创造力开发高质量教学方法，是否使用、如何使用GenAI同样由教师以教育效果最大化为目标自行决定。
+3. 对教师的五点建议：(1) 让ChatGPT、Bing AI、Bard等实际完成自己过去布置的作业与考题，把握GenAI的强项弱项并纳入教学政策设计（注意考题属高度机密，原则上不得直接输入GenAI工具）；(2) 在每门课、每项作业上明确向学生表明自己对GenAI使用的立场，允许与否由教师基于教育目标自行判断并向学生清晰传达；若允许使用，还应向学生说明已知问题——个人与机密信息泄露风险、信息向少数企业集中、版权侵权隐忧、学习内容潜在偏见，并建议要求学生在报告中注明使用了哪种GenAI；(3) 向学生说明任务目的与学习目标，强调寻找答案的过程比最终答案更重要，即便允许使用GenAI，直接复制粘贴AI答案提交也不应被接受（以提升AI答案准确性为目标的任务可为例外），并指出AI答案可能有误，学生须自行审视真实性；(4) 尽可能考虑采用GenAI不易完成的任务与题型；(5) 不要过度依赖声称可检测文本是否由AI生成的工具。
+
+【文件2：《Notification to Students on the Use of AI Tools in Classes (ver. 1.0)》（学生向）】
+1. 校方立场：不实行全面禁止，积极探索应用潜力并计划提供实用指导。
+2. 课堂使用：是否允许取决于具体课程，由任课教师裁量并设定使用条件；学生须遵守学部、部门及各课程教师的方针。
+3. 教育影响：大学教育重在通过知识习得与锤炼过程提升思考力，GenAI自动化了信息收集与整理、只呈现结果，仅依赖其完成作业会剥夺思维训练机会，可能妨碍长期人格发展，故部分课程可能禁用或附加条件。
+4. 学术不端：提交报告论文时须恰当引用来源、表达个人独到思考，将AI生成文本作为自己的成果提交是不可接受的。
+5. 错误风险：AI文本可能含错误或与意图不符的内容，亦可能带训练数据与算法偏见，须批判审视而非照单全收；甄别AI内容可信度是当代社会的重要技能。
+6. 法律风险：AI产出可能涉及著作权、外观设计权问题，原样使用未来可能带来法律风险，必要时须注明所用工具。
+7. 信息安全：输入AI工具的信息可能被用于AI训练，切勿输入机密信息、个人信息或未发表研究成果。
+
+【文件3：安全指南与服务供给（2024年3月起持续更新）】
+1. 2024年3月12日发布《Security Guidelines for the Use of Generative AI at the University of Tokyo》（校内登录可见），规范安全使用。
+2. 全校合同提供的GenAI服务（截至2026年3月）：Gemini与Microsoft 365 Copilot Chat（持UTokyo账号即可使用相当于付费版的基础功能，附数据保护条款）；另有嵌入通用应用的AI服务——Zoom AI Companion、UTokyo Slack的Slack AI、Webex的Cisco AI Assistant与Webex AI、Slido AI、Teams的Copilot（限部分教职工）、Google Workspace的Gemini功能（需申请Education Plus许可）等。
+3. 校方明确说明：ChatGPT无全校合同，不属校级统一提供服务。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，东大采取"校级定原则、课程定边界"的双层结构：校级文件明确"不一律禁止"与"课程自主"两大原则，将允许/禁止/附条件使用的决定权正式授予任课教师，并要求教师书面明示立场；学生侧规则集中于行为底线（不得将AI文本冒充己作、建议注明所用工具）与风险告知（错误、偏见、版权、泄密），2024年追加校级安全指南补强数据维度。显性化以"程序性要求+风险清单"为主，实体边界随课程分化，学科差异被制度性承认。
+认知协同方面，文件由执行副校长署名发布，配套教师版与学生版双文本，确保同一原则对两类角色的一致传达；政策声明将持续就使用知识与长期影响"开展对话"，并以"ver.1.0+持续更新"的迭代方式管理共识演进；教师被要求向学生说明任务的教育目的，把规则沟通转化为教学目标沟通，具有典型的协商式治理色彩。
+能力内化方面，学校以全校合同形式向所有UTokyo账号持有人提供Gemini与Microsoft 365 Copilot Chat付费级基础功能，并配套数据保护条款，形成受控的校内AI使用环境；教师指引第一条即要求教师"亲自用AI做自己布置的考题"，将工具理解嵌入教学设计能力；学生指南把"甄别AI内容可信度"定义为当代核心素养。三维度上呈现"教师自主为体、服务供给为用、审慎渐进"的日本国立大学治理样态。
+校内AI沙盒：是（全校统一合同提供Gemini与Microsoft 365 Copilot Chat，UTokyo账号可用，含数据保护条款；另集成Zoom AI Companion、Slack AI等校园平台AI服务）
+AI检测立场：谨慎限制（校级政策明确建议教师"不要过度依赖声称可检测AI生成文本的工具"）

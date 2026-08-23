@@ -1,0 +1,24 @@
+【巴黎文理研究大学 - PSL】
+QS排名：#34 | 国家/地区：法国 | 区域：欧洲
+发布日期：未检索到相关政策（2024–2026年间未发现PSL校级公开发布的GenAI使用政策/指南/规范）
+发布机构：未检索到相关政策
+政策来源：见官网（https://psl.eu）
+官方文件名称：未检索到相关政策
+政策模式：未明确
+
+—— 完整政策内容 ——
+未检索到相关政策。
+
+检索说明：
+1. 以"Université PSL Paris Sciences Lettres politique intelligence artificielle générative charte étudiants"检索，结果集中于PSL的AI学科建设项目（Paris School of AI / PR[AI]RIE-PSAI集群、AI & Society Institute）及排名介绍，未见校级GenAI教学使用政策。
+2. 以"PSL 'intelligence artificielle générative' charte usage enseignement université directive"法文检索，发现巴黎萨克雷大学等其他法国高校已制定《charte d'usage IA générative》，但无PSL对应文件；PSL相关结果为其成员院校（ENS-PSL、Paris Dauphine-PSL）2023年12月联合创建的"Institut IA et Société"（AI与社会研究所）新闻，属研究机构建设而非使用规范。
+3. 以"Dauphine-PSL ENS 'IA générative' charte usage étudiants enseignants règlement"进一步定向检索成员院校层面，仍未发现公开可查的GenAI学术使用章程或教学规范。
+4. PSL为联邦制大学（由巴黎九大、ENS、Mines Paris、ESPCI等13所成员机构组成），教学与学术诚信管理高度分散于各成员院校，其GenAI使用规则可能以内部文件、课程层面规定或各成员院校规章形式存在，未对外公开或未形成可检索的统一文本。法国高等教育界2023–2025年间多由大学层面发布"charte d'usage de l'IA générative"（如巴黎萨克雷大学），PSL未见同类公开文本。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，本次检索（三轮、英法双语、覆盖校级与成员院校层面）未发现PSL在2024–2026年间公开发布的GenAI使用政策、指南或章程文本，故无法评估其使用边界、披露要求、违规处罚与学科差异的明确程度；其联邦制治理结构意味着规则可能分散存在于成员院校内部规章中，公开可见性低。
+认知协同方面，PSL在AI议题上的公开动作集中于研究与社会对话层面：2023年12月由ENS-PSL、Paris Dauphine-PSL与Abeona基金会共建"Institut IA et Société"，定位为推动AI社会议题的公共辩论与跨学科研究；并以Paris School of AI（PR[AI]RIE-PSAI，France 2030 AI集群项目）统筹AI人才培养，强调伦理、监管与可持续议题融入课程。这表明学校更倾向以学术讨论和素养浸润方式回应GenAI，而非发布强制性使用规章，透明度与共识引导主要在学术共同体内部展开。
+能力内化方面，PSL的公开投入集中于AI教育供给本身：从本科双学位（人工智能与组织科学）、IASD硕士、"AI与社会"硕士到DATA跨学科素养项目、AI4theSciences博士计划，形成覆盖全学段、面向专业与非专业学生的AI能力培养体系，并通过继续教育、中学科普（AI峰会配套活动）扩大AI文化普及。整体而言，PSL呈现"重AI学科建设与社会研究、轻使用规则文本化"的样态；对使用者而言，建议以各成员院校教务与学术诚信规定为准。
+校内AI沙盒：否（未检索到学校向师生统一提供自研或采购的校内GenAI工具平台的公开信息）
+AI检测立场：未明确

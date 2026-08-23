@@ -1,0 +1,49 @@
+【哈佛大学 - Harvard】
+QS排名：#5 | 国家/地区：美国 | 区域：北美
+发布日期：2023年（教务长《初始指南》，2023年夏发布）；2023–2026年（HUIT《Generative AI Guidelines》定期更新）；各学院政策2023年起陆续发布并更新
+发布机构：教务长办公室（Office of the Provost，联署：教务长Alan Garber、常务副校长Meredith Weenick、副校长兼CIO Klara Jelinkova）；哈佛大学信息技术部（HUIT）与信息安全与数据隐私办公室；各学院（Harvard College、GSD、HMS等）自行制定院系政策
+政策来源：https://provost.harvard.edu/guidelines-using-chatgpt-and-other-generative-ai-tools-harvard
+https://www.huit.harvard.edu/ai/guidelines
+https://it.hms.harvard.edu/about/policies-and-guidelines/generative-ai
+https://www.harvard.edu/ai/teaching-resources/
+https://www.gsd.harvard.edu?p=2591089/
+官方文件名称：《Guidelines for Using ChatGPT and other Generative AI tools at Harvard》（教务长办公室）
+《Generative AI Guidelines》（HUIT，定期更新）
+《Generative AI guidelines》（Harvard Medical School IT）
+《Teach with Generative AI》（校级教学资源）
+《Generative AI in Teaching and Learning at the GSD》（设计研究生院）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidelines for Using ChatGPT and other Generative AI tools at Harvard》（教务长初始指南，2023年）】
+1. 保护机密数据：不得将机密数据（Level 2及以上，含非公开研究数据）输入公开GenAI工具，遵循《大学信息安全政策》；默认设置下与AI工具共享的信息不私密。
+2. 内容负责：AI生成内容可能不准确、误导、完全虚构（"幻觉"）或含版权材料；发布含AI生成内容前须自行审查，发布者对内容负全责。
+3. 学术诚信：遵守各学院现有师生手册与政策；各学院将随认知深入持续制定更新政策；教师须向所教学生与指导对象明确其课程与学术工作中的GenAI许可政策；鼓励学生主动向教师求证。
+4. 防范钓鱼：GenAI使复杂钓鱼邮件与深度伪造更易规模化，须保持警惕并向 phishing@harvard.edu 报告。
+5. 采购管理：采购GenAI工具前联系HUIT；所有供应商GenAI工具须经信息安全与数据隐私办公室风险评估后方可用于哈佛工作。
+6. 性质说明：该指南并非新政策，而是援引现行大学政策适用；学校将持续监测并吸收社区反馈更新。
+
+【文件2：《Generative AI Guidelines》（HUIT，定期更新）】
+1. 数据分级执行：Level 2及以上机密数据（非公开研究、财务、人事、学生记录、医疗信息）只能输入经信息安全与数据隐私办公室评估批准的GenAI工具。
+2. 使用获批工具：HUIT与各学院IT采购了一批带合同保护的GenAI工具（安全隐私保护、数据不用于训练供应商模型）；会议类AI助手（AI note takers）原则上不得用于哈佛会议，获批工具除外，另见《AI Assistant Guidelines》。
+3. 遵守院系政策：查阅所在学院/单位的GenAI本地政策（校级GenAI网站汇总各学院链接）；教师须明确课堂政策，学生主动求证。
+4. 欧盟AI法案：涉及欧盟的AI开发与使用须遵守《EU AI Act》禁止性用途规定。
+
+【文件3：《Generative AI guidelines》（Harvard Medical School）】
+1. 负责任使用：核实AI输出；遵守师生手册的学术诚信要求；向学生与同事透明说明可接受用法；科研与学术写作中恰当引用AI贡献（参照COPE、WAME标准）。
+2. 数据安全：公开AI平台不得输入Level 2以上信息；多数获批工具适用于Level 3及以下；Level 4或受监管数据须先联系HMS IT；遵守HIPAA、FERPA及资助方数据要求。
+3. 支持工具：HMS为每位符合条件人员提供一个AI工具（Claude、ChatGPT Edu或Microsoft Copilot Premium）；另提供AI Sandbox（内容生成与模型对比，Level 3）、Adobe Firefly、Azure AI与API门户等，均带数据安全等级与培训要求。
+
+【文件4：《Teach with Generative AI》（校级教学资源）与《Generative AI in Teaching and Learning at the GSD》（院系政策示例）】
+1. 课程自主＋透明：各学院允许教师自定课程AI政策，前提是清晰传达；鼓励教师与学生共同制定（co-create）课程GenAI规范；师生均须对学术工作中的GenAI使用保持透明并恰当署名。
+2. GSD混合政策示例：默认不允许使用GenAI，特定作业可允许甚至鼓励使用；任何使用必须恰当声明与引用；学生对AI输出的有效性与适用性负最终责任；违反政策视为学术不端。
+3. 教师使用边界：教师使用AI须谨慎并确保准确；不适宜用AI为学生作业提供反馈，但可在精心设计的作业中让学生寻求AI反馈；鼓励使用哈佛或学院企业协议提供的工具；不得用课程经费为学生报销AI工具费用。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：哈佛采用"校级数据规则显性＋院系学术规则分权"模式。教务长2023年初始指南与HUIT指南以数据分级（Level 2/3/4）为轴，显性规定机密数据禁入公开AI、采购前风险评估、获批工具清单与会议AI助手禁令，合规边界（含EU AI Act）清晰。学术使用边界则显性下放：校级仅要求"教师明确政策、学生主动询问、使用须透明署名"，具体允许范围由Harvard College、GSD、HMS等学院乃至单门课程决定（GSD明示"默认禁止、例外声明"），违规按各学院学术不端条款处理，学科差异显著。
+认知协同维度：政策以教务长、常务副校长、CIO联署公开信形式发布，权威性高且明示"非新政策、持续吸收社区反馈更新"；校级GenAI网站汇总各学院政策链接提升可及性；教学资源页鼓励师生"共创课程规范"，将共识建构嵌入课堂治理；各学院政策均附咨询联系人（如GSD Help Desk、HMS IT邮箱），反馈渠道畅通。
+能力内化维度：技术底座扎实——HUIT采购带合同保护的ChatGPT Edu、Claude、Copilot Premium等工具，HMS另设AI Sandbox供安全实验，确保"数据不用于训练"；培训要求与工具开通绑定；教学端通过校级教学资源页与各学院资源（含Bok中心等）支持教师将AI融入课程设计；评估改革未见全校统一要求，以"课程自主＋透明署名＋诚信援引"为主要路径，重在把AI素养纳入学术共同体日常规范。
+校内AI沙盒：是（HUIT提供带企业合同保护的ChatGPT Edu、Claude、Microsoft Copilot Premium等校园工具；HMS另设AI Sandbox平台，数据不用于模型训练）
+AI检测立场：未明确（校级指南未规定AI检测工具立场；各学院依各自学术诚信程序处理）

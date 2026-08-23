@@ -1,0 +1,42 @@
+【牛津大学 - Oxford】
+QS排名：#4 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024/25学年（《Guidance on safe and responsible use of GenAI》更新）；2025/26学年（学生手册6.2、6.10节增补GenAI表述）；2025年11月（Classics学院AI政策v1）；2026年4月30日（《GenAI FAQs for students》更新）
+发布机构：大学IT服务与教务部门（大学层面指南与FAQ）；Proctors与Assessor办公室（学生手册）；各学部院系（院系级政策）；科研诚信相关委员会（科研GenAI政策）
+政策来源：https://www.ox.ac.uk/node/1579
+https://www.ox.ac.uk/students/life/it/faqs-gen-ai-tools
+https://www.classics.ox.ac.uk/sites/default/files/classics/documents/media/policy_on_ai_for_classicists_-_faculty_of_classics_november_2025.pdf
+官方文件名称：《Guidance on safe and responsible use of GenAI》
+《GenAI FAQs for students》（2026年4月30日更新）
+《Policy for using Generative AI in Research: guidelines for researchers and professional staff》
+《University Student Handbook 2025/26》（第6.2、6.10节）
+《Policy on acceptable use of AI by undergraduate and graduate students》（Faculty of Classics, November 2025）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidance on safe and responsible use of GenAI》（大学层面核心指南）】
+1. 伦理使用：GenAI必须负责任、合伦理地使用，符合牛津学生的学术严谨与诚信标准；始终以诚信、诚实、透明态度使用，并对AI输出保持批判。
+2. 评估规则（默认禁止＋逐项授权）：每项评估都会事先书面通知是否允许使用AI；学生对所提交作业的准确性、原创性与质量负全责；获准的AI使用必须按评估方规定的格式作出正式声明。
+3. 违规后果：任何未经授权的AI使用构成大学规则下的作弊与剽窃，处罚包括相关评估不及格，情节适当者可开除；所有AI使用默认未经授权，除非院系就该项具体评估事先书面明确许可——即使此前的评估或形成性作业曾允许某类使用，也不得推定适用于当次评估。
+4. 纪律程序：疑似未授权AI使用案例纳入大学学生行为条例，按《纪律守则》与学术纪律程序审查。
+5. 科研使用：所有科研（含研究生）须符合《Policy for using Generative AI in Research》；使用独立AI工具（如ChatGPT Edu）的实质性使用须声明，嵌入既有软件的AI功能无需声明；实质性使用包括数据与文本分析、文献综述或翻译、识别研究空白、形成研究目标与假设、生成创意、生成代码与合成数据、转录等；非母语翻译辅助、口语转写、格式排版、语言润色等可不计入实质性使用。
+6. 身心健康提醒：GenAI不能替代人际互动与心理支持，危机时刻应求助学校福利与咨询服务。
+
+【文件2：《GenAI FAQs for students》（2026年4月30日更新）】
+1. ChatGPT Edu全校推广：大学向全体学生提供ChatGPT Edu访问，旨在保障包容接入并让学生为AI化世界做准备；除非课程或评估特别要求，不强制使用。
+2. 安全环境：全校推广提供安全的GenAI学习环境，配套培训与指导强调伦理使用、批判思维与负责任应用。
+3. AI设备管理：对AI眼镜等"常开"消费级AI设备实施严格限制——未经许可不得录音录像、禁止人脸识别与身份检索、禁止自动静默录制、禁止将个人数据未经同意传输第三方、禁止上传大学材料或对话用于模型训练，适用于教学、考试、研究、医疗与福利等所有正式或敏感场所。
+
+【文件3：《Policy on acceptable use of AI》（Faculty of Classics，2025年11月，院系级政策示例）】
+1. 总原则：GenAI可用于支持学习与形成性评估（导师课周论文）的初步探索；不得用于总结性评估中文本的直接生成或论证构思与结构安排；所有实质性思考、分析、论证与写作必须出自本人。
+2. 允许事项：Basic AI拼写语法检查（不含GenAI风格建议）；初步研究（学科概览、推荐读物、初步摘要，准确性自负）；用GenAI按特定格式整理参考文献与脚注。
+3. 研究项目例外：本硕独立研究项目如需将GenAI作为研究组成部分（如大数据处理、可视化、编程），必须在提交中明确描述并声明，且须事先向相关学位常委会书面申请许可（2025/26学年须在Hilary学期第1周结束前申请）；未申请许可可能导致论文被扣分。
+4. 学科差异提示：不同学部规则略有差异，与学位要求相关；如有冲突建议咨询学院导师。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：牛津的规则显性化程度很高且形式独特——确立"默认禁止、逐项书面授权"原则：每项评估事先书面通知是否允许AI，未书面许可即属未授权，未授权使用构成作弊与剽窃，处罚阶梯（评估不及格直至开除）与纪律程序（《纪律守则》、学术纪律程序、Statute XI）完整显性。科研场景以"实质性使用"概念精确划界并列举豁免情形；院系层面（如Classics 2025年11月政策）进一步细化形成性/总结性评估差异与研究项目事前许可制，体现显著的学科差异授权结构。学生手册2025/26将GenAI条款正式纳入第6章，完成规则的制度化。
+认知协同维度：大学通过指南、FAQ（2026年4月更新）、学生手册多渠道公开政策，透明度高；强调"始终遵循导师与院系指导"，将政策解释嵌入牛津导师制（tutorial/supervision）的密集师生对话传统；AI设备限制、ChatGPT Edu推广均附详细FAQ答疑；纪律程序提供申诉与审查通道。争议认定不依赖技术检测，而是依学生行为条例程序处理，保障程序正义。
+能力内化维度：大学层面提供"安全负责使用GenAI"培训与批判性使用指导，数字化转型项目资助教师将AI引入教学；科研端以专门政策与研究诚信框架（Code of practice on academic integrity in research）训练研究者；技术底座上全校部署ChatGPT Edu，提供统一、安全、含培训支持的工具环境；评估改革依托"逐项评估书面授权"机制倒逼各院系重新设计考核说明，教师可借助AI提升行政效率，将时间返还教学。
+校内AI沙盒：是（全校部署ChatGPT Edu，面向全体师生提供安全统一的GenAI环境，配套培训与指导）
+AI检测立场：谨慎限制（官方指南未将AI检测工具作为违规认定依据；疑似未授权使用一律按学生行为条例与学术纪律程序审查处理）

@@ -1,0 +1,37 @@
+【加州大学洛杉矶分校 - UCLA】
+QS排名：#49 | 国家/地区：美国 | 区域：北美
+发布日期：2023–2026年（学术评议会教学指导2023年发布；DTS负责任使用指导原则与AI使用政策指南持续更新至2026年）
+发布机构：UCLA学术评议会（Academic Senate，本科生理事会与研究生理事会）；数字技术解决方案部（DTS）；教学中心（Teaching and Learning Center, TLC）；CEILS/CAT/OTL/Bruin Learn等教学支持单位
+政策来源：https://dts.ucla.edu/initiatives/ai/ai-use-policy-guide
+https://dts.ucla.edu/initiatives/ai/guiding-principles-responsible-use
+https://senate.ucla.edu/news/teaching-guidance-chatgpt-and-related-ai-developments
+https://humtech.ucla.edu/instructional-support/ai-toolkit-for-the-humanities-classroom/syllabus-language-ethics/
+官方文件名称：《Guiding Principles for Responsible Use (of Generative AI)》
+《AI Use and Recommendation Guide》
+《Teaching Guidance for ChatGPT and Related AI Developments》（Graduate and Undergraduate Councils）
+《AI Toolkit for the Humanities Classroom: Syllabus Language & Ethics》
+政策模式：混合
+
+—— 完整政策内容 ——
+【文件1：学术评议会《Teaching Guidance for ChatGPT and Related AI Developments》】
+1. 基本规则：援引《UCLA学生行为准则》——"除非教师另有规定，所有为满足课程要求提交的作品（论文、项目、考试、程序、口头报告等，无论草稿或定稿）必须是学生本人的作品，或明确注明来源"。除非教师另行许可，使用ChatGPT等AI工具完成课程作业视同接受他人帮助，同样引发作品非本人原创的关切；滥用构成抄袭。
+2. 教师责任：向学生与助教明确传达期望——何种AI使用方式可接受，写入教学大纲并在课堂讨论；注意学生需应对不同教师的不同期望；以原则和指南形式沟通，并要求学生应用于新情境。
+3. 教学应对：鼓励教师亲自试用AI工具（如输入论文题目或带回家考试题）；参考校园指南修改作业与课程结构，既维护学术诚信，又培养学生批判评估AI工具的能力。
+【文件2：DTS《Guiding Principles for Responsible Use》与《AI Use and Recommendation Guide》】
+1. 六项指导原则：学术诚信；数据隐私与安全；伦理考量；局限与风险意识（幻觉、偏见、过时信息）；透明；对学生、教师与员工的伦理与公平支持。
+2. 数据保护禁令：未经在安全环境中明确批准，不得向AI工具输入——FERPA保护的学生信息（学号、成绩、作业等）；HIPAA保护的健康数据；员工人事与绩效数据；未发表研究、知识产权或基金申请书；出口管制或受限数据；恶意或有害提示词（恶意软件、钓鱼、骚扰、歧视、政治深度伪造）。
+3. 获批工具企业级接入：Microsoft Copilot与M365 Copilot、Google Gemini（含Workspace版）、OpenAI ChatGPT Enterprise、Google Notebook LM、AWS Bedrock系列模型、Zoom AI Companion（教育许可）、Anthropic Claude（P2级获批）；按P1–P4数据分级限定各工具可用数据级别，多数工具限低风险数据（P1–P2）。
+4. 人在回路：用户有责任了解工具局限与风险，密切审查AI输出并运用个人判断；校内AI模型开发者须对基于模型的决策负责。
+5. 治理架构：TLC教学AI咨询委员会、数据治理委员会、执行IT治理委员会多层治理；对齐《UC负责任AI原则》、UC电子通讯政策、UC IS-3信息安全政策与NIST AI风险管理框架。
+6. 举报渠道：学术不端（抄袭/作弊）报UCLA Student Conduct；FERPA违规报注册主任办公室；隐私违规报UCLA Health合规；出口管制问题报出口管制办公室；IT安全事件报security@ucla.edu；可经UC举报人热线匿名报告。
+【文件3：人文学科AI工具包（HumTech/TLC）】
+1. 大纲政策示例：完全禁止型（含"教师可随时将学生写作提交GPTZero等AI检测器，确认使用即按学术不端处理"表述）；有限使用需引用型（可用AI生成想法，但AI生成内容须审查、编辑、核实，超过一句的少量编辑AI文本须引用）；开放使用型（符合学习目标即可用，学生对提交内容负全责）。
+2. 配套机制：建议添加"除非另有说明，禁止使用AI"的免责声明以消除漏洞；可与学生共建"AI学习合同"；作业封面确认、writer's memo（写作备忘）与期中调查用于持续确认合规。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，UCLA以《学生行为准则》既有条款为锚点——"本人作品或明确注明来源"，将未获许可的AI使用直接归入"接受他人帮助"的传统作弊框架，规则连续性极强；教师被要求在课程层面明示期望，配套三档大纲示例与"默认禁止"免责声明；DTS侧则以P1–P4数据分级与获批工具清单划定清晰的数据安全红线（FERPA/HIPAA/未发表研究/出口管制数据禁入），并明示各类违规的举报归口。边界、披露、处罚与数据规则均有成文依据。
+认知协同方面，政策由学术评议会本科生与研究生两理事会联名发布，体现教师治理共识；指南反复强调师生沟通——学期初说明、布置作业时重申、鼓励学生主动询问；人文学科工具包提供"AI学习合同"与学生共建政策的选项，并以writer's memo、期中调查形成过程性反馈；DTS设grc@ucla.edu作为数据使用咨询入口，举报与匿名渠道完备。
+能力内化方面，支持体系层次分明：AI Education Hub整合BruinLearn三级AI素养课程（基础/应用/进阶）与LinkedIn Learning资源；TLC咨询委员会提供循证、伦理的教学整合指导；教师被引导重新设计作业结构并培养学生批判评估AI的能力；企业级工具（ChatGPT Enterprise、Copilot、Gemini等）的集中采购既保障合规又降低使用门槛，评估改革与素养培养同步推进。
+校内AI沙盒：是（DTS提供ChatGPT Enterprise、Microsoft Copilot、Google Gemini、Notebook LM、AWS Bedrock等企业级校园接入，按数据分级管理）
+AI检测立场：未明确（无全校统一立场；人文学科大纲示例将GPTZero等检测器列为教师可选手段之一）

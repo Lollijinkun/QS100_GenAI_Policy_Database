@@ -1,0 +1,42 @@
+【华盛顿大学 - UW】
+QS排名：#92 | 国家/地区：美国 | 区域：北美
+发布日期：2023年秋（学生学术诚信函）；2024–2025年（IT通用使用指南持续更新）
+发布机构：UW-IT（信息技术部）、学生生活部（Vice President for Student Life）、Teaching@UW教学中心、UW AI Task Force
+政策来源：https://it.uw.edu/artificial-intelligence-guidelines
+https://www.washington.edu/studentlife?p=3891
+https://teaching.washington.edu/course-design/ai/sample-ai-syllabus-statements/
+官方文件名称：《Generative Artificial Intelligence General Use Guidelines》
+《AI tools and academic integrity》（致学生信）
+《Sample syllabus statements regarding student use of artificial intelligence》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative Artificial Intelligence General Use Guidelines》（UW-IT）】
+1. 学校支持在有助于实现其使命（知识的保存、发展与传播）的前提下负责任地使用GenAI。
+2. 只有经UW批准的服务和应用才能用于处理大学数据；使用未经批准的服务或擅自泄露大学数据可能导致个人或学校承担政策或法律责任。UW-IT可审查工具与用例，为单位决策提供依据。
+3. 所有GenAI使用必须遵守UW相关政策与标准；UW的适当使用政策（Appropriate Use Policy）及相关安全隐私政策适用于包括GenAI在内的一切技术。
+4. 学生必须遵守课程或项目的具体规则；课程教师有权允许、禁止或为GenAI使用设定条件。
+5. 使用者须在使用或发布前审查GenAI输出，并对使用造成的后果负最终责任；GenAI可增强但不能替代人类判断，特别是在影响个人或群体的决策中。
+6. 透明度与记录：披露GenAI使用通常是可取的且可能是强制的，未披露可能带来严重后果（尤其在发表论文或课程作业中）；涉及个人数据时须保留详细使用记录。
+7. 保密与隐私分级：仅公开级数据（Level 1）可直接用于GenAI；受限数据（Level 2–4）须有适当安全与隐私控制；高风险用途（招聘、录取、绩效评估）须事先进行隐私影响评估。
+8. UW-IT提供免费培训、工具审查、架构指导与安全评估。
+
+【文件2：《AI tools and academic integrity》（学生生活部致学生信，2023年秋）】
+1. AI内容生成工具（如ChatGPT）可为学习和学术工作带来机会，但未经教师许可使用可能违反大学学术标准。
+2. 依据《学生行为准则》（Student Conduct Code），作弊包括在完成作业或考试时使用未经授权的协助（含技术协助）。
+3. 部分教师鼓励学生利用技术增强学习，另一些教师则要求学生独立完成作业；学生须阅读每门课程大纲以理解具体要求，不确定时须在使用前询问澄清。
+
+【文件3：《Sample syllabus statements》（Teaching@UW教学中心）】
+1. 教学中心为教师提供三类大纲模板语言：有限制允许、完全禁止、无限制允许，要求大纲写明：允许的使用方式与频率、如何证明/记录AI使用、政策理由、违规后果、咨询渠道。
+2. 引用要求：所有来源（包括AI工具）必须恰当引用；与参数不符的AI使用或未引用的AI使用均视为学术不端并启动调查。
+3. 隐私提醒：目前UW唯一官方支持的GenAI工具是Microsoft Copilot（UW版），UW与微软的协议为全校用户提供更强的数据与隐私保护，鼓励教师优先使用。
+4. 关于禁止使用的立场说明：教师有权禁止任何AI使用，但因目前不存在能可靠识别AI完成作业的技术，监管学生AI使用既耗时又难以成功。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，UW采取了"总则+课程裁量"的双层结构：校级IT指南明确了数据分级（Level 1–4）、批准工具清单、隐私评估触发条件等硬性边界，同时把课堂使用的允许/禁止/设限权力显性交给教师，并要求教师在大纲中写明使用范围、披露方式与后果；违规处罚依托既有《学生行为准则》，未经授权的AI协助即构成作弊，规则链条清晰。学科差异通过大纲模板而非统一规则处理，显性化程度较高但具体边界因课而异。
+认知协同方面，UW的政策透明度较好：学生生活部以公开信方式直接向全体学生阐明期望，IT指南用"关键要点"形式降低理解成本，并设有AI Task Force、Town Halls、AI Perspectives讲座系列和社区实践（Community of Practice）等共识引导与对话渠道；模板中专门要求教师说明"为什么选这个政策"，鼓励学生提问，形成双向反馈。
+能力内化方面，UW-IT提供免费培训、工具审查与安全评估；教学中心提供大纲范例与课程设计指导；College Edge等新生项目专门开设AI素养指引，强调"AI应拓展而非替代思考"；UW版Copilot作为受控工具降低了合规使用门槛。教学评估改革上，官方坦承AI检测不可靠，引导教师从"抓作弊"转向明确任务设计与引用规范，但全校层面的评估改革仍处推进阶段。
+校内AI沙盒：是（UW版Microsoft Copilot为学校唯一官方支持的GenAI工具，含增强数据与隐私保护协议）
+AI检测立场：谨慎限制（官方明确指出现有技术无法可靠识别AI使用， policing既耗时又难成功，不主张依赖检测工具）
