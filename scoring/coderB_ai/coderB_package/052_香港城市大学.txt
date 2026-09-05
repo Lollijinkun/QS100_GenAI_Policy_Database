@@ -1,0 +1,36 @@
+【香港城市大学 - CityUHK】
+QS排名：#52 | 国家/地区：中国香港 | 区域：东亚
+发布日期：2025年（Guidelines于2025/26学年Semester A起生效，GenAI专页最近更新于2025年11月13日）
+发布机构：教务副校长办公室质素保证委员会（Quality Assurance Committee, QAC, Office of the Provost and Deputy President）联合教学增强部门（TED）与资讯服务处
+政策来源：https://www.cityu.edu.hk/GenAI/guidelines.htm
+https://www.cityu.edu.hk/GenAI/disclaimer.htm
+https://www.cityu.edu.hk/GenAI/
+官方文件名称：《Guidelines on the Use of Generative AI Tools in Teaching and Learning (Staff)》
+《Guidelines on the Use of Generative AI Tools in Teaching and Learning (Student)》
+《CityUHK Chatbot Service Disclaimer》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidelines on the Use of Generative AI Tools in Teaching and Learning (Staff)》（教师版）】
+1. 该指南自2025/26学年Semester A（2025年9月）起生效，规范教师在教学与评核中使用GenAI工具的行为。
+2. 教师应明确向学生说明课程中GenAI的使用边界，区分形成性评核（Formative Assessment）与总结性评核（Summative Assessment）的不同要求，学校专页提供两类评核的比较信息供教师参考。
+3. 教师可引导学生在负责任、合乎伦理的前提下使用GenAI作为学习的起点，但须防止抄袭与学术不端。
+4. 教师使用GenAI辅助出题、反馈与行政工作时，须自行核查输出内容的准确性与时效性。
+
+【文件2：《Guidelines on the Use of Generative AI Tools in Teaching and Learning (Student)》（学生版）】
+1. 与教师版同步自2025/26学年Semester A起生效，规范学生在课堂学习、作业与评核中的GenAI使用。
+2. 学生可以将GenAI工具生成的信息作为学习的起点（starting point for learning），但不得利用GenAI工具从事任何形式的抄袭或学术不诚实行为。
+3. 学生须遵守大学《学术诚信规则》（Rule of Academic Honesty），违规将按既有纪律机制处理。
+4. 学生应对GenAI输出保持判断与核验，认识到其回答可能不精确、不全面或过时。
+
+【文件3：《CityUHK Chatbot Service Disclaimer》】
+1. CityUHK Chatbot由Microsoft Azure OpenAI服务与DeepSeek开源模型驱动，面向师生提供教育及一般用途服务，不嵌入校内补充信息；对话为私密，不与供应商共享。
+2. 学校免费向全体教职员和学生提供GPT-5 mini、GPT-5.2（ChatGPT）、DeepSeek R1、DeepSeek V4 Flash模型，设每月使用配额，可通过CityUHK Mobile App及校内门户使用。
+3. 作为学校IT服务之一，Chatbot适用大学既有政策与指南，并叠加微软Azure OpenAI的数据隐私安全实践与DeepSeek使用条款。
+4. 用户须负责任且合乎伦理地使用Chatbot及其他GenAI工具；建议用户自行判断并验证所获信息；学校对基于Chatbot信息采取的行动不承担责任。
+
+——————
+描述：在规则显性化维度，城大采用"分角色双指南"结构，教师版与学生版并行，自2025/26学年起生效，将GenAI使用嵌入既有《学术诚信规则》框架，明确"可作学习起点、不得抄袭"的底线，并按形成性/总结性评核区分要求；但具体允许程度主要交由课程层面决定，校级文本以原则性表述为主，学科差异的显性化程度中等。在认知协同维度，学校通过GenAI专题网站集中发布指南、免责声明、FAQ、术语表与教学资源，透明度较高；2023年ChatGPT初现时城大曾表示"有既定机制处理、需时研究"，经历两年多的内部研讨后推出正式指南，体现了渐进式共识形成过程，指南页面持续更新（最近2025年11月），并设咨询渠道回应师生疑问。在能力内化维度，城大的特色是"工具+培训"双轨：一方面自建CityUHK Chatbot（Azure OpenAI+DeepSeek），免费提供多种模型并设配额，降低师生使用门槛与数据风险；另一方面通过教学增强部门提供负责任使用建议、推荐工具清单、提示词资源、LinkedIn在线课程及内容生成、文本摘要、虚拟导师、论文评核等示范案例，推动教师将GenAI融入教学设计，同时要求学生发展对AI输出的批判核验能力，实现从"可用"到"会用"的能力转化。
+校内AI沙盒：是（CityUHK Chatbot，基于Azure OpenAI与DeepSeek，免费提供GPT-5 mini/GPT-5.2/DeepSeek R1/V4 Flash，另提供Microsoft Copilot企业版等GPT服务）
+AI检测立场：未明确（指南强调按学术诚信纪律机制处理违规，公开页面未见对Turnitin AI等检测工具的明确立场）

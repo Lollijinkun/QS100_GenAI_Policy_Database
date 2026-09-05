@@ -1,0 +1,43 @@
+【伦敦大学学院 - UCL】
+QS排名：#8 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023/24学年起（学生评估指南与三分类框架发布）；2024/25学年（调查性答辩指南更新）；2023–2026年持续更新（Generative AI Hub与学术手册条款）
+发布机构：UCL教务部门（Exams and Assessments，评估成功指南）；UCL教学中心（Generative AI Hub，教学与学习事务）；《UCL Academic Manual》（学术手册，第9章学术不端条款）所载规则由大学学术治理机构制定
+政策来源：https://www.ucl.ac.uk/students/exams-and-assessments/assessment-success-guide/engaging-generative-ai-your-education-and-assessment
+https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/using-ai-tools-assessment
+https://www.ucl.ac.uk/teaching-learning/genai-and-academic-integrity-assessment
+官方文件名称：《Engaging with Generative AI in your education and assessment》（学生评估指南）
+《Three categories of GenAI use in assessment》（评估中GenAI使用三分类框架）
+《GenAI and academic integrity in assessment》
+《UCL Academic Manual》（第9.2节学术不端条款，含9.2.5 a)、9.2.5 e) iii、9.2.6 c)）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Engaging with Generative AI in your education and assessment》（学生评估成功指南）】
+1. 总立场：不寻求禁止学生使用GenAI，而是支持学生有效、合伦理、透明地使用；同时提醒GenAI可能提供误导或错误信息，并可能削弱深度学习所需的批判投入。
+2. 学术诚信红线：学术不端（论文代写工厂、作业帮助网站、剽窃、串通、伪造、冒充等任何获取不公平优势的行为）被严格禁止；"不公平优势"指隐瞒不透明、未注明引用地直接取自他人（或他物）、不遵守评估说明。
+3. 禁止事项：用GenAI工具撰写整篇评估并冒充本人作品不可接受——AI的文字与观点实为未注明引用地使用人类作者的观点，构成剽窃；不当使用GenAI按剽窃处理，可能适用《学术手册》9.2.5 a)、9.2.5 e) iii、9.2.6 c)条款。
+4. 可接受事项：语法拼写检查通常适当（前提是未大比例改写）；创意生成与规划可能是适当使用。
+5. 默认规则与教师指引：教师将说明允许（或期望）以何种方式使用GenAI；如无明确说明，默认以辅助角色使用GenAI且最终提交实质上仍为本人作品；不确定时向模块负责人求证。
+6. 声明义务：凡在创作过程中使用GenAI辅助，应予声明（acknowledge）；图书馆技能页面提供声明方式指南。
+7. 检测与核实：UCL评分时不使用GenAI检测器；评分者如有疑虑可与学生交谈了解（不代表已怀疑学术不端）；如怀疑学生将AI输出冒充本人作品，可启动调查性答辩（Investigatory Viva）探查作品作者身份。
+
+【文件2：《Three categories of GenAI use in assessment》（三分类框架，教师端）】
+1. Category 1（禁用型）：GenAI不得用于成果产出，可用于复习与准备；完成的评估作品须为学生本人成果。
+2. Category 2（辅助型）：可用GenAI获取创意、帮助起草或校对；须记录使用方式并在提交时声明；不会仅因使用GenAI而被扣分。
+3. Category 3（融入型）：GenAI是评估的组成部分，可能用于生成创意、内容对比、特定风格创作、摘要、分析、改写、研究、艺术创作、代码、翻译、生成供学生批判的初始内容等；有效负责任的GenAI使用可能纳入评分标准。
+4. 学术诚信说明：GenAI在评估中的误用按剽窃或伪造（falsification）处理，而非合同作弊（contract cheating）；学生必须声明GenAI使用但无需引用（cite）——AI不是作者，且输出不稳定，引用无法实现其通常目的。
+5. 处理流程：怀疑不当使用时，按一般学术不端流程用《Student Academic Misconduct Report Form》报考试委员会主席，可启动调查性答辩；答辩目的是按"或然性权衡"判断是否有初步证据表明作品（或其部分）非学生本人所作；匿名评分后必要时可去匿名以便约谈。
+
+【文件3：《GenAI and academic integrity in assessment》（学生端说明）】
+1. 核心原则：学术诚信关乎公平——不存在统一的对错清单，是否可接受始终取决于评估类别（三分类）与使用方式。
+2. 学生须知：有疑问找模块负责人；使用过GenAI必须声明；UCL评分时不使用GenAI检测器，评分者有疑虑通常会请求简短交谈；可使用拼写语法与语气辅助，但不得改变内容与本意；你必须始终理解自己提交的作品。
+3. 配套资源：《Understanding Academic Integrity》Moodle课程、GenAI Hub、《Generative AI and Academic Skills》Moodle课程、图书馆声明指南、写作工作坊。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：UCL的规则显性化以独创的"三分类框架"（禁用/辅助/融入）实现精细化：每类评估的AI边界、声明要求与评分关联均被显性界定，并规定"无明确说明时默认为辅助角色且成果实质为本人作品"的缺省规则，解决了课程间不一致的灰色地带。红线显性（整篇代写=剽窃，适用学术手册具体条款）、处置程序显性（报告表—考试委员会主席—调查性答辩—或然性权衡标准）、检测立场显性（明文"评分时不使用GenAI检测器"），并区分"声明（acknowledge）"与"引用（cite）"的概念细节，规则颗粒度在英国高校中属最高一档。
+认知协同维度：政策以学生评估成功指南、教师GenAI Hub、短视频说明、FAQ等多形态文本同步触达师生；明示"约谈不等于怀疑"，主动消解对抗性预期；三分类由教师按课程目标选定并传达，模块负责人是第一答疑人，共识建构嵌入课程治理；学术不端程序中设调查性答辩，让学生有机会口头证明作者身份，兼顾程序正义。
+能力内化维度：学生端有Moodle学术诚信课程、《Generative AI and Academic Skills》课程、图书馆声明指南与写作工作坊，形成完整素养链；教师端GenAI Hub提供分类决策、作业重新设计与声明模板支持；评估改革以三分类为抓手系统推进考核再设计（含将AI能力纳入Category 3评分标准）；技术上未检索到自研或采购的校级AI平台，学校将资源重心放在教学设计与素养培养而非工具供给或技术监控。
+校内AI沙盒：否（本次检索未见UCL自研或统一采购的校级GenAI平台；支持体系以GenAI Hub指南、Moodle课程与图书馆资源为主）
+AI检测立场：禁止（官方明文"UCL does not use GenAI detectors when marking"；疑虑通过约谈与调查性答辩核实）

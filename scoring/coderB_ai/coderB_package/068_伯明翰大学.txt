@@ -1,0 +1,52 @@
+【伯明翰大学 - UoB】
+QS排名：#68 | 国家/地区：英国 | 区域：欧洲
+发布日期：2023年7月（校级框架首版发布，罗素集团原则同月签署）；2025年1月（框架最近更新，原定2025年7月复审）
+发布机构：大学（HEFi高等教育未来研究院牵头发布的校级教学框架）/ 学术技能中心（Academic Skills Centre）/ 注册处（Registry，研究生论文管理）
+政策来源：
+https://www.birmingham.ac.uk/university/hefi/gai
+https://intranet.birmingham.ac.uk/student/libraries/asc/student-guidance-gai.aspx
+https://www.birmingham.ac.uk/documents/hefi/gai/10-top-tips-for-gai.pdf
+https://intranet.birmingham.ac.uk/student/academic-support/academic-integrity-support-and-advice.aspx
+https://www.intranet.birmingham.ac.uk/student/academic-support/registry/documents/public/pgr/editorialhelp.docx
+官方文件名称：
+《Generative Artificial Intelligence and its role within teaching, learning and assessment》（校级框架）
+《Birmingham Standards in Generative AI》
+《Student and PGR guidance on using GenAI tools ethically for work》
+《Statement on editorial help for postgraduate research theses》
+《Ten Tips for Navigating the Challenges and Opportunities of Generative AI Technologies within Teaching, Learning and Assessment》
+政策模式：混合（默认禁止：除非明确授权，学生不得在评估中使用GenAI输出；教师层面鼓励探索整合）
+
+—— 完整政策内容 ——
+
+【文件1：《Generative Artificial Intelligence and its role within teaching, learning and assessment》（校级框架，2023年7月发布、2025年1月更新）】
+1. 指导原则：2023年7月与其他23所罗素集团大学共同采纳五项共同原则——支持师生提升AI素养；教师应具备支持学生有效适当使用GenAI的能力；调整教学与评估以纳入GenAI的伦理使用并支持公平获取；确保学术严谨与诚信；随技术发展协作分享最佳实践。
+2. 总体框架：教师不被强制要求在教学、评估或支持中使用GenAI，但必须考虑其对学生学习与评估的潜在影响；所有学生应在修读计划的各阶段都有接触GenAI工具的机会。
+3. 伯明翰标准（Birmingham Standards）：各学院在设计中应确保学生理解GenAI对其学业与未来职业的意义；识别适当与不适当地使用；认识GenAI的优势与局限；发展合乎伦理且成功使用GenAI的技能；所有注册学生每年应接受适当的GenAI入学教育。
+4. 实施治理：由教师会同年级/项目主任、教育主管决定GenAI如何融入课程设计，实施情况在项目、学院、学部层面定期审议并向教育委员会报告。
+5. 维护学术诚信：除非另有明确说明，学生应假定在评估或作业中使用GenAI是不被允许的。
+
+【文件2：《Student and PGR guidance on using GenAI tools ethically for work》（学生与研究生指南）】
+1. 核心禁令：大学框架规定，除非获得明确授权，学生不得在任何评估中使用GenAI的输出（即其生成的内容）；具体某项使用是否允许须与模块负责人确认；滥用GenAI（如不当引用或未声明使用）将按《学术诚信实践准则》（Code of Practice on Academic Integrity）处理。
+2. 使用定位：GenAI可作为理解概念与探索观点的宝贵工具，但绝不能取代自己的批判性思维与分析；不应用其撰写作业/论文、澄清和发展论点，也不应用其将大段文字翻译成英语。
+3. 版权与条款警示：上传作品通常意味着授权服务商随意使用（含纳入训练数据）；未经版权人许可不得上传受版权保护的内容（图书馆所藏纸质与电子内容均未获此类授权）；注意GenAI开发中的社会与环境剥削等伦理问题。
+4. 支持资源：该指南另有互动式Canvas课程版本；学术技能中心（ASC）支持本科与授课型研究生，研究技能团队为PGR提供AI伦理使用培训；Cite Them Right Online提供GenAI内容引用规范；另有负责任使用Grammarly的指引。
+
+【文件3：《Statement on editorial help for postgraduate research theses》（研究生论文编辑帮助声明）】
+1. 论文须完全为研究生本人作品：不得雇用代笔，亦不得使用GenAI代写全部或部分论文。
+2. 允许的编辑帮助：可为校对与改进文体、表达之目的使用第三方编辑或GenAI，范围限于拼写标点、脚注尾注格式、语法句法规范、长句拆分、语态/人称调整、图表位置与文字清晰度、页码页眉一致性；不得用于澄清或发展观点论证、压缩篇幅至字数限制、更正论文信息、改动观点论证、将论文译为英语。
+3. 披露义务：使用GenAI提供编辑帮助的，须在论文致谢部分注明（i）GenAI工具名称、（ii）赋予工具的编辑权限范围、（iii）确认工具的编辑贡献未超出该范围。
+
+【文件4：《Ten Tips…》（教师实践提示）】
+1. 教师培训：鼓励教师修读"Generative AI Educator"Canvas自定进度课程，完成前两个单元可获铜级"GenAI教育者"数字徽章。
+2. 学生教育：每学年初开展学院级GenAI入学教育；2024/25学年推出《Using Generative AI Tools for Study》学生课程；年度学术诚信测验已大幅修订、强化GenAI内容。
+3. 评估设计：发布评估前先用GenAI测试其可被完成的程度并相应修订评分标准，奖励AI难以复制的人类技能；每项评估任务须附封面页，说明是否允许使用GenAI及可接受范围，允许时须提供引用指引；设计评估时先判定学生使用GenAI属于"适当/鼓励"、"应限制其影响"还是"不允许"。
+4. 公平获取：鼓励学生使用GenAI时应选用免费且适龄版本；2024/25学年起全体师生可在Edge浏览器中机构化访问Microsoft Copilot（免费使用GPT-4与DALL-E 3，处于数据保护环境）。
+5. 社群建设：加入大学在线"GenAI实践社群"（Community of Practice）分享经验。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度上，伯明翰采取"默认禁止、授权例外"的强规则模式：校级框架明确"除非另有说明，应假定评估中不允许使用GenAI"，学生指南重申未经授权使用输出即按学术不端处理，并将"提交AI生成作品"直接定性为抄袭；评估封面页制度要求逐项任务标明许可状态与范围，PGR论文则以"允许清单/禁止清单"精确划定编辑帮助的合法边界，披露义务具体到工具名称与编辑权限范围。学科差异主要通过学院与模块层面裁量实现，框架本身只给原则、由学院细化。违规处罚依托既有Code of Practice，威慑明确。
+认知协同维度上，学校以罗素集团五原则凝聚校际共识，再转化为本校"Birmingham Standards"，实现从行业联盟到机构标准的层层对齐；框架注明"非指令性（not prescriptive）"，鼓励学院、教育主管共同裁剪方案，并通过学院与学部教育委员会的定期报告机制形成反馈回路；学生侧设有可"讨论本指南"的联系邮箱与实践社群，体现对话取向。
+能力内化维度上，培训体系双向覆盖：教师有"GenAI Educator"徽章课程与十条实操提示，学生有年度入学教育、Canvas互动课程与强化的学术诚信测验；技术支持上向全体师生提供机构版Microsoft Copilot（GPT-4/DALL-E 3、数据保护环境），解决公平获取与隐私合规；评估改革要求教师预测试评估的AI可解性、修订评分标准以奖励人类独有能力，并发布评估与反馈中AI使用的专门原则，呈现系统的教学重构思路。
+校内AI沙盒：是（全体师生机构化访问Microsoft Copilot，含GPT-4与DALL-E 3，数据保护环境）
+AI检测立场：未明确

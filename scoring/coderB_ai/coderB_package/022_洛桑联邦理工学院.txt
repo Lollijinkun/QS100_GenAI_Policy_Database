@@ -1,0 +1,42 @@
+【洛桑联邦理工学院 - EPFL】
+QS排名：#22 | 国家/地区：瑞士 | 区域：欧洲
+发布日期：2023年（AI tools and Student Assessment教学指南）、2025年4月（Guidelines For The Use Of AI In Teaching At EPFL，持续更新）
+发布机构：EPFL主管教育副校长办公室（Associate Vice-President for Education）、数字教育中心（CEDE）、学习科学中心（LEARN）、教学支持中心（CAPE）联合工作组
+政策来源：https://www.epfl.ch/education/teaching/index-html/ai-teaching/guidelines-for-the-use-of-ai-in-teaching-at-epfl
+https://www.epfl.ch/education/teaching/index-html/ai-teaching/ai-in-student-learning/
+https://www.epfl.ch/education/teaching/ai-tools-and-student-assessment
+官方文件名称：《Guidelines for the Use of AI in Teaching at EPFL》
+《Guidelines on the Use of Artificial Intelligence (AI) in Student Learning》
+《AI Tools and Student Assessment》（教学指南专章）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Guidelines for the Use of AI in Teaching at EPFL》（面向教师）】
+1. 考核披露要求：依据EPFL校内规章（Lex 1.3.3第4条），所有非学生本人原创贡献的考核材料必须可识别，学生使用AI工具必须以声明形式披露；未注明来源使用AI生成内容视为"AI抄袭"（AI plagiarism）。
+2. AI检测立场：谨慎限制（明确指出Turnitin等AI生成内容检测工具因假阳性率高，不得作为判定AI抄袭的独立证据，必须辅以其他确凿证据方可启动学术不端认定。）
+3. 数据保护分级：建议优先使用企业级授权工具或瑞士本土托管方案（如Infomaniak AI，数据存储于瑞士认证基础设施，符合欧洲及瑞士数据保护法）；指出EPFL账号的Microsoft 365 Copilot因未签署数据处理协议，目前不适合处理受监管数据；鼓励使用本地部署的开源权重模型（llama、mistral、deepseek R1、whisper等，可经ollama、Msty运行）处理敏感数据。
+4. 学习优先原则：学生依赖AI完成练习和项目可能绕过学习过程，导致在不允许AI的正式考核中表现不佳；AI的目标应是"补充而非替代"学习过程，建议教师设计学习成果测试以评估AI使用的实际效果（LEARN中心提供循证支持）。
+5. 公平与可及性：不得要求学生自行订阅第三方付费AI服务；需关注AI工具对不同背景学生的潜在偏见；AI应用于促进包容而非制造排斥。
+6. 环境可持续：AI工具环境成本显著，使用前应权衡收益与代价，学校提供碳足迹计算器供参考。
+7. 内容核验责任：AI可能产生不准确、有偏见甚至无意抄袭的内容，用户须自行核实并为事实性陈述提供可靠来源。
+
+【文件2：《Guidelines on the Use of AI in Student Learning》（面向学生）】
+1. 允许的用途：改进文字表述与精简篇幅（但警惕AI语言空泛、论证肤浅）、调试代码、获取草稿的快速形成性反馈、作为"虚拟伙伴"参与头脑风暴与同伴讨论（可提供反方视角）、辅助文献检索与内容综述（EPFL图书馆提供引用规则）。
+2. 透明度义务：使用AI辅助课业必须声明（具体格式遵循课程要求或询问教师，图书馆提供学术写作中AI披露的指导）；未声明即将AI生成内容当作本人成果提交构成AI抄袭。
+3. 违规后果：抄袭、考试违规使用等严重违反行为将进入学术不端程序，可能面临成绩处罚、停学乃至更严厉纪律处分。
+4. 核验义务：学生须核查AI内容的准确性与抄袭风险，不得未经核实直接使用。
+5. 数据保护：不得向第三方GenAI工具上传私人信息、知识产权内容或无版权材料（含课程幻灯片、大纲、讲义，除非教师明确授权）；尽可能使用EPFL官方提供的AI工具。
+6. 可持续使用：避免为低价值任务（如为演示文稿生成图片、视频）使用高能耗AI工具。
+
+【文件3：《AI Tools and Student Assessment》（教学指南章节，署名：主管教育副校长Pierre Dillenbourg、CEDE主任Patrick Jermann）】
+1. 教师有权自行设计是否纳入AI工具的学习活动，学生须遵循教师具体指示。
+2. 建议学生在学术作品中注明AI使用情况（如"使用工具X改进语法"、"使用工具Y生成插图"）。
+3. 教师可在项目评估中要求学生现场解释某段文字或代码，以核验其为本人完成。
+4. 警示自动化偏见（automation bias）风险：机器内容的"貌似合理"易使人轻信；同时提示隐私、偏见（性别、族裔、宗教）与环境影响问题。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+在规则显性化维度，EPFL的政策边界清晰且制度化程度高。其规则直接锚定校内规章Lex 1.3.3第4条，将"非本人原创贡献须可识别"作为总原则，由此推导出AI使用必须声明的硬性义务，并创设"AI抄袭"概念将未声明使用纳入学术不端范畴，处罚梯度明确（成绩处罚至停学）。学科差异通过"教师自主设计课程AI政策"予以保留，形成"校级底线+课程裁量"的双层结构。在认知协同维度，EPFL表现突出：政策由LEARN、CAPE、CEDE与AI中心组成的工作组在调研其他理工名校政策后共同制定，并承诺定期更新；通过副校长与中心主任联名发布的学生指引、图书馆的引用规则咨询、教师指南专章等多渠道建立共识；对争议最大的AI检测问题，明确否定Turnitin检测结果的独立证据效力，体现了对误判风险的审慎立场与对学生程序权利的保护。在能力内化维度，EPFL构建了完整的支持生态：CEDE开设AI4ED工作坊供教师实操演练（含微软Copilot与自研RAG聊天机器人工具），LEARN提供循证教学评估支持，CAPE教学指南专门回应教师对考核场景AI管理的焦虑，图书馆承担学术写作AI披露咨询，学生端则强调"补充而非替代学习"的素养导向。三维之间形成规则约束—共识沟通—能力支撑的闭环，整体呈现"负责任创新"的欧洲理工院校治理范式。
+校内AI沙盒：是（CEDE开发基于RAG的可定制校内聊天机器人工具，提供tutor/mentor等角色；推荐瑞士本土托管的Infomaniak AI及本地部署开源模型方案）
+AI检测立场：谨慎限制（明确Turnitin等AI检测工具不得作为独立证据，需辅以其他确凿证据）

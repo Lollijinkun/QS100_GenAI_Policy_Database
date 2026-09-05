@@ -1,0 +1,45 @@
+【剑桥大学 - Cambridge】
+QS排名：#6 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024年2月（大学AI使用声明《University of Cambridge Statement on the use of AI》）；2023–2026年（Blended Learning指导、AI政策框架与学院共识持续更新）
+发布机构：大学教务部门（Blended Learning Service统筹发布指导与政策框架）；各学院共同体（Colleges collectively）就督导课形成共识；Cambridge Advance Online项目组（在线课程政策）
+政策来源：https://blendedlearning.cam.ac.uk/artificial-intelligence-and-education/generative-ai-and-education
+https://blendedlearning.cam.ac.uk/artificial-intelligence-and-education/ai-policy-framework
+https://libguides.cam.ac.uk/wolfsoncollege/academic-ai
+https://www.sel.cam.ac.uk/current-members/information-students/undergraduate-student-guide/2-studying-selwyn/210-plagiarism
+https://advanceonline.cam.ac.uk/policies
+官方文件名称：《University of Cambridge Statement on the use of AI》（2024年2月）
+《Generative AI and Education》（通用指导原则与分角色指导）
+《AI Policy Framework》（供学部/院系/学院本地化采用）
+《Generative artificial intelligence (AI) usage policy》（Cambridge Advance Online）
+《Plagiarism, generative AI and academic misconduct》（学院层面共识，如Selwyn College）
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《University of Cambridge Statement on the use of AI》（2024年2月，校级声明）】
+1. 允许范围：学生可适当使用AI工具支持个人学习、研究与形成性作业；建议与督导（supervisor）或讲师讨论，以在不损害教育体验的前提下使用这些工具。
+2. 禁止红线：在总结性评估（summative assessment）中，将任何未声明的AI生成内容当作本人作品，构成学术不端——除非评估说明（assessment brief）另有明确规定。
+3. 教师责任：鼓励教师向学生清晰传达其期望，并在相关时使用学校提供的指导。
+4. 沟通义务：如对AI潜在使用有疑虑，应与督导或讲师讨论，以获取最相关、最新的信息。
+
+【文件2：《Generative AI and Education》（Blended Learning通用指导）】
+1. 通用原则：警惕AI输出的社会偏见与刻板印象；注意隐私与数据风险（部分工具用输入数据训练模型，不得分享个人或敏感信息）；认识AI输出的伦理与归属局限（引用不可靠）；节制使用并选对工具；注意GenAI高能耗高水耗的环境影响；凡AI对工作作出重大且未修改的贡献，应予声明；确保使用合理、合法并符合大学政策。
+2. 分角色指导：学生——可适当使用GenAI支持个人学习、研究与形成性工作，具体边界由学部、院系或学院本地化界定，使用前应向教师确认；员工——可适当使用支持自身工作，另见信息合规部门的行政工作AI指南；考官（Examiners）——可用GenAI辅助处理与撰写评语反馈，但不得将学生作业上传、复制或提交至GenAI或类似工具。
+3. 总体立场：大学总体允许适当使用GenAI工具，但因学科与研究领域多样，需本地化细则；Blended Learning Service支持各单位的本地讨论与决策。
+
+【文件3：《AI Policy Framework》（政策框架）】
+1. 分权框架：鉴于学科与教学风格多样，大学不提供一刀切政策，而是提供政策框架，供各tripos、学部、院系与学院据此制定本地化的AI使用许可与理由说明。
+2. 制定建议：鼓励先在最宽层面（如一个学部或Tripos）制定共同政策，再允许具体试卷或评估就妨碍学习目标的特定活动作出例外限定；凡有限定，必须清晰传达给学生以避免混淆。
+3. 配套文件：与《大学AI与评估声明》及剽窃与学术不端指导配合使用；框架改编自Leverhulme未来智能研究中心Claire Benn与John Burden的政策提案，经全校同事协作制定。
+
+【文件4：学院共识（以Selwyn College学生指南表述）与Cambridge Advance Online政策】
+1. 学院共识：AI产出的内容不代表学生原创内容，滥用或不当使用将构成学术不端；AI不能替代学生批判分析、创造性思维与严谨研究能力的培养；对督导课（supervision）作业，学院不禁止AI，但要求学生明确声明何时使用了AI——AI辅助思考有益，过度使用会损害学习并使学生无力应对正式评估。
+2. Advance Online政策：所有提交评估的作业中AI使用必须声明并清晰解释；不得违反剽窃政策；学生对作业的准确、诚信与原创负责；未经许可不得将在线课程内容上传至GenAI工具；允许用于研究主题、改写难懂概念、生成创意、整理笔记、草稿反馈、小组分工与校对等；附规范声明示例（注明工具、日期与用途）。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度：剑桥以2024年2月校级声明划定唯一显性红线——"总结性评估中未声明的AI生成内容冒充本人作品=学术不端"，其余边界显性授权地方化：校级《AI政策框架》提供模板，由学部、院系、学院制定细则并向学生清晰传达例外限定。学院层面共识（"AI内容非原创、滥用即不端"）与督导课"不禁止但须声明"规则进一步细化；Cambridge Advance Online则给出声明格式与允许清单。处罚依托既有剽窃与学术不端纪律程序，未另设新罪名，规则层级（校级声明—框架—本地政策—评估说明）清晰。
+认知协同维度：政策形成高度协商——框架改编自校内研究中心学者提案并经全校协作，Blended Learning Service明示"支持本地对话与决策"；校级声明反复引导"与督导或讲师讨论"，依托剑桥督导制的高频师生互动落实政策解释；各学院指南（如Selwyn、Wolfson）将大学声明转译为学生可读文本，透明度与可及性良好；考官行为也被纳入规范（不得上传学生作业至AI），兼顾各方权益。
+能力内化维度：通用指导将偏见识别、隐私保护、引用可靠性、环境影响纳入AI素养；图书馆LibGuides与学院学术技能项目（如Wolfson学术技能指南）提供幻觉识别、批判使用等训练；声明示例与FAQ降低合规成本。技术支持上未见全校统一自研/采购的GenAI平台，以原则指导为主；评估改革通过"框架＋本地政策＋评估说明例外"机制推动各单位重新审视考核设计，强调AI素养服务于批判能力培养而非工具依赖。
+校内AI沙盒：否（本次检索未见全校统一的自研或采购GenAI平台；以校级声明、政策框架与图书馆指导为主）
+AI检测立场：未明确

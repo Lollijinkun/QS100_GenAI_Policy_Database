@@ -1,0 +1,42 @@
+【阿尔伯塔大学 - U of A】
+QS排名：#96 | 国家/地区：加拿大 | 区域：北美
+发布日期：2023年3月（冬季学期教学指引）；2023年（教务长任务组中期报告）；2024–2025年（负责任使用AI框架、学生学术诚信政策SAIP更新）
+发布机构：教务长办公室（Provost's Taskforce on Artificial Intelligence and the Learning Environment）、教学中心（Centre for Teaching and Learning）、学生事务与教务处
+政策来源：https://www.ualberta.ca/the-quad/2023/03/generative-ai-in-the-learning-environment.html
+https://www.ualberta.ca/en/provost/media-library/policies-and-procedures/report-of-the-provosts-task-force-on-artificial-intelligence-and-the-learning-environment.pdf
+https://www.ualberta.ca/artificial-intelligence/artificial-intelligence-framework.html
+http://ualberta.ca/current-students/academic-resources/academic-integrity/index.html
+官方文件名称：《Generative AI in the learning environment》（Guidance for Winter 2023 Courses）
+《(Interim) Report of the Provost's Task Force on Artificial Intelligence and the Learning Environment》
+《Framework for the Responsible Use of AI at the University of Alberta》
+《Student Academic Integrity Policy (SAIP)》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Generative AI in the learning environment》（2023年3月教学指引）】
+1. 课堂与作业：教师应与学生就GenAI使用期望展开对话（如使用时应以何种方式标明——参考文献页、方法论部分、前言或文内引用），并以书面形式在eClass中留存；系或学院可能有更具体要求。
+2. 鼓励教师识别GenAI的创造性用途（创意生成、代码示例、概念应用、学习辅助、语言练习），并向学生讲清工具局限（数据截止、事实错误、偏见与歧视、文化不当表述）。
+3. 学术诚信定性：《学生行为准则》规定"学生不得将他人实质性的编辑或写作协助冒充为自己的作业"；提交GenAI生成内容而不声明即构成作弊。
+4. AI检测立场：谨慎限制（网上检测服务准确性与误报率不一，且将学生作业提交此类服务存在伦理问题；学校一般不推荐使用此类服务，院系层面的例外须事先通过学校隐私与安全审查。）
+
+【文件2：《Report of the Provost's Task Force on AI and the Learning Environment》】
+1. 建议系统修订《学生行为准则》《版权材料使用政策》等，显性写入GenAI条款，明确何处允许使用及违规后果；现有准则30.3.2(2)c/e条已足以处理未声明使用与虚假引用案件。
+2. 不建议购买或使用AI检测应用：向此类软件提交学生作业存在重大隐私顾虑，且AI快速演进可能使检测失效。
+3. 建议各项目重新思考能力本位学习目标：明确哪些技能必须由学生独立完成、哪些可以或应该借助GenAI；论文、带回家考试等常见考核形式需要重新设计。
+4. 建议面向高中生、雇主等外部受众制定沟通策略，并审视GenAI对研究方法、人力资源、财务等校务的影响。
+
+【文件3：《Framework for the Responsible Use of AI at the University of Alberta》】
+六条核心原则：1）透明——学习、研究、教学、行政中使用AI均应说明使用方式、数据与决策逻辑，适当告知受影响者；2）包容公平可及——警惕AI产出偏差与西方中心倾向，避免AI使用造成排除；3）审慎——关注AI对学习、关系与职业责任的影响，AI是补充而非替代，并认识其环境成本（能耗与水耗）；4）负责——使用者对AI使用方式及产出负责，须核查事实、维护诚信；5）尊重隐私保护数据——遵守FOIP等隐私法规，妥善处理原住民数据主权，尽量匿名化；6）人工监督——影响师生的关键决策必须有人工参与。
+
+【文件4：学生学术诚信页面（SAIP配套指引）】
+1. AI规则因课而异：逐门课程、逐项作业核对大纲；允许时必须核实并引用AI使用；不确定时邮件询问教师并留存书面答复。
+2. 部分项目有更严规定：如医学博士（MD）项目严格禁止在一切学术作业与考核中使用高级AI工具，教师明确指定的作业除外，违规按作弊处理。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化方面，阿尔伯塔大学采取"既有准则解释+任务组建议+框架原则+院系细则"的路径：校级以《学生行为准则》既有条款将"未声明的AI代写"定性为作弊，处罚通道现成；任务组进一步建议把GenAI显性写入各项政策；使用边界因课程与项目而异，MD项目等高风险专业明确全面禁止并要求特殊批准作业逐项声明，学科差异显性化程度高。
+认知协同方面，政策形成过程强调全校对话：教务长任务组向校务委员会、院系委员会、学生与教师多轮征询，中期报告公开挂网；指引要求教师把期望"写下来、留在eClass里"，学生端则提供书面确认的咨询路径；检测工具争议通过隐私与安全审查程序制度化消化，透明度与程序正义兼顾。
+能力内化方面，教学中心为教师开发AI教学资源，任务组推动以能力/技能本位重构课程与考核；负责任使用AI框架把隐私法（FOIP）、原住民数据主权、环境成本等纳入素养内涵，并配套生成式AI迷你课程与咨询邮箱；评估改革方向明确——从"防作弊"转向重新设计论文与带回家考试等易受影响的考核形式，属于北美高校中思路较清晰者。
+校内AI沙盒：否（检索中未见学校自研或统一采购的校园版GenAI工具平台）
+AI检测立场：谨慎限制（任务组明确不建议购买或使用AI检测应用；一般不使用，院系例外须通过隐私与安全审查）

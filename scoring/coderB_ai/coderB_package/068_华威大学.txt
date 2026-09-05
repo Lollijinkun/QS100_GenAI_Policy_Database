@@ -1,0 +1,51 @@
+【华威大学 - Warwick】
+QS排名：#68 | 国家/地区：英国 | 区域：欧洲
+发布日期：2024年（学术发展中心ADC GenAI政策2024年2月生效、4月更新）；校级《Artificial Intelligence: Institutional Approach》持续更新（2024–2026年间在学术诚信框架下实施）
+发布机构：大学学术诚信团队（Academic Integrity，Regulation 11框架）/ 学术发展中心（Academic Development Centre, ADC）/ 各学院（如华威法学院Warwick Law School）
+政策来源：
+https://warwick.ac.uk/students/academic-essentials/academic-integrity/artificial-intelligence
+https://warwick.ac.uk/fac/cross_fac/academic-development/aipolicy
+https://warwick.ac.uk/academic-integrity
+https://warwick.ac.uk/fac/soc/law/student-hub/ai-policy-students/
+官方文件名称：
+《Artificial Intelligence: Institutional Approach》（Institutional Approach to the use of Artificial Intelligence and Academic Integrity）
+《Generative Artificial Intelligence Policy – for ADC Assessments》
+《Artificial Intelligence (AI) Guidance – Key Information for Students》（Warwick Law School）
+《Regulation 11: Academic Integrity》
+政策模式：混合
+
+—— 完整政策内容 ——
+
+【文件1：《Artificial Intelligence: Institutional Approach》及学生学术诚信页面】
+1. 总体立场：一般立场是学生可以使用AI，但必须遵守各评估与课程手册规定的要求；具体"可接受"用途因课程、模块、评估而异，由模块导师/负责人决定，并在评估简介（assessment brief）或课程手册中说明；不当使用AI可构成学术不端。
+2. 关键原则（Check–Record–Protect–Declare–Reference–Ask）：
+   - 检查规则：阅读每项评估说明，理解具体要求、限制或禁止；
+   - 保留记录：保存与AI的互动记录（截屏或其他方式），如评估要求则随作业附上；
+   - 保护隐私：不得向AI工具输入个人或机密数据，除非完全了解数据去向；大学推荐登录华威账号使用Copilot chat处理此类数据；
+   - 声明使用：提交流程中须声明是否使用了AI，如使用须说明为何、在何处、如何使用（可在作业中以一段文字说明）；
+   - 规范引用：若允许使用AI，须按评估简介中的引用要求将AI内容视同其他来源予以引用；
+   - 主动提问：不确定时联系导师，"查证总比冒险违反学术诚信好"。
+3. 违规认定：未如实承认AI使用可被视为学术不端。
+4. 机构立场（辅助而非替代）：LLM可用于辅助学生展现批判性、比较与文献互动——如横向思维、补充性思考、入门解释（须核查事实）、生成练习题辅助复习、搭建结构与论证线索、润色、支持语言技能、形成性学习；但不得用于替代学习过程、获取不公平优势（属学术不端）、创作内容并冒充本人作品（属抄袭）、替代信息综合、改写作品或翻译（须发展自己的学术声音）。
+
+【文件2：《Generative Artificial Intelligence Policy – for ADC Assessments》（学术发展中心，2024年2月生效、4月更新）】
+1. 标准：提交的任何评估作品不得实质上是生成式AI工具未经改动的输出。
+2. 声明（Declaration）：每次提交总结性评估时须声明其对GenAI工具的使用符合本政策。
+3. 披露（Disclosure）：按大学GAITs指南，须披露准备提交作品时是否及如何使用这些工具；若使用过，须在参考文献后概述使用了哪些GAITs、为何使用、在何处使用、输出在何处经过修改，每项评估约75词以内。
+4. 咨询（Consultation）：对特定使用是否违反本政策或大学AI/学术不端规定有疑问时，鼓励与项目负责人讨论。
+5. 对齐与更新：本政策与大学《Institutional Approach》一致，后者变更时以校级文件为准。
+
+【文件3：《Artificial Intelligence (AI) Guidance – Key Information for Students》（华威法学院）】
+1. 禁止行为：禁止复制/转述GenAI系统生成的整体或部分输出并作为本人作品提交；不允许使用AI完成评估的特定部分（如分析或评价）；即使未被禁止，学院也不鼓励使用GenAI输出（即便正确完整署名），因为这会使评分者难以判断学生的真实掌握程度。
+2. 强制披露：使用AI完成评估的任何方面均须披露，未披露构成学术不端；披露须涵盖三点：为何使用GenAI（理解题目、基于自拟论点搭建结构、辅助初步文献梳理等）、使用了哪个/哪些系统（如ChatGPT、Claude）、AI输出在准备评估中如何使用。
+3. 核心规则：GenAI可以充当"个人助理"（帮助理解关键问题、辅助研究、校对），但绝不能用于为你创作作品或作品的某些部分；不得提交任何AI生成输出冒充本人作品；并以表格逐项列出"你可以做/你不得做"的行为（如可向GenAI提问以检验对题目的理解，但不得让GenAI基于你提供的要点生成论文提纲等边界情形需谨慎）。
+4. 效力关系：大学《Institutional Approach》或新的校级AI政策与本政策冲突时，以校级为准。
+5. 研讨课规范：研讨课不得录音（违反大学政策），非母语者可在研讨中使用不含语音采集的翻译工具辅助措辞。
+
+——————
+描述（基于"规则显性化-认知协同-能力内化"三维框架）：
+规则显性化维度上，华威采取"原则性允许+场景化限制"的混合治理：校级确立"辅助而非创作"（assistive, not compositional）的总边界，逐一枚举可用的辅助场景与禁止行为（替代学习、不公平优势、冒充作品、代写翻译），并将具体裁量权下放至模块导师，通过评估简介实现"一评估一规则"的颗粒化显性化。披露机制高度制度化：ADC要求声明+75词披露，法学院要求"为何用/用哪个/如何用"三要素披露；违规后果锚定Regulation 11学术不端框架与《Academic Misconduct Sanctions Code of Practice》。学科差异明显，法学院额外禁止复制转述AI输出、禁止以AI完成分析评价环节，并"不鼓励"一切未禁之用，比校级立场更严。
+认知协同维度上，学校通过学术诚信负责人出镜解读视频、图书馆AI指南中的披露范例、Moodle必修模块"Artificial Intelligence and Academic Integrity"等多元载体进行共识引导；政策文本语气以教育性劝导为主（"查证总比冒险好"），并明确部门学术诚信负责人、研究支持馆员等一对一咨询渠道；争议处理依托既有学术不端调查程序，政策冲突时以校级文件为上的效力规则也增强了体系的可预期性。
+能力内化维度上，学校建设AI图书馆指南与引用规范（CiteThemRight含AI条目）支撑学生的规范引用能力；面向教师通过学术发展中心（ADC）将GenAI政策嵌入教学发展课程，在反思性教学实践中示范合规使用；技术层面推荐登录校号使用Copilot chat以保障数据安全，但未自建大规模AI平台；评估改革方面倡导以AI辅助形成性学习与复习，同时强调评估须检测学生真实技能，体现"用AI增强学习、以评估守护学习"的内化思路。
+校内AI沙盒：是（官方推荐登录华威账号使用Microsoft Copilot chat处理敏感数据）
+AI检测立场：未明确

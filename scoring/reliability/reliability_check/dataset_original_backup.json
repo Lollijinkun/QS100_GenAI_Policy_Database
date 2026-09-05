@@ -1,0 +1,5887 @@
+[
+ {
+  "rank": 1,
+  "uni": "麻省理工学院",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（IS&T初始指导首发）；2024年5月（MIT xPRO荣誉准则更新）；MIT Learn荣誉准则定期审查更新",
+  "first_year": 2023,
+  "last_year": 2024,
+  "org": "信息系统与技术部（IS&T）联合IT治理委员会、IT政策委员会与总法律顾问办公室；教学与学习实验室（Teaching and Learning Laboratory, TLL）提供教学资源；MIT Learn / MIT xPRO项目组",
+  "docnames": [
+   "Guidance for use of Generative AI tools",
+   "MIT Learn's Honor Code and Academic Integrity Statement",
+   "MIT xPRO Honor Code"
+  ],
+  "urls": [
+   "https://ist.mit.edu/node/4290",
+   "https://learn.mit.edu/honor_code",
+   "https://xpro.mit.edu/honor-code/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.75,
+  "core": [
+   "采购与选用：社区成员应优先使用IS&T已为MIT许可的GenAI工具；签订任何新AI工具许可协议前，应联系 ai-guidance@mit.edu 进行使用咨询与工具评估。",
+   "高风险用途限制：未经 ai-guidance@mit.edu 咨询，不得将GenAI用于需深度风险评估的用途，包括员工招聘与录用、学生学业表现评估、投资决策、投诉与争议处理。",
+   "数据保护：任何GenAI工具（含IS&T许可工具）均不得用于处理\"高风险\"MIT信息；不建议使用未获机构许可协议的公开GenAI工具处理MIT科研与教学活动（含低/中风险信息）。不适宜输入的信息包括：非公开研究成果与数据……",
+   "合规义务：使用GenAI须遵守联邦与州法律（FERPA、HIPAA、马萨诸塞州数据保护标准、出口管制、AI行政令）及MIT现行政策（10.1学术与研究不端、11.0隐私与个人信息披露、13.0信息政策）、书面信息安全计划……",
+   "准确性责任：AI生成信息可能不准确、不完整、误导、有偏见、虚构或含第三方知识产权内容；发布者对含AI生成内容的任何发布信息负全部责任。"
+  ]
+ },
+ {
+  "rank": 2,
+  "uni": "帝国理工学院",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023年（GenAI原则，改编自Russell Group 2023年原则）；2023年10月9日（学术不端政策与程序v1.0，剽窃定义纳入AI生成内容）；2025年5月（官方应对说明更新）；2026年7月（校长宣布AI战略、全员培训与教育愿景）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "AI教学与评估工作组（AI Tools in Teaching and Assessment Working Party）、AI Futurists团队、学术英语中心（Centre for Academic English）起草原则；大学秘书处（University Secretary）负责学术不端政策；校长办公室发布AI战略",
+  "docnames": [
+   "Generative AI Principles",
+   "Academic Misconduct Policy and Procedure",
+   "Guidance on the Ethical Use of AI tools as Part of Your Learning",
+   "Growing Imperial's AI ambition"
+  ],
+  "urls": [
+   "https://www.imperial.ac.uk/students/academic-support/ai-and-study-guidance-hub/generative-ai-principles/",
+   "https://www.imperial.ac.uk/about/university-secretary/institutional-compliance-and-risk-management/request-report-and-access/publication-scheme/frequently-requested-information/",
+   "https://www.imperial.ac.uk/about/leadership-and-strategy/president/writing-and-speeches/messages-to-the-imperial-community-/growing-ai-ambition/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "博士生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 2.0,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 1.5
+  },
+  "dimA": 0.5,
+  "dimB": 1.0,
+  "dimC": 1.0,
+  "total": 0.833,
+  "core": [
+   "总立场：Imperial对GenAI采取主动（proactive）应对姿态，原则旨在为全校教学、学习与评估中的GenAI使用提供框架起点，并与《学习与教学战略》对齐，发展数字教育能力与发现式学习。",
+   "素养培养：致力于发展师生GenAI素养相关能力与技能，持续定义\"具备GenAI素养的学习者\"内涵，覆盖终身学习应用。",
+   "学科差异：承认GenAI的使用与应用因学科而异，支持各学科相互学习。",
+   "员工发展：协同识别、创造并提供与GenAI教学应用相关的员工发展机会。",
+   "价值观底座：以Imperial核心价值观（尊重Respect、协作Collaboration、卓越Excellence、诚信Integrity、创新Innovation）约束GenAI使用——负责任、合伦理、透明地使用，……"
+  ]
+ },
+ {
+  "rank": 2,
+  "uni": "斯坦福大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年2月16日（BJA/BCA《Generative AI Policy Guidance》正式采纳）；2023年起CTL/Teaching Commons持续发布配套指导；PWR政策与《AI and Your Learning: A Guide for Students》持续更新",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "司法事务委员会/行为事务委员会（Board on Judicial Affairs / Board on Conduct Affairs）、社区标准办公室（Office of Community Standards, OCS）、教学中心（Center for Teaching and Learning / Teaching Commons）、写作与修辞项目（PWR）等",
+  "docnames": [
+   "Generative AI Policy Guidance",
+   "AI Tools in Teaching and Learning",
+   "Guidance on technology tools for academic integrity",
+   "AI and Your Learning: A Guide for Students",
+   "PWR Policy on the Use of GenAI and LLMs"
+  ],
+  "urls": [
+   "https://communitystandards.stanford.edu/policies-guidance%23policies-guidance-links/bca-guidance-recommendations",
+   "https://teachingcommons.stanford.edu/news/ai-tools-teaching-and-learning",
+   "http://teachingcommons.stanford.edu/news/guidance-technology-tools-academic-integrity",
+   "https://ctl.stanford.edu/node/3721",
+   "http://pwr.stanford.edu/about-pwr/pwr-policies/pwr-policy-use-genai-and-llms"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.917,
+  "core": [
+   "默认规则：在没有教师明确声明的情况下，使用或咨询生成式AI（如ChatGPT、Bard、DALL-E、Stable Diffusion）将被视同\"接受他人帮助\"处理；特别是，使用GenAI工具实质性完成作业或考试（如直接……",
+   "披露义务：学生应声明GenAI的使用（附带性使用除外），存疑时默认披露。",
+   "教师自主权：各课程教师可自由制定本课程GenAI政策，包括允许或禁止部分或全部使用；应将政策写入课程大纲并清晰传达给学生。",
+   "澄清义务：对GenAI政策不确定的学生应主动向教师求证。",
+   "动态修订：BCA将持续监测工具发展并更新指导；鼓励社区成员向BCA提供意见与建议。"
+  ]
+ },
+ {
+  "rank": 4,
+  "uni": "牛津大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024/25学年（《Guidance on safe and responsible use of GenAI》更新）；2025/26学年（学生手册6.2、6.10节增补GenAI表述）；2025年11月（Classics学院AI政策v1）；2026年4月30日（《GenAI FAQs for students》更新）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "大学IT服务与教务部门（大学层面指南与FAQ）；Proctors与Assessor办公室（学生手册）；各学部院系（院系级政策）；科研诚信相关委员会（科研GenAI政策）",
+  "docnames": [
+   "Guidance on safe and responsible use of GenAI",
+   "GenAI FAQs for students",
+   "Policy for using Generative AI in Research: guidelines for researchers and professional staff",
+   "University Student Handbook 2025/26",
+   "Policy on acceptable use of AI by undergraduate and graduate students"
+  ],
+  "urls": [
+   "https://www.ox.ac.uk/node/1579",
+   "https://www.ox.ac.uk/students/life/it/faqs-gen-ai-tools",
+   "https://www.classics.ox.ac.uk/sites/default/files/classics/documents/media/policy_on_ai_for_classicists_-_faculty_of_classics_november_2025.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.5,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.625,
+  "dimC": 0.375,
+  "total": 0.625,
+  "core": [
+   "伦理使用：GenAI必须负责任、合伦理地使用，符合牛津学生的学术严谨与诚信标准；始终以诚信、诚实、透明态度使用，并对AI输出保持批判。",
+   "评估规则（默认禁止＋逐项授权）：每项评估都会事先书面通知是否允许使用AI；学生对所提交作业的准确性、原创性与质量负全责；获准的AI使用必须按评估方规定的格式作出正式声明。",
+   "违规后果：任何未经授权的AI使用构成大学规则下的作弊与剽窃，处罚包括相关评估不及格，情节适当者可开除；所有AI使用默认未经授权，除非院系就该项具体评估事先书面明确许可——即使此前的评估或形成性作业曾允许某类使用，也不得推……",
+   "纪律程序：疑似未授权AI使用案例纳入大学学生行为条例，按《纪律守则》与学术纪律程序审查。",
+   "科研使用：所有科研（含研究生）须符合《Policy for using Generative AI in Research》；使用独立AI工具（如ChatGPT Edu）的实质性使用须声明，嵌入既有软件的AI功能无需声明……"
+  ]
+ },
+ {
+  "rank": 5,
+  "uni": "哈佛大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（教务长《初始指南》，2023年夏发布）；2023–2026年（HUIT《Generative AI Guidelines》定期更新）；各学院政策2023年起陆续发布并更新",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（Office of the Provost，联署：教务长Alan Garber、常务副校长Meredith Weenick、副校长兼CIO Klara Jelinkova）；哈佛大学信息技术部（HUIT）与信息安全与数据隐私办公室；各学院（Harvard College、GSD、HMS等）自行制定院系政策",
+  "docnames": [
+   "Guidelines for Using ChatGPT and other Generative AI tools at Harvard",
+   "Generative AI Guidelines",
+   "Generative AI guidelines",
+   "Teach with Generative AI",
+   "Generative AI in Teaching and Learning at the GSD"
+  ],
+  "urls": [
+   "https://provost.harvard.edu/guidelines-using-chatgpt-and-other-generative-ai-tools-harvard",
+   "https://www.huit.harvard.edu/ai/guidelines",
+   "https://it.hms.harvard.edu/about/policies-and-guidelines/generative-ai",
+   "https://www.harvard.edu/ai/teaching-resources/",
+   "https://www.gsd.harvard.edu?p=2591089/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 2.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 2.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 1.0,
+  "dimC": 0.625,
+  "total": 0.958,
+  "core": [
+   "保护机密数据：不得将机密数据（Level 2及以上，含非公开研究数据）输入公开GenAI工具，遵循《大学信息安全政策》；默认设置下与AI工具共享的信息不私密。",
+   "内容负责：AI生成内容可能不准确、误导、完全虚构（\"幻觉\"）或含版权材料；发布含AI生成内容前须自行审查，发布者对内容负全责。",
+   "学术诚信：遵守各学院现有师生手册与政策；各学院将随认知深入持续制定更新政策；教师须向所教学生与指导对象明确其课程与学术工作中的GenAI许可政策；鼓励学生主动向教师求证。",
+   "防范钓鱼：GenAI使复杂钓鱼邮件与深度伪造更易规模化，须保持警惕并向 phishing@harvard.edu 报告。",
+   "采购管理：采购GenAI工具前联系HUIT；所有供应商GenAI工具须经信息安全与数据隐私办公室风险评估后方可用于哈佛工作。"
+  ]
+ },
+ {
+  "rank": 6,
+  "uni": "剑桥大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年2月（大学AI使用声明《University of Cambridge Statement on the use of AI》）；2023–2026年（Blended Learning指导、AI政策框架与学院共识持续更新）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "大学教务部门（Blended Learning Service统筹发布指导与政策框架）；各学院共同体（Colleges collectively）就督导课形成共识；Cambridge Advance Online项目组（在线课程政策）",
+  "docnames": [
+   "University of Cambridge Statement on the use of AI",
+   "Generative AI and Education",
+   "AI Policy Framework",
+   "Generative artificial intelligence (AI) usage policy",
+   "Plagiarism, generative AI and academic misconduct"
+  ],
+  "urls": [
+   "https://blendedlearning.cam.ac.uk/artificial-intelligence-and-education/generative-ai-and-education",
+   "https://blendedlearning.cam.ac.uk/artificial-intelligence-and-education/ai-policy-framework",
+   "https://libguides.cam.ac.uk/wolfsoncollege/academic-ai",
+   "https://www.sel.cam.ac.uk/current-members/information-students/undergraduate-student-guide/2-studying-selwyn/210-plagiarism",
+   "https://advanceonline.cam.ac.uk/policies"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.625,
+  "dimB": 0.75,
+  "dimC": 0.25,
+  "total": 0.542,
+  "core": [
+   "允许范围：学生可适当使用AI工具支持个人学习、研究与形成性作业；建议与督导（supervisor）或讲师讨论，以在不损害教育体验的前提下使用这些工具。",
+   "禁止红线：在总结性评估（summative assessment）中，将任何未声明的AI生成内容当作本人作品，构成学术不端——除非评估说明（assessment brief）另有明确规定。",
+   "教师责任：鼓励教师向学生清晰传达其期望，并在相关时使用学校提供的指导。",
+   "沟通义务：如对AI潜在使用有疑虑，应与督导或讲师讨论，以获取最相关、最新的信息。",
+   "通用原则：警惕AI输出的社会偏见与刻板印象；注意隐私与数据风险（部分工具用输入数据训练模型，不得分享个人或敏感信息）；认识AI输出的伦理与归属局限（引用不可靠）；节制使用并选对工具；注意GenAI高能耗高水耗的环境影响；……"
+  ]
+ },
+ {
+  "rank": 7,
+  "uni": "加州理工学院",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（IMSS《Guidance on the Use of Generative AI and LLM Tools》发布并持续更新）；2023年起（招生AI伦理指南，适用于Fall 2024及其后申请季，现行为Fall 2026版本）",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "信息管理系统与服务部（IMSS / Caltech IT，联合教学与学习中心CTLO提供配套教学资源）；本科招生教师委员会与研究生委员会（Undergraduate Faculty Admissions and Graduate Studies committees，招生AI政策）",
+  "docnames": [
+   "Guidance on the Use of Generative AI and Large Language Model Tools",
+   "Ethical Use of AI: Guidelines for Fall 2026 Applicants"
+  ],
+  "urls": [
+   "https://imss.caltech.edu/services/ai",
+   "https://admissions22.divisions.caltech.edu/apply/first-year-applicants/supplemental-application-essays/ethical-use-of-ai-guidelines-for-fall-applicants"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 2.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.0,
+  "dimB": 1.0,
+  "dimC": 0.5,
+  "total": 0.833,
+  "core": [
+   "总立场：Caltech支持负责任、审慎地试验与使用GenAI/LLM工具（如ChatGPT、Dall-E、Bard）于科研、教育与行政工作；使用时须遵守一切现行法规与学校政策，包括保护机密、个人、商业信息与知识产权，遵守……",
+   "工具使用：校园业务只使用Caltech管理、合同批准或SSO保护的AI工具；Caltech用户可使用受限版Microsoft Copilot（浏览器版，凭Caltech账号登录），这是目前用于机构工作最安全的通用AI工具……",
+   "动态修订：指南为\"当前时刻\"而写，将随技术、监管与商业环境演进更新；疑问联系 gen_ai@caltech.edu；教学配套资源由教学与学习中心（CTLO）提供。",
+   "适用范围：所有申请者提交补充文书前必须阅读本指南；不遵守可能导致录取被撤销；政策由本科招生教师委员会与研究生委员会共同批准，随技术演进逐年更新。",
+   "不道德使用（禁止）：直接复制粘贴AI生成内容；依赖AI生成内容为文书拟纲或起草；用AI生成内容取代个人独特声音与语气；用AI翻译以其他语言写成的文书。"
+  ]
+ },
+ {
+  "rank": 8,
+  "uni": "伦敦大学学院",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023/24学年起（学生评估指南与三分类框架发布）；2024/25学年（调查性答辩指南更新）；2023–2026年持续更新（Generative AI Hub与学术手册条款）",
+  "first_year": 2026,
+  "last_year": 2026,
+  "org": "UCL教务部门（Exams and Assessments，评估成功指南）；UCL教学中心（Generative AI Hub，教学与学习事务）；《UCL Academic Manual》（学术手册，第9章学术不端条款）所载规则由大学学术治理机构制定",
+  "docnames": [
+   "Engaging with Generative AI in your education and assessment",
+   "Three categories of GenAI use in assessment",
+   "GenAI and academic integrity in assessment",
+   "UCL Academic Manual"
+  ],
+  "urls": [
+   "https://www.ucl.ac.uk/students/exams-and-assessments/assessment-success-guide/engaging-generative-ai-your-education-and-assessment",
+   "https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/using-ai-tools-assessment",
+   "https://www.ucl.ac.uk/teaching-learning/genai-and-academic-integrity-assessment"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 1.0,
+   "C1": 1.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.792,
+  "core": [
+   "总立场：不寻求禁止学生使用GenAI，而是支持学生有效、合伦理、透明地使用；同时提醒GenAI可能提供误导或错误信息，并可能削弱深度学习所需的批判投入。",
+   "学术诚信红线：学术不端（论文代写工厂、作业帮助网站、剽窃、串通、伪造、冒充等任何获取不公平优势的行为）被严格禁止；\"不公平优势\"指隐瞒不透明、未注明引用地直接取自他人（或他物）、不遵守评估说明。",
+   "禁止事项：用GenAI工具撰写整篇评估并冒充本人作品不可接受——AI的文字与观点实为未注明引用地使用人类作者的观点，构成剽窃；不当使用GenAI按剽窃处理，可能适用《学术手册》9.2.5 a)、9.2.5 e) iii、……",
+   "可接受事项：语法拼写检查通常适当（前提是未大比例改写）；创意生成与规划可能是适当使用。",
+   "默认规则与教师指引：教师将说明允许（或期望）以何种方式使用GenAI；如无明确说明，默认以辅助角色使用GenAI且最终提交实质上仍为本人作品；不确定时向模块负责人求证。"
+  ]
+ },
+ {
+  "rank": 8,
+  "uni": "苏黎世联邦理工学院",
+  "country": "瑞士",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年秋季学期（《Generative AI in Teaching and Learning – Guidelines》正式发布）；2024年12月（指南更新：关于GenAI声明的澄清与文字修订）；原创性声明同步修订",
+  "first_year": 2024,
+  "last_year": 2024,
+  "org": "校长委员会/教学部（Rectorate）牵头；教学与学习单位（Unit for Teaching and Learning, UTL）负责教师培训；ETH图书馆负责学术写作与剽窃指导；纪律事务依《ETH纪律处分条例》（Disziplinarverordnung）",
+  "docnames": [
+   "Generative AI in Teaching and Learning – Guidelines",
+   "AI in Teaching and Learning",
+   "Academic Integrity",
+   "Declaration of originality",
+   "Plagiarism and generative Artificial Intelligence"
+  ],
+  "urls": [
+   "https://ethz.ch/en/the-eth-zurich/education/ai-in-education.html",
+   "https://ethz.ch/en/the-eth-zurich/education/ai-in-education/academic-integrity.html",
+   "http://library.ethz.ch/en/scientific-writing/plagiat-und-kuenstliche-intelligenz-ki.html",
+   "https://news.ethz.ch/d/d.html?l00b7x3y00wfkubid0000l3i000000000zvdq4l2nvhv7yosgemhzqt0000bvq00b000000codiwdo"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "博士生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 1.5,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 2.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.875,
+  "dimC": 0.625,
+  "total": 0.833,
+  "core": [
+   "三原则：ETH倡导在教学情境中主动而负责任地使用GenAI，以\"责任（Responsibility）、透明（Transparency）、公平（Fairness）\"维护学术诚信。",
+   "对学生的要求：（责任）对提交内容负责，与教师讨论是否及如何使用GenAI并明确声明方式，彻底核查AI生成内容的正确性与剽窃风险；考核（performance assessments）必须独立、亲自完成，GenAI仅起辅助……",
+   "对教师的要求：理解GenAI功能与工具并相应调整教学与考核策略；AI生成的教学材料须经教师质量把关（含偏见检查）；由教师决定课程与考核中是否及如何使用GenAI；向学生清晰说明允许情形并指导如何透明使用；以身作则在自己的……",
+   "校方立场：鼓励创新并优先责任、透明、公平；开设专门课程支持师生提升GenAI技能；通过Innovedum基金资助AI教学项目；使学生与员工适应AI化劳动市场；持续监测技术与伦理监管发展并定期修订指南。",
+   "规则制定分权：教师应为课程作业、项目与考核制定GenAI使用规则，无放之四海皆准的方案，师生清晰沟通至关重要；规则制定可作为课程讨论的一部分，共同商定务实公平的方案并记录在案。"
+  ]
+ },
+ {
+  "rank": 10,
+  "uni": "新加坡国立大学",
+  "country": "新加坡",
+  "region": "东南亚",
+  "group": "新加坡",
+  "date_line": "2023年（《Guidelines on the Use of AI Tools For Academic Work》等学生指南首发）；2024年（《Policy on the Use of AI in Teaching and Learning》正式版发布，为新加坡首部高校AI应用治理政策）；2025年8月（院系指南更新示例：历史系AY2025-2026指导原则）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "大学AI教学与学习政策工作组（University Policy Workgroup for AI in Teaching and Learning，由教学指导委员会牵头）；校级AI实践共同体（宣传贯彻与执行监督）；NUS图书馆（LibGuides发布）；各院系（本地化指南）",
+  "docnames": [
+   "Guidelines on the Use of AI Tools For Academic Work",
+   "A General Message to Our Students on the Use of AI Tools",
+   "Policy on the Use of AI in Teaching and Learning (official version)",
+   "Guiding Principles on Generative AI Use AY2025-2026"
+  ],
+  "urls": [
+   "https://libguides.nus.edu.sg/new2nus/acadintegrity",
+   "https://fass.nus.edu.sg/hist/wp-content/uploads/sites/7/2025/08/HY_Guide-to-Use-of-AI-Tools_Aug2025.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 2.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.792,
+  "core": [
+   "基本态度：理解并允许学生尝试AI工具，基本AI素养将被雇主视为默认能力（如同计算器、电子表格）；但警惕走捷径损害长期能力——直接生成成品、生成中间品再人工深化、批判评估AI输出，三者所需能力层级递增，只会第一档的学生最先……",
+   "学术规则延续：依《NUS学生行为准则》，学校对任何形式的作弊、欺骗性伪造、剽窃与侵犯知识产权持严格立场，违者将受纪律处分；将AI输出冒充本人作品即属剽窃。",
+   "无辅助作业：为考查高阶能力与原创性，评估中常要求学生提交无辅助（unaided）作品，正如允许计算器仍须掌握底层数学。",
+   "风险提醒：注意注册AI工具账号时接受的条款、相关版权诉讼的潜在影响、平台服务中断风险；建议优先利用校内人工支持（如NUS图书馆写作中心）。",
+   "绝对禁止（始终不当的AI使用）：生成输出并冒充本人作品或观点而不注明；生成后改写再冒充；用AI改写他人原创作品（含另一AI的输出）并冒充——均属剽窃，违反NUS学术诚信政策，依规处理。"
+  ]
+ },
+ {
+  "rank": 11,
+  "uni": "香港大学",
+  "country": "中国香港",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2023年（2023年2月临时禁令；2023年8月/9月起全面开放新政策；核心原则文件持续更新沿用至今）",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "副校长（教学）办公室 / 教学与学习创新中心（TALIC，原CETL与TELI）",
+  "docnames": [
+   "About ChatGPT (Interim Policy Message from Vice-President Ian Holliday)",
+   "University-wide Core Principles for Using AI in Teaching and Assessment / Policy on Use of GenAI for Teaching and Learning",
+   "Academic Conduct, Honesty and Responsible Use of AI"
+  ],
+  "urls": [
+   "https://tl.hku.hk/2023/02/about-chatgpt/",
+   "https://www-lb.hku.hk/press/c_news_detail_26434.html",
+   "https://www.scifac.hku.hk/current/ug/academic/academic-conduct-and-honesty"
+  ],
+  "mode": "混合（校级原则允许并鼓励使用，课程层面由教师自主设定边界）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 1.5,
+   "C2": 1.0,
+   "C3": 2.0,
+   "C4": 1.5
+  },
+  "dimA": 1.25,
+  "dimB": 1.125,
+  "dimC": 1.5,
+  "total": 1.292,
+  "core": [
+   "作为临时措施，禁止在港大所有课堂、课业和评估任务中使用ChatGPT或任何其他AI工具",
+   "豁免须获得课程教师书面许可，学生不得自行或互相授予豁免",
+   "涉嫌违规按潜在抄袭个案处理（未注明来源使用AI视为使用\"他人\"作品）",
+   "教师怀疑学生使用AI可采取：约谈讨论作业、增设口头补充考试、要求堂内补充考试等措施",
+   "CETL和TELI两中央教学单位组织ChatGPT及AI工具工作坊回应教师疑问"
+  ]
+ },
+ {
+  "rank": 12,
+  "uni": "南洋理工大学",
+  "country": "新加坡",
+  "region": "东南亚",
+  "group": "新加坡",
+  "date_line": "2023年（科研GenAI政策首发）；2024年（学生教育指南持续施行）；2025年（学术诚信手册2025版；2025年6月官方声明重申教学立场）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "NTU教务与研究管理部门 / 教学创新研究卓越中心（InsPIRE）/ 大学图书馆（学术诚信指引）",
+  "docnames": [
+   "Guidelines & Impact of Generative Artificial Intelligence (GAI) Tools on Education",
+   "NTU Policy on the Use of Generative Artificial Intelligence in Research",
+   "NTU Academic Integrity Handbook (2025)"
+  ],
+  "urls": [
+   "http://ntu.edu.sg/research/resources/use-of-gai-in-research",
+   "https://libguides.ntu.edu.sg/c.php?g=894110&p=7166560",
+   "https://www.ntu.edu.sg/hey/search-stories/detail/genai---is-there-a-right-way-to-use-it"
+  ],
+  "mode": "混合（教学环节默认允许+强制申报，教师可因教学原因禁止；科研环节允许+严格声明）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.5,
+  "dimB": 0.875,
+  "dimC": 0.25,
+  "total": 0.542,
+  "core": [
+   "基本立场：AI已成定局，NTU的目标是让学生掌握高效、合乎道德、批判性使用AI所需的知识与技能；许多STEM与非STEM学院、医学院、NIE已将AI纳入学习",
+   "默认允许：一般情况下，学生可以在作业中使用GenAI",
+   "强制申报：作为学术诚信要求，学生须声明是否使用了AI以及如何使用",
+   "最终责任：学生对AI生成内容负最终责任，必须确保事实准确性并正确引用所有来源",
+   "教师禁止权：部分教师可出于特定教学原因（如评估研究能力、原创性与独立思考）禁止某作业使用GenAI；禁止时须向学生明确说明理由，使其理解课程学习目标"
+  ]
+ },
+ {
+  "rank": 13,
+  "uni": "北京大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2024年（《高等教育人工智能应用边界指南1.0》于2024年底发布）；2025年（本科生与研究生两份AI使用规范工作通知；指南更新至2.0版）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "教务长办公室、教务部、研究生院、教师教学发展中心（指南与通知）；数智教育发展国际大学联盟（DI-IDEA，北大牵头）；网信办/计算中心（大模型安全管理规定）",
+  "docnames": [
+   "高等教育人工智能应用边界指南1.0",
+   "关于加强教师指导和规范本科生学业任务中使用人工智能工具的工作通知",
+   "关于指导和规范研究生在学业任务中使用生成式人工智能的通知",
+   "北京大学人工智能大模型安全管理暂行规定"
+  ],
+  "urls": [
+   "https://diidea.pku.edu.cn/userfiles/resources/202601121426122093.pdf",
+   "https://provost.pku.edu.cn/xwdt/48c97dcb3fa6484fa66522a179cdae52.htm",
+   "https://ocac.pku.edu.cn/gzzd/bmjgzzd/0a188917a94e45019a9c8111d70fdd06.htm"
+  ],
+  "mode": "混合（鼓励教学融合应用，学业任务按课程/培养要求设定使用边界并规范披露）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 1.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.5
+  },
+  "dimA": 0.5,
+  "dimB": 0.625,
+  "dimC": 0.75,
+  "total": 0.625,
+  "core": [
+   "基本原则：以立德树人为导向，促进学生的全面发展，始终尊重、保护并强化师生的主体性；坚持公平包容，缩小数字鸿沟与认知差距；坚守合法合规底线，保障数据安全和隐私保护；倡导协同开放、合作共赢",
+   "风险梳理：汇聚大量案例与解读，对不同学科、不同教学环节中AI应用可能带来的风险类型进行系统梳理",
+   "情境研判：提出明确的情境研判和操作建议，帮助教师理解在哪些环节应当鼓励学生使用AI、在哪些环节需要谨慎使用、在什么情境下必须坚守底线严格规范",
+   "管理指导：为管理者提供AI治理建议，涵盖教学评估、教学数据管理和教学资源分配等",
+   "学生要求：在完善的激励机制与规范制度帮助下提高AI素养与实践能力，养成良好的学术规范意识"
+  ]
+ },
+ {
+  "rank": 14,
+  "uni": "清华大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2025年（《清华大学人工智能教育应用指导原则》于2025年11月发布）；2026年（《清华大学\"写作与沟通\"课程人工智能使用指南》2026年春季学期发布）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "清华大学（教学委员会、学位评定委员会审议）/ 在线教育中心参与制定；写作与沟通教学中心（课程层面指南）",
+  "docnames": [
+   "清华大学人工智能教育应用指导原则",
+   "清华大学\"写作与沟通\"课程人工智能使用指南"
+  ],
+  "urls": [
+   "https://www.tsinghua.edu.cn/info/1176/122770.htm",
+   "https://www.tsinghua.edu.cn/info/1182/122783.htm",
+   "https://qhbk.tsinghua.edu.cn/xqh/2026-05/29/content_99187785.html"
+  ],
+  "mode": "混合（\"积极而审慎\"：鼓励教学创新应用，严禁直接提交AI生成内容与AI代写等学术不端）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 1.5,
+   "C3": 0.5,
+   "C4": 0.5
+  },
+  "dimA": 0.625,
+  "dimB": 0.5,
+  "dimC": 0.75,
+  "total": 0.625,
+  "core": [
+   "总体立场：\"积极而审慎\"，首次系统性对校园AI应用提出全局性、分层级的引导与规范；积极鼓励并支持师生探索AI在教育教学中的创新性应用，对优秀实践给予肯定与推广",
+   "文件结构：由\"总则\"\"教学篇\"\"学位论文及实践成果篇\"三部分构成，总纲引领、分则落地，覆盖教学与学术研究核心场景",
+   "教学篇（对教师）：基于教学目标自主制定AI应用方式与程度；在课程开始时向学生明确说明使用规范；对AI生成的教学内容负责；主动引导学生辩证认识AI，培养其核心素养",
+   "教学篇（对学生）：鼓励在遵守课程规定前提下积极探索AI工具辅助学习；严禁将AI生成的文本、代码等内容直接复制或简单转述后作为学业成果提交",
+   "学位论文及实践成果篇（对研究生）：禁止用AI代替本应由本人进行的学术训练；严禁使用AI实施代写、剽窃、伪造等行为；研究生导师须提供规范性指导并进行全过程监督，确保学术训练完整性和成果原创性"
+  ]
+ },
+ {
+  "rank": 15,
+  "uni": "宾夕法尼亚大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（ISC全校AI使用指南首发）；2025年（本科教学核心原则2025年春季发布；CETLI页面2025年7月更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "信息安全办公室与大学隐私办公室（联合教育副教务长办公室、研究高级副教务长办公室等）；本科院长联席（核心原则）；教学、学习与创新卓越中心（CETLI）",
+  "docnames": [
+   "Statement on Guidance for the University of Pennsylvania Community on Use of Generative Artificial Intelligence",
+   "Core Principles for Undergraduate Teaching and Learning",
+   "Penn AI Guidance and Policies",
+   "Statement of AI Use"
+  ],
+  "urls": [
+   "https://www.isc.upenn.edu/node/4349",
+   "https://provost.upenn.edu/?p=7582",
+   "https://cetli.upenn.edu/eced",
+   "https://academy.wharton.upenn.edu/?p=820"
+  ],
+  "mode": "混合（校级原则允许，课程层面由教师自主决定使用边界；默认类比\"他人协助\"原则）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "博士生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 1.5,
+   "C2": 0.5,
+   "C3": 1.5,
+   "C4": 0.5
+  },
+  "dimA": 1.25,
+  "dimB": 0.875,
+  "dimC": 1.0,
+  "total": 1.042,
+  "core": [
+   "对教师：因各课程期望不同，教师须就课程作业中AI的使用提供清晰指引（类似协作指引），说明何时以及如何引用AI使用；向学生披露课程材料是否由AI创建、课程中是否会使用AI检测软件；关注AI工具对本学科作业与考试的影响",
+   "对学生：所有AI使用须符合《学生行为准则》与《学术诚信准则》；遵守教师对引用GenAI输出及署名的要求；个别课程可能有更严格指引须遵守",
+   "默认原则：在无其他指引时，将AI使用视同\"来自他人的协助\"——若让他人实质性完成某任务（如写论文）不可接受，则让AI完成同样不可接受",
+   "对研究人员：咨询院系领导与学科出版标准确定AI使用与作者身份的认定；涉及研究对象数据须遵守知情同意与IRB审批；谨慎处理PII及健康信息；避免向AI平台上传机密/专有信息（可能危及知识产权）；研究者须指导其学生与博士后正……",
+   "数据治理：有权访问数据不等于有权抓取数据或用于训练AI模型"
+  ]
+ },
+ {
+  "rank": 16,
+  "uni": "康奈尔大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（CU委员会《GenAI for Education and Pedagogy》报告2023年7月；研究任务组报告2023年12月）；2024年（行政任务组报告2024年1月；GenAI教育工作组2024年春成立）；2025年（全校GenAI使用调查2025年春；学术诚信改革持续推进）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "全校AI咨询委员会（AI Advisory Council）/ GenAI教育工作组 / 学术创新与副教务长办公室（OVPAI）/ 教学创新中心（CTI）/ 信息技术部（CIT）",
+  "docnames": [
+   "Guidelines for Artificial Intelligence",
+   "CU Committee Report: Generative Artificial Intelligence for Education and Pedagogy",
+   "Generative AI in Academic Research: Perspectives and Cultural Norms",
+   "Cornell Generative AI in Administration Task Force Report",
+   "AI & Academic Integrity"
+  ],
+  "urls": [
+   "https://it.cornell.edu/ai/ai-guidelines",
+   "https://teaching.cornell.edu/generative-artificial-intelligence/ai-academic-integrity",
+   "https://academicinnovation.cornell.edu/gen-ai",
+   "https://elso.as.cornell.edu/ai-and-academic-integrity"
+  ],
+  "mode": "混合（灵活框架：教师可选择禁止、允许但须署名、或鼓励使用三档政策）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 1.5,
+   "B4": 1.0,
+   "C1": 1.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.5
+  },
+  "dimA": 1.25,
+  "dimB": 1.0,
+  "dimC": 0.625,
+  "total": 0.958,
+  "core": [
+   "问责原则：无论使用何种工具，你对自己的作品负责；使用GenAI须核实错误与偏见，注意避免侵犯版权；AI不能理解其产出内容，结果可能误导、过时或错误",
+   "保密与隐私：不得向公共GenAI工具输入任何康奈尔或他人的机密、专有、受联邦/州法规管制、敏感或受限信息；输入公共AI工具的信息均视为公开；非康奈尔提供的免费AI工具不得用于处理学校学术或行政信息",
+   "教学使用：鼓励灵活框架，教师可选择\"禁止使用、允许但须署名、鼓励使用\"三档政策；参照2023年7月CU委员会报告与CTI资源，并遵循学院、系所具体指引",
+   "研究使用：参照2023年12月《学术研究中的GenAI：观点与文化规范》任务组报告",
+   "行政使用：须遵守2024年1月《行政GenAI任务组报告》指引；学校致力于提供满足风险、安全与隐私保护的GenAI工具集"
+  ]
+ },
+ {
+  "rank": 16,
+  "uni": "耶鲁大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（教务长等三封署名的全校GenAI指南，2023年9月20日发布）；2024–2026年（Poorvu中心教师/学生AI指引与案例库持续更新，含2024/2025/2026年度案例）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（联合运营高级副校长、信息技术副校长）/ Poorvu教学与学习中心（Poorvu Center for Teaching and Learning）",
+  "docnames": [
+   "Guidelines for the Use of Generative AI Tools",
+   "AI Guidance for Teachers",
+   "AI Guidance for Students",
+   "Guiding Principles for Teaching and Learning with AI"
+  ],
+  "urls": [
+   "https://provost.yale.edu/node/3658",
+   "https://poorvucenter.yale.edu/node/398",
+   "https://poorvucenter.yale.edu/learning/learning-resource-library/ai-guidance-for-students"
+  ],
+  "mode": "混合（鼓励尝试，课程层面由教师自主制定政策；未署名插入AI文本即违反学术诚信）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 1.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.5,
+   "C4": 0.5
+  },
+  "dimA": 1.125,
+  "dimB": 1.125,
+  "dimC": 0.75,
+  "total": 1.0,
+  "core": [
+   "总立场：GenAI将改变学习、教学、研究与日常工作方式，鼓励社区成员试验AI工具，但须遵守与现有大学政策一致的六项准则，维护安全、安保与学术诚信",
+   "准则1（保护机密信息）：不得将机密、受法律限制或按耶鲁数据分类政策属于中高风险的数据输入AI工具",
+   "准则2（假设信息公开）：输入AI工具的一切信息视为将被公开；不得分享个人或敏感信息，注意输入内容可能被留存",
+   "准则3（学术诚信）：所有师生须知晓并遵守所在学院的学术诚信政策；教师应就课业中GenAI的允许使用范围与署名要求提供明确说明；学生应遵守教师关于课程AI使用的指引",
+   "准则4（警惕偏见与不准）：AI输出可能有偏见、不准确、不当或含未授权版权内容；每个人对自己的产出负责，发布前务必核查验证"
+  ]
+ },
+ {
+  "rank": 18,
+  "uni": "香港中文大学",
+  "country": "中国香港",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2023年（教学AI工具指南首版2023年3月发布）；2025年（指南第二版于2025年5月修订，取代2023年首版）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务处学术及素质组（Academic and Quality Section, Registry）/ 信息科技服务处（ITSC）/ 学习提升与研究中心（CLEAR）/ 研究处（科研AI指南）",
+  "docnames": [
+   "Guidelines on the Use of Artificial Intelligence Tools in Teaching, Learning and Assessments",
+   "Use of Artificial Intelligence Tools in Teaching, Learning and Assessments – A Guide for Students",
+   "Guidelines on the Responsible Use of AI for Research"
+  ],
+  "urls": [
+   "https://www.cuhk.edu.hk/ai-hub/",
+   "https://www.math.cuhk.edu.hk/course_builder/2526/math2040b/A-guide-for-students_use-of-AI-tools.pdf",
+   "https://cloud.itsc.cuhk.edu.hk/enewsasp/app/article-details.aspx/9EE7E2687A53AFBF46CFB26980BB92E0",
+   "https://www.iso.cuhk.edu.hk/images/publication/bulletin/202302/html5/english/29/"
+  ],
+  "mode": "混合（默认独立完成、四档使用模式由教师按课程指定；违规按学术不端程序处理）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 1.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.875,
+  "total": 0.833,
+  "core": [
+   "目标：（i）确立教学AI使用的总体方向，维护学术诚实与诚信原则、提升教学质量；（ii）阐明学生学习活动与评估中使用AI工具的四种模式（four approaches）；（iii）重申不当或未经授权使用AI工具构成学术不诚……",
+   "伦理总纲：\"AI是双刃剑，使用而不滥用；作为研究工具而非作弊设备；最重要的是让AI与你一起思考，而非替你思考\"",
+   "四种使用模式（由教师在课程大纲或评估指引中指定）：从完全禁止到指定工具限定使用（如仅允许Microsoft Copilot用于指定作业、禁用于闭卷课堂测验）、限定用途（语法检查、资料搜索、构思）并要求明确致谢与按APA等……",
+   "评估建议：涉及研究的课程（capstone、毕业论文、研究计划、论文）须同时参照《负责任使用AI进行研究指南》",
+   "动态更新：指南将按技术、最佳实践及其他发展定期检讨更新"
+  ]
+ },
+ {
+  "rank": 19,
+  "uni": "新南威尔士大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2024年（AI评估指引与六级许可框架发布并标准化）；2025–2026年（ECOS企业课程大纲系统逐步推行，指引持续更新）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "教务副校长办公室教育创新组（PVCE Educational Innovation）/ 教育AI战略总监（Director AI Strategy Education）/ 教学部（UNSW Teaching）/ 行为与诚信办公室（Conduct & Integrity Office）",
+  "docnames": [
+   "Using AI in University",
+   "Guidance on AI in Assessment",
+   "Levels of AI Assistance Framework",
+   "Student Guidelines for the Responsible Use of Generative AI",
+   "AI Referencing Guide"
+  ],
+  "urls": [
+   "https://www.student.unsw.edu.au/node/56566",
+   "https://www.teaching.unsw.edu.au/ai/ai-assessment-guidance",
+   "https://teaching.unsw.edu.au/ai/guidance-to-student",
+   "https://www.arc.unsw.edu.au/help/university-advice/plagiarism-pitfalls"
+  ],
+  "mode": "混合（认可合乎伦理的AI使用，按六级许可框架由课程逐项指定使用程度，须披露）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.5,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.0,
+  "dimB": 0.875,
+  "dimC": 0.75,
+  "total": 0.875,
+  "core": [
+   "总体立场：UNSW承认AI/GenAI工具有合乎伦理且负责任的使用方式，可支持学生学习（初步研究、信息归纳、数据分析等）；但在独立完成研究、课业与评估时，必须确保产出为本人作品",
+   "程度差异：可使用AI的程度因学院、专业、课程而异，学生须向课程召集人、讲师或导师确认规则与期望",
+   "核心原则：如获许可在评估的规划、设计或写作过程中使用AI，应始终明确承认（acknowledge）",
+   "使用须知：核查课程指引确认是否允许（含翻译用途）；不得复制粘贴AI生成材料并据为己有；保护个人与他人敏感信息（地址、姓名、邮箱、zID、知识产权），建议通过UNSW账户使用Microsoft Copilot以保障数据隐私……",
+   "六项伦理原则：AI使用应有益于大学、个人、社会与环境；公平并尊重人权、多样性、包容与可及；可信并按预定目的安全使用；透明（人们知道何时AI在参与或影响他们）；可识别、可解释、可问责、可争议；安全有韧性"
+  ]
+ },
+ {
+  "rank": 20,
+  "uni": "加州大学伯克利分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2024年（校道德办公室GenAI适当使用指南依据2024年3月UC总法律顾问法律警示发布；研究生部教师资源页2024–2025年更新）；2026年（伯克利法学院AI政策2026年夏季生效）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "校道德办公室（Office of Ethics）/ 学术参议院教学委员会（COT）与教学中心（CTL/RTL）/ 研究生部（Graduate Division）/ UC系统总法律顾问办公室 / 各学院（如法学院）",
+  "docnames": [
+   "Appropriate Use of Generative AI Tools",
+   "Artificial Intelligence Policy",
+   "Resources for Faculty and Staff: GenAI in Graduate-Level Teaching",
+   "UC Principles of Responsible AI"
+  ],
+  "urls": [
+   "https://ethics.berkeley.edu/node/26",
+   "https://www.law.berkeley.edu/academics/registrar/academic-rules/artificial-intelligence-policy/",
+   "https://grad.berkeley.edu/academics/graduate-academic-integrity/resources-for-faculty-and-staff"
+  ],
+  "mode": "混合（校级以数据分级与禁止事项设底线，课程/学院层面自定参数；法学院为默认禁止型特例）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 1.125,
+  "dimC": 0.25,
+  "total": 0.958,
+  "core": [
+   "使用前提：符合《伯克利社区原则》与《UC负责任AI原则》",
+   "按数据分级使用：公开信息（保护级P1）可用于GenAI工具；UC已就特定AI工具签订许可协议（须使用许可工具而非个人消费账户以获得合同保护）；各院系单独采购的AI工具须遵守相应保护级限制并明确告知用户",
+   "禁止事项：不得以教师不允许的方式完成学术作业；除非许可协议允许，不得输入或生成个人、机密、专有或敏感信息，包括：FERPA保护的学生记录、非公开教学材料、专有或未发表研究、任何P2/P3/P4级信息",
+   "需额外咨询情形：新用途AI须自行评估伦理与风险并获教师/单位负责人批准，完成AI Essentials培训并咨询CERC-AIR（AI风险委员会）；高影响自动化决策（法律分析、招聘人事纪律决策、替代工会员工工作、人脸识别……",
+   "个人责任提示：点击式协议（如OpenAI条款）即合同，无签约授权而接受者可能承担个人后果"
+  ]
+ },
+ {
+  "rank": 20,
+  "uni": "约翰霍普金斯大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2024年（IT负责任使用AI指南、各教学中心GenAI教学指引发布并持续更新）；2026年（工程学院EP红黄绿三级课程指定指引发布，2026年夏季可用、秋季起强制实施）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "IT@JH（信息技术部）/ 各教学与学习中心联合体（含教学卓越与创新中心CTEI、教学设计学习中心CTLD）/ 工程学院EP（Engineering for Professionals）/ 教务长办公室学术诚信政策",
+  "docnames": [
+   "Guidelines for Responsible Use of AI",
+   "Generative AI Tool Guidance",
+   "Faculty Facing Guidance on Student Generative AI-Use",
+   "Student Guidance On Responsible Generative AI Use",
+   "AI Foundations for Academic Work"
+  ],
+  "urls": [
+   "https://it.johnshopkins.edu/artificial-intelligence/guidelines-for-responsible-use-of-ai/",
+   "https://ep.jhu.edu/faculty-staff/preparing-to-teach/faculty-facing-guidance-on-student-generative-ai-use/",
+   "https://ep.jhu.edu/student-services/academic-services/academic-policies/student-guidance-on-responsible-generative-ai-use/",
+   "https://it.johnshopkins.edu/ai_resources/generative-ai-tool-guidance-teaching-jhu"
+  ],
+  "mode": "混合（全校原则允许经批准工具的安全使用；课程层面按红/黄/绿三级指定使用边界，须披露）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.875,
+  "dimC": 0.625,
+  "total": 0.875,
+  "core": [
+   "从经批准的AI工具开始：采购额外AI工具前须先联系IT部门，确保工具具备适当隐私与安全保护并善用机构资金",
+   "保护机密数据：不得向未经JHU批准的第三方AI工具输入非公开的专有数据（临床数据、财务信息、业务记录）；以默认设置与未批准AI工具共享的信息不具私密性",
+   "核查内容：你对包含AI生成材料的任何产出或发布内容负责；AI内容可能不准确、误导或完全虚构，并可能含版权材料，分享前务必核查",
+   "遵守现行政策：AI使用服从JHU/JHM现行政策（行为准则、IT资源政策、学术诚信政策），使用AI不构成豁免；学生课程使用AI前应咨询教师",
+   "警惕钓鱼：AI使钓鱼邮件与深度伪造更易规模化，须遵循安全最佳实践并举报可疑信息"
+  ]
+ },
+ {
+  "rank": 22,
+  "uni": "墨尔本大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2023年（University of Melbourne AI Principles）、2024–2025年（AI at Melbourne指导体系及学术诚信政策配套指导持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "校长办公室/学术委员会（AI Principles）、学术诚信办公室（Academic Integrity）、教务与学生事务部门、研究伦理与诚信办公室（Chancellery Research & Enterprise）",
+  "docnames": [
+   "University of Melbourne AI Principles",
+   "Student Academic Integrity Policy (MPF1310)",
+   "GenAI @ Melbourne / AI at Melbourne – Guidance for Students",
+   "Statement on Responsible Use of Digital Assistance Tools in Research",
+   "Acknowledging, Citing and Referencing Use of AI Tools and Technologies"
+  ],
+  "urls": [
+   "https://www.unimelb.edu.au/ai/university-of-melbourne-ai-principles",
+   "https://www.unimelb.edu.au/ai/home/students",
+   "https://academicintegrity.unimelb.edu.au/",
+   "https://students.unimelb.edu.au/academic-skills/academic-integrity",
+   "https://research.unimelb.edu.au/strengths/ethics/research-integrity-and-digital-assistance-tools"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 1.5,
+   "A3": 0.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.75,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.708,
+  "core": [
+   "AI素养：支持学生与教职员工具备AI素养，确保毕业生熟练掌握负责任使用AI工具的能力。",
+   "学术与科研诚信：提高师生对使用AI工具准备作业时责任的认识，管理AI带来的诚信风险。",
+   "研究与创新：在AI研究及新技术影响研究领域保持领先。",
+   "可及性：为学生广泛提供相关AI工具，确保经济困难、残障等因素不构成使用障碍。",
+   "公平：企业级AI工具部署前须审慎评估，不得对个人或群体造成不公平歧视。"
+  ]
+ },
+ {
+  "rank": 22,
+  "uni": "洛桑联邦理工学院",
+  "country": "瑞士",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2023年（AI tools and Student Assessment教学指南）、2025年4月（Guidelines For The Use Of AI In Teaching At EPFL，持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "EPFL主管教育副校长办公室（Associate Vice-President for Education）、数字教育中心（CEDE）、学习科学中心（LEARN）、教学支持中心（CAPE）联合工作组",
+  "docnames": [
+   "Guidelines for the Use of AI in Teaching at EPFL",
+   "Guidelines on the Use of Artificial Intelligence (AI) in Student Learning",
+   "AI Tools and Student Assessment"
+  ],
+  "urls": [
+   "https://www.epfl.ch/education/teaching/index-html/ai-teaching/guidelines-for-the-use-of-ai-in-teaching-at-epfl",
+   "https://www.epfl.ch/education/teaching/index-html/ai-teaching/ai-in-student-learning/",
+   "https://www.epfl.ch/education/teaching/ai-tools-and-student-assessment"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 1.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.875,
+  "dimC": 0.375,
+  "total": 0.833,
+  "core": [
+   "考核披露要求：依据EPFL校内规章（Lex 1.3.3第4条），所有非学生本人原创贡献的考核材料必须可识别，学生使用AI工具必须以声明形式披露；未注明来源使用AI生成内容视为\"AI抄袭\"（AI plagiarism）。",
+   "AI检测立场：谨慎限制（明确指出Turnitin等AI生成内容检测工具因假阳性率高，不得作为判定AI抄袭的独立证据，必须辅以其他确凿证据方可启动学术不端认定。）",
+   "数据保护分级：建议优先使用企业级授权工具或瑞士本土托管方案（如Infomaniak AI，数据存储于瑞士认证基础设施，符合欧洲及瑞士数据保护法）；指出EPFL账号的Microsoft 365 Copilot因未签署数据处……",
+   "学习优先原则：学生依赖AI完成练习和项目可能绕过学习过程，导致在不允许AI的正式考核中表现不佳；AI的目标应是\"补充而非替代\"学习过程，建议教师设计学习成果测试以评估AI使用的实际效果（LEARN中心提供循证支持）。",
+   "公平与可及性：不得要求学生自行订阅第三方付费AI服务；需关注AI工具对不同背景学生的潜在偏见；AI应用于促进包容而非制造排斥。"
+  ]
+ },
+ {
+  "rank": 24,
+  "uni": "芝加哥大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（IT Services生成式AI指南、CCTL教学大纲声明指南）、2024–2026年（genai.uchicago.edu专题站及FAQ持续更新，获批工具清单每两月更新）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "信息技术服务部（IT Services，由首席信息官CIO与首席信息安全官CISO牵头）、芝加哥教学中心（Chicago Center for Teaching and Learning, CCTL）、大学图书馆",
+  "docnames": [
+   "Generative Artificial Intelligence (AI) Guidance",
+   "Guidance for Syllabus Statements: AI Tools",
+   "UChicago Generative AI Guide for Student Learning",
+   "Academic Honesty & Plagiarism"
+  ],
+  "urls": [
+   "https://its.uchicago.edu/generative-ai-guidance/",
+   "http://genai.uchicago.edu/about/generative-ai-guidance",
+   "https://genai.uchicago.edu/en/resources/students",
+   "https://teaching.uchicago.edu/sites/default/files/2023-09/CCTL_AI%20Syllabus%20Statements.pdf",
+   "https://guides.lib.uchicago.edu/GenAI/using-ai-in-the-classroom"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 2.0,
+   "B1": 1.5,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 1.0,
+   "C2": 0.5,
+   "C3": 1.5,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 0.625,
+  "dimC": 0.75,
+  "total": 0.958,
+  "core": [
+   "数据保护红线：未经事先安全与隐私审查，禁止将机密数据用于公开GenAI工具，包括员工个人身份信息、受FERPA保护的学生数据、受HIPAA保护的病患数据及尚未公开的研究数据；提醒NIH等资助方禁止在基金申请评审中使用Ge……",
+   "内容准确性与权属责任：AI可能生成误导性内容、虚构引文，输出亦可能含他人版权材料；使用者须自行核查AI生成内容的准确性与权属。",
+   "学术诚信衔接：AI与学术诚实的交叉问题由CCTL为教师提供指导；学生层面适用《学生手册》既有的学术诚实与抄袭政策，不当归因使用AI内容即构成抄袭。",
+   "采购审查制度：凡处理、分析或传输机密数据的GenAI系统（即使免费）采购前须经安全审查，须提交《Generative AI Tool Review》表单；学校维护经CTO与CISO批准的\"获准工具与用例清单\"，每两月更新……",
+   "科研伦理：涉及人类受试者的研究使用AI工具须告知IRB，IT部门与IRB协同核验工具合规性。"
+  ]
+ },
+ {
+  "rank": 25,
+  "uni": "慕尼黑工业大学",
+  "country": "德国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年5月（《Guidelines for the Use of AI in Science》新闻发布）、2024年底（《TUM AI Strategy》）、2024–2025年（ProLehre\"Use AI Wisely\"FAQ及图书馆引用教程持续更新）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "TUM校领导层（AI战略）、ProLehre教学发展中心、大学图书馆（Universitätsbibliothek）、各院系/教席（考核层面细则）",
+  "docnames": [
+   "Guidelines for the Use of AI in Science",
+   "TUM AI Strategy",
+   "Use AI Wisely: Guidance for Students and Faculty",
+   "ChatGPT zitieren? Copilot, Gemini und Co.",
+   "TUM Guidelines for Dealing with Plagiarism and for the Use of Plagiarism Detection Software"
+  ],
+  "urls": [
+   "https://www.prolehre.tum.de/en/prolehre/programs-services/teaching-development/use-ai-wisely/",
+   "https://www.tum.de/en/news-and-events/all-news/press-releases/details/guidelines-for-the-use-of-ai-in-science",
+   "https://mediatum.ub.tum.de/1779153",
+   "https://www.tum.de/en/studies/application/application-info-portal/document-requirements/tum-style-guide"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "鼓励",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 2.0,
+   "C3": 1.5,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.625,
+  "dimC": 0.875,
+  "total": 0.917,
+  "core": [
+   "学习用途允许：可以深思熟虑、负责任且合法地使用AI辅助学习——如充当苏格拉底式导师提问、解释复杂概念、反思学习日志提问、论证训练（故意生成有缺陷论证供反驳练习）、依据笔记生成备考小测验；但须批判对待结果，AI不能替代学术……",
+   "课程材料上传限制：讲义、幻灯片、录像、往年试卷属教师或大学的版权财产，未经教师明确许可不得上传至AI工具处理（即使仅为总结、转录、翻译等学习目的）；外部AI服务的数据处理不透明，存在内容被复用或泄露风险；因残障等无障碍需……",
+   "书面作业许可制：论文、报告等书面作业仅在教师或考试/模块规章明确允许时方可使用AI；AI被视为\"辅助工具\"，其使用必须明确说明；未说明即使用可按§22 APSO等规定认定为学术不端并承担相应后果。",
+   "透明化文档义务：获准使用时通常须透明记录——如在方法部分反思、附上所用提示词、在附录加注；即使获准，学生仍须理解、反思并对内容负责，不得未经审阅提交完全由AI生成的文本。",
+   "数据保护：勿输入敏感数据，建议使用注重隐私的AI工具（见学校推荐工具清单）。"
+  ]
+ },
+ {
+  "rank": 26,
+  "uni": "复旦大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2024年11月28日（《复旦大学关于在本科毕业论文（设计）中使用AI工具的规定（试行）》发布并试行）",
+  "first_year": 2024,
+  "last_year": 2024,
+  "org": "复旦大学教务处",
+  "docnames": [
+   "复旦大学关于在本科毕业论文（设计）中使用AI工具的规定（试行）"
+  ],
+  "urls": [
+   "https://edu.people.com.cn/n1/2024/1201/c1006-40372717.html",
+   "https://www.shanghai.gov.cn/nw4411/20241209/2fcff0b16b7742e58c5c34ae02b62440.html",
+   "https://www.news.cn/edu/20250227/f417a94a860d409fa38b96a871c38a39/c.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 2.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.5,
+  "dimC": 0.625,
+  "total": 0.708,
+  "core": [
+   "允许在文献检索、代码调试、统计分析、辅助图表制作（不得改变数据原创性）等辅助性工作中使用AI工具；",
+   "两项前提：征得指导教师同意；AI生成内容不影响对学生在毕业论文（设计）中创新等能力的考察；",
+   "学生须审核AI生成内容，确保所引用文献等信息的真实性和可靠性（警惕大模型\"一本正经地胡说八道\"）。",
+   "\"六个禁止\"（涉及原创性、创新性及本科学段重点考察能力的环节一律禁用）：",
+   "禁止使用AI工具进行研究方案设计、创新性方法设计、算法（模型）框架搭建、毕业论文（设计）结构设计、研究（设计）选题、研究（设计）意义及创新性总结、研究假设提出、数据分析、结果分析与讨论和结论总结等；"
+  ]
+ },
+ {
+  "rank": 27,
+  "uni": "普林斯顿大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年1月（本科学院院长与研究生院院长联合指南邮件）、2023年8月（教务长工作组澄清备忘录）、2024年（现行GenAI政策正式纳入《Rights, Rules, Responsibilities》学术规章2.4.7节，2025年仍在讨论第二次更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "本科学院院长办公室（Dean of the College）、研究生院（Graduate School）、McGraw教学中心（McGraw Center for Teaching and Learning）、学术诚信网站（Scholarly Integrity）",
+  "docnames": [
+   "Rights, Rules, Responsibilities",
+   "Guidance on AI/ChatGPT",
+   "Disclosing Generative AI Use"
+  ],
+  "urls": [
+   "https://scholarlyintegrity.princeton.edu/students/disclosing-generative-ai-use",
+   "https://mcgraw.princeton.edu/guidance-aichatgpt",
+   "https://paw.princeton.edu/article/generative-ai-advances-princeton-tries-keep-policies-updated"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.5
+  },
+  "dimA": 1.25,
+  "dimB": 0.5,
+  "dimC": 0.375,
+  "total": 0.708,
+  "core": [
+   "学生不得提交AI生成内容以完成学业要求，不得将AI生成或衍生的内容当作自己的成果；",
+   "教师有权自主决定本课程的GenAI政策（可完全禁止、有限允许或作为课程主题广泛实验）；",
+   "凡以获准方式使用GenAI，学生必须披露（disclose）其使用。",
+   "违规界定：在任何学业提交作品中不当使用GenAI结果——直接复制输出、冒充本人成果、超出教师规定参数、未披露使用——均构成学术诚信违规；既有的学术诚信期望不因GenAI出现而改变（如不得借助\"外部辅导\"，无论该辅导是否A……",
+   "披露而非引用：依据§2.4.7，GenAI不是\"来源\"（source），因其输出非人所产生；获准使用（如头脑风暴、列提纲）时须\"披露\"而非引用/致谢；即使在允许使用的课程中，未披露同样构成学术诚信违规；改述、改写、编辑类……"
+  ]
+ },
+ {
+  "rank": 28,
+  "uni": "悉尼大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2022年（《Academic Integrity Policy 2022》）、2023–2024年（负责任AI使用指南系列）、2025年（第1学期起AI默认立场调整，第2学期起实施\"双轨\"考核框架）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "教务与教育副校长办公室/教育创新团队（Educational Innovation）、教育诚信办公室（Office of Educational Integrity）、学术委员会",
+  "docnames": [
+   "Academic Integrity Policy 2022",
+   "Using Artificial Intelligence Tools Responsibly",
+   "University of Sydney Guidelines for Use of Generative AI in Learning & Assessment",
+   "New Assessment Framework (Two-Lane Approach)"
+  ],
+  "urls": [
+   "https://www.sydney.edu.au/students/responsible-ai-use.html",
+   "https://www.sydney.edu.au/content/students/academic-integrity/artificial-intelligence.html",
+   "https://canvas.sydney.edu.au/courses/63765/modules/items/2588429",
+   "https://canvas.sydney.edu.au/courses/51655/pages/using-generative-ai-responsibly?module_item_id=2407428"
+  ],
+  "mode": "完全允许（在学习与开放式考核中默认允许，安全考核中原则禁止）",
+  "mode_main": "完全允许",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 1.0
+  },
+  "dimA": 0.75,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.667,
+  "core": [
+   "2025年第1学期起默认立场转变：学生可使用GenAI完成考核（考试与学期内测验除外），除非单元协调人明确禁止；考试与学期内测验中禁止使用GenAI，除非单元协调人明确许可；学习活动中使用GenAI不受限制。",
+   "AI使用失当构成违反《学术诚信政策2022》，包括：未恰当声明即提交AI生成内容；在secure（有监督）考核等禁止场景使用AI；向AI工具输入学校教学/课程材料、其他学生生成的内容、外部合作方知识产权或任何人的个人/健……",
+   "伪造（编造数据或来源）与捏造（虚构材料）无论是否借助AI均属欺骗行为；因未核查AI输出而引用不存在的文献不可接受，将面临诚信违规调查与扣分。",
+   "Lane 1——安全考核（Secured Assessments）：有监督的现场考核，验证学生个人达成学习成果，属\"对学习的考核\"（assessment of learning）；原则上禁止使用AI，仅在单元协调人将AI……",
+   "Lane 2——开放考核（Open Assessments）：无监督考核，借助包括GenAI在内的有益资源提供真实学习反馈机会，属\"促进学习/作为学习的考核\"（assessment for/as learning）；学生……"
+  ]
+ },
+ {
+  "rank": 29,
+  "uni": "澳大利亚国立大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2021年（《Academic Integrity Rule 2021》）、2023–2025年（教与学中心GenAI指南系列持续更新；2024年1月正式决定不采用Turnitin AI检测模块）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "教务长办公室/教与学中心（ANU Centre for Learning and Teaching）、学术诚信办公室（Office of the Registrar）、各学院（如亚太学院CAP发布学院级学生指南）",
+  "docnames": [
+   "Policy: Student Academic Integrity",
+   "Academic Integrity Rule 2021",
+   "Considerations for Using AI in Assessments",
+   "FAQs about AI",
+   "Guide for Students: Best Practice When Using Generative AI",
+   "AI Guidelines for CAP Students"
+  ],
+  "urls": [
+   "https://learningandteaching.anu.edu.au/?p=4145",
+   "https://learningandteaching.anu.edu.au/resources/considerations-for-using-ai-in-assessments/",
+   "https://www.anu.edu.au/students/learning-development/academic-integrity/plagiarism/recycling",
+   "https://asiapacific.anu.edu.au/ai-guidelines-cap-students"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.5,
+  "dimC": 0.75,
+  "total": 0.792,
+  "core": [
+   "学生须确保提交作品真实原创，对他人成果恰当致谢与引用；学生有义务应要求提供学习证据以验证考核作品的真实性，例如展示笔记/草稿/资源材料，或参加口头答辩（viva voce）。",
+   "课程召集人（convener）决定课程中AI使用的允许与禁止边界，并须在考核说明中清晰告知；学生有权知悉每项考核允许的AI使用程度。",
+   "不可接受使用（与其他学术不端重叠界定）：将AI生成内容冒充本人作品；在需要声明时未声明或故意回避声明；未经授权将AI作为第三方完成部分或全部考核（视同合同作弊contract cheating）；通过AI生成内容剽窃学术……",
+   "疑似AI滥用的处理程序与一般学术不端一致，须给予学生回应机会；教师可先与学生谈话并要求提供学习证据。",
+   "教师在学科内决定\"不允许/允许/整合使用\"（unpermitted/permitted/integrated）三种路径，可组合适用，并须提供清晰指导、开放对话与使用示范。"
+  ]
+ },
+ {
+  "rank": 30,
+  "uni": "麦吉尔大学",
+  "country": "加拿大",
+  "region": "北美",
+  "group": "加拿大",
+  "date_line": "2023年7月5日（参议院教学与学习委员会AI工作组报告及建议）、2023年（教务长发布《Principles on Generative AI in Teaching and Learning at McGill》）、2024年11月（研究生院《Using Generative AI in Research》指南，英法双语）、2023–2025年（IT服务AI指南持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务长与学术副校长办公室（Office of the Provost and Vice-Principal Academic, OPVA）、参议院教学与学习委员会（STL）AI工作组、教学与学习服务处（Teaching and Learning Services, TLS）、研究生院（Graduate and Postdoctoral Studies, GPS）、IT服务部、图书馆",
+  "docnames": [
+   "Principles on Generative AI in Teaching and Learning at McGill",
+   "STL AI Working Group Report and Recommendations",
+   "Guidelines on Using Generative AI in Research",
+   "AI Guidelines",
+   "Using Generative AI in Teaching and Learning"
+  ],
+  "urls": [
+   "https://www.mcgill.ca/stl/files/stl/stl_recommendations_2.pdf",
+   "https://www.mcgill.ca/provost/files/provost/principles_on_generative_ai_in_teaching_and_learning_at_mcgill.pdf",
+   "https://www.mcgill.ca/it/node/49956",
+   "https://libraryguides.mcgill.ca/c.php?g=698983&p=5417666",
+   "https://mcgill.ca/expmed/policies/guidelines-using-generative-ai-research",
+   "https://teachingkb.mcgill.ca/tlk/using-generative-ai-in-teaching-and-learning"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.5,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 1.75,
+  "dimB": 0.875,
+  "dimC": 0.5,
+  "total": 1.042,
+  "core": [
+   "教师自主权：与所有获批学习技术一样，教师有权自主决定是否在教学与考核中使用获批的GenAI工具；学习体验质量是首要考量。",
+   "教师责任：教师须以最高学术诚信标准使用GenAI，对全部教学材料（无论自创、第三方生成或AI辅助）承担责任与问责；必须在课程大纲中明示对GenAI使用的期望，并可对考核任务中的使用设限。",
+   "学生责任：学生须保持学术严谨——核实AI生成信息的准确性、在适用时声明AI工具的使用；有责任主动了解并遵守教师明示的期望及考核限制。",
+   "由OPVA授权并配置资源：图书馆与TLS扩展师生教育项目；建议开发类似\"It Takes All of Us\"的全校必修式在线模块；各学院发展学科化深度课程。",
+   "教学支持：为教师提供培训、工具与持续支持（含考核设计、形成性反馈、评分场景）；不愿在考核中使用AI的教师应获得调整考核方式的支持；TLS建设GenAI教学知识库。"
+  ]
+ },
+ {
+  "rank": 31,
+  "uni": "莫纳什大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2022年（《Student Academic Integrity Procedure 2022》）、2023–2024年（《Assessment and Academic Integrity Policy》增订GenAI条款1.17；《Artificial Intelligence Operations Policy and Procedure》）、2023–2025年（研究生院GenAI指导说明与Teach HQ/Learn HQ配套资源持续更新）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "教务长办公室/教育副校长条线（Teach HQ教学中心、Learn HQ学生学业成功中心）、研究伦理与诚信办公室（Monash Office of Research Ethics and Integrity）、研究生院（Graduate Research）、首席主考官制度下的各学院",
+  "docnames": [
+   "Assessment and Academic Integrity Policy",
+   "Student Academic Integrity Procedure 2022",
+   "Artificial Intelligence Operations Policy and Procedure",
+   "Guidance Note on the Use of Generative AI in Research Training & Examination",
+   "AI and Assessments"
+  ],
+  "urls": [
+   "https://publicpolicydms.monash.edu/Monash/documents/1935748",
+   "https://www.monash.edu/student-academic-success/learning-with-ai/academic-integrity-and-ai/ai-and-assessments",
+   "https://www.monash.edu/graduate-research/support-and-resources/guidance-on-generative-ai",
+   "https://www.monash.edu/learning-teaching/TeachHQ/Teaching-practices/artificial-intelligence/communication-with-students",
+   "https://guides.lib.monash.edu/apa-7/artificial-intelligence"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.75,
+  "dimB": 0.5,
+  "dimC": 0.25,
+  "total": 0.5,
+  "core": [
+   "总原则：学生在考核中使用GenAI须诚实、负责任且合乎伦理。",
+   "强制声明：凡使用GenAI创作提交考核的作品，必须始终声明（must always be acknowledged）。",
+   "禁用明示制：当某考核任务不允许使用GenAI时，首席主考官（Chief Examiner）须明确列出禁用的GenAI工具类型（如文本生成、图像生成、翻译器），并记录在LMS（Moodle）考核文档中。",
+   "资源保障：大学须为师生提供理解与使用GenAI工具的指导资源。",
+   "限时考核：仅可使用经授权的资源、软件与工具，并在LMS中记录。"
+  ]
+ },
+ {
+  "rank": 32,
+  "uni": "多伦多大学",
+  "country": "加拿大",
+  "region": "北美",
+  "group": "加拿大",
+  "date_line": "2024年（ai.utoronto.ca机构AI网站上线）；2025年6月（AI Task Force最终报告发布；OVPIUE课堂FAQ更新至2025年6月18日）；研究生院SGS指南2023年首发并持续更新",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务长AI顾问及AI Task Force（Provostial Advisor on AI / AI Task Force）；副教务长本科教育创新办公室（OVPIUE）；研究生院（School of Graduate Studies, SGS）；学术诚信办公室（Academic Integrity Office）；信息安全委员会（Information Security Council）；教学支持与创新中心（CTSI）",
+  "docnames": [
+   "Toward an AI-Ready University: AI Task Force Report (2025)",
+   "Generative Artificial Intelligence in the Classroom: FAQs",
+   "Guidance on the Appropriate Use of Generative Artificial Intelligence for Graduate Academic Milestones",
+   "Coursework and GenAI: A Practical Guide for Students",
+   "Academic Integrity: Using a GenAI tool on a marked assessment",
+   "Guideline on the Use of AI by University Administrative Staff",
+   "Information Security Council: Use AI Intelligently"
+  ],
+  "urls": [
+   "https://ai.utoronto.ca/guidelines/",
+   "https://www.utsc.utoronto.ca/ctl/node/741",
+   "https://www.sgs.utoronto.ca/about/guidance-on-the-use-of-generative-artificial-intelligence/",
+   "https://www.viceprovostundergrad.utoronto.ca/16072-2/teaching-initiatives/generative-artificial-intelligence/",
+   "https://ai.utoronto.ca/students"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 1.5
+  },
+  "dimA": 1.0,
+  "dimB": 0.625,
+  "dimC": 1.0,
+  "total": 0.875,
+  "core": [
+   "学校于2024年春成立AI Task Force，由教务长AI顾问Susan McCahan教授召集，2025年6月发布最终报告《Toward an AI-ready university》，下设6个工作组分别就教学与学……",
+   "Task Force目标并非推广AI，而是预判GenAI对各领域的影响，确保其使用体现大学\"以人为本\"的根本立场，提出建设\"AI就绪型大学\"（AI-Ready institution）的战略优先事项。",
+   "教学与学习工作组报告就如何支持教师、员工和学校应对GenAI提出建议，报告建议的实施进展在同一网站持续公布。",
+   "鉴于大语言模型技术现状，传统作业可能已无法有效评估学生学习，建议教师重新设计失效的作业，各教学中心可协助此过程。",
+   "建议教师在教学大纲中加入AI使用声明，学校提供研究生与本科生课程通用的声明样例（Sample Syllabus Statements，2025年6月修订），明确告知学生何种AI技术允许或不允许使用。"
+  ]
+ },
+ {
+  "rank": 33,
+  "uni": "香港科技大学",
+  "country": "中国香港",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2023年4月（《Guidelines & Principles on Using Generative AI for Higher Education》初版）；2023年秋季学期起（课程层面政策强制书面告知）；2026年3月（Faculty Companion及AI素养导航工具发布）；2026年7月（指南手册更新版）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教育创新中心（Center for Education Innovation, CEI）；信息技术服务办公室（ITSO）；教务注册处（Academic Registry）",
+  "docnames": [
+   "Guidelines & Principles on Using Generative AI for Higher Education",
+   "Policy for GenAI Integration in Teaching and Learning",
+   "Generative AI Usage Guidelines",
+   "GenAI in Higher Education — Faculty Companion (HKUST)"
+  ],
+  "urls": [
+   "https://cei.hkust.edu.hk/en-hk/education-innovation/generative-ai/guidelines",
+   "http://itso.hkust.edu.hk/node/2212"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.125,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.792,
+  "core": [
+   "鉴于GenAI工具快速演变，HKUST允许教师灵活设定各自的课程层面（course-level）GenAI政策，不实行全校一刀切。",
+   "自2023-24学年秋季学期起，教师必须以书面形式向学生告知其课程所选定的政策选项。",
+   "该政策在制定过程中咨询了本科生和研究生课程的教师与学生，旨在提供对学生友好、可适应AI技术快速发展的框架。",
+   "手册围绕三个核心问题展开：第一章讨论HKUST语境下GenAI的治理，提出教师需关注的五大治理领域，强调建立适当的课程层面规则的重要性。",
+   "第二章介绍制定课程层面GenAI政策的方法论及相应决策过程的学理依据。"
+  ]
+ },
+ {
+  "rank": 34,
+  "uni": "巴黎文理研究大学",
+  "country": "法国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "未检索到相关政策（2024–2026年间未发现PSL校级公开发布的GenAI使用政策/指南/规范）",
+  "first_year": 2026,
+  "last_year": 2026,
+  "org": "未检索到相关政策",
+  "docnames": [],
+  "urls": [
+   "https://psl.eu）"
+  ],
+  "mode": "未明确",
+  "mode_main": "未明确",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": false,
+  "scope": [
+   "—"
+  ],
+  "enforcement": "未知",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "A3": 0.0,
+   "A4": 0.0,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.0,
+  "dimB": 0.0,
+  "dimC": 0.0,
+  "total": 0.0,
+  "core": [
+   "以\"Université PSL Paris Sciences Lettres politique intelligence artificielle générative charte étudiants\"检索，结果集……",
+   "以\"PSL 'intelligence artificielle générative' charte usage enseignement université directive\"法文检索，发现巴黎萨克雷大学等其他法……",
+   "以\"Dauphine-PSL ENS 'IA générative' charte usage étudiants enseignants règlement\"进一步定向检索成员院校层面，仍未发现公开可查的GenAI学术……",
+   "PSL为联邦制大学（由巴黎九大、ENS、Mines Paris、ESPCI等13所成员机构组成），教学与学术诚信管理高度分散于各成员院校，其GenAI使用规则可能以内部文件、课程层面规定或各成员院校规章形式存在，未对外公……"
+  ]
+ },
+ {
+  "rank": 35,
+  "uni": "爱丁堡大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年10月（《Guidance for working with Generative AI in your studies》PDF版，注明2025年1月31日前复审）；2025年4–5月（学术委员会SEC讨论修订方向）；2026年3月（研究生研究类PGR指南修订版）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "信息服务部（Information Services）；学术委员会（Senate Education Committee, SEC）；注册服务处（Registry Services）",
+  "docnames": [
+   "Using generative AI in your studies: guidelines for students",
+   "Guidance for working with Generative AI (\"GenAI\") in your studies",
+   "Generative AI Guidelines for Postgraduate Research Students"
+  ],
+  "urls": [
+   "https://www.ed.ac.uk/information-services/computing/comms-and-collab/elm/guidance-for-working-with-generative-ai",
+   "https://information-services.ed.ac.uk/computing/communication-and-collaboration/elm/generative-ai-guidelines-for-students/generative-ai",
+   "https://registryservices.ed.ac.uk/sites/default/files/2024-10/Generative%20AI%20Guidance%20for%20Students%20October%202024.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.0,
+   "B3": 1.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.375,
+  "dimB": 0.5,
+  "dimC": 0.375,
+  "total": 0.75,
+  "core": [
+   "总体立场：大学信任学生以诚信态度使用GenAI，不全面禁止GenAI，但在评估中限制其使用；各课程可另有其他限制，学生必须始终查阅课程层面的具体指南。",
+   "明确禁止并构成学术不端的行为：将AI产出冒充为自己的原创成果；使用AI翻译工具将非英文作业译为英文提交（英语为爱丁堡教学与评估语言，机器翻译视为虚假作者身份false authorship）；提交含AI生成文本、图像、音……",
+   "违反者将按大学学术不端调查程序处理，可能面临调查与处罚，对学业产生严重影响。",
+   "允许用于支持学习的方式（但需注意课程层面规定）：头脑风暴、快速查询概念定义、通过对话克服写作障碍、检查语法、组织或概括信息、重排参考文献格式等；部分课程可能鼓励甚至要求特定方式的使用，另一些课程可能完全禁止。",
+   "警示过度依赖风险：以\"认知卸载\"（cognitive offloading）、\"元认知惰性\"研究证据说明过度使用会削弱批判性思维与分析复杂文本的能力；AI存在偏见与不准确问题，AI模型并非人类意义上的\"智能\"。"
+  ]
+ },
+ {
+  "rank": 36,
+  "uni": "上海交通大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2023年12月13日（《生成式人工智能教师使用指南》正式发布，2023年6月起草、11月底修订完成）；2025年3月4日（《上海交通大学关于在教育教学中使用AI的规范（试行版）》印发）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "上海交通大学教务处、研究生院（规范印发）；教学发展中心（教师指南制定）",
+  "docnames": [
+   "上海交通大学关于在教育教学中使用AI的规范（试行版）",
+   "生成式人工智能教师使用指南",
+   "\"AI+教育教学\"行动方案（2024-2026）"
+  ],
+  "urls": [
+   "https://plan.sjtu.edu.cn/info/1025/4295.htm",
+   "http://www.sjtu.cn/resource/upload/202503/20250306_192141_469.pdf",
+   "https://news.sjtu.edu.cn/jdyw/20231215/192059.html",
+   "https://base.sjtu.edu.cn/se/AIGuide.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 1.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 2.0,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 1.0
+  },
+  "dimA": 1.375,
+  "dimB": 1.25,
+  "dimC": 0.75,
+  "total": 1.125,
+  "core": [
+   "制定目的：落实学校《\"AI+教育教学\"行动方案（2024-2026）》，有序推进高等教育领域人工智能研发、部署与应用，完善\"AI+HI（人工智能+人类智慧）\"改革治理体系，统筹发展与安全，打造\"师-生-机-环\"四元互动的……",
+   "全生命周期治理（第一章总则）：将规范要求融入\"AI+教育教学\"改革的场景分析、设计开发、应用部署、评估反馈、调整维护、管理优化等各环节，通过创新评估体系与标准，促进高效、可信、公平、普惠，防范技术失能、教育分化、算法歧视……",
+   "分级分类使用清单：将AI使用场景划分为\"禁止使用\"\"有限使用\"\"鼓励使用\"\"开放使用\"四类，教师与学生均须了解并遵守具体场景清单。",
+   "教师规范要点：在教育教学过程中与学生等主体充分讨论，通过教学大纲、课堂规则、评分标准等形式制定学生使用AI工具的细则要求，对AI工具使用范围、AI生成信息引用模板等予以公开说明。",
+   "学生规范要点（第三章，第十二条至第十六条）：结合课堂要求合理选择AI工具，了解四类使用场景，构建良性人机协同新常态；了解并遵守各课程AI使用规范，在课堂学习、作业反馈等环节遵循教学计划、知识产权法律法规和学术诚信要求，违……"
+  ]
+ },
+ {
+  "rank": 37,
+  "uni": "伦敦国王学院",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023年起发布并持续更新（校级GenAI教学评估指南系列）；2025年前后新增博士生专项指南（页面现行有效版本）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "King's Academy / 学习与教学战略部门（Learning and Teaching Strategy）；学术政策部门（Academic Policy）；各学部教学委员会",
+  "docnames": [
+   "Generative AI: guidance for teaching, assessment and feedback — Macro-level: University-wide principles and policy",
+   "Generative AI — Student guidance",
+   "Generative AI: Guidance for doctoral students, supervisors and examiners",
+   "Academic Misconduct Policy"
+  ],
+  "urls": [
+   "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/macro-level",
+   "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
+   "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/doctoral-assessment"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "博士生"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 1.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.708,
+  "core": [
+   "核心立场：学生的文字、观点与判断必须构成总结性评估的实质核心；未经许可将技术/AI生成文本作为自己的成果提交，若带来不当优势或干扰对学生自身理解力的评估，按\"第三方介入\"或\"文本操纵\"类别的学术不端处理。",
+   "方法论立场：KCL明确采取\"定义可接受/公平使用（acceptable/fair use）\"而非列举禁止事项的路径；AI工具基于预测模型生成文本，不是可引用的权威来源，学校不要求学生将GenAI列入参考文献表（如同不引用……",
+   "声明制度：学生须在提交作业中附加两段式声明之一——(1) 声明本作业无任何部分由AI软件生成，均为本人文字（语法拼写检查软件与此声明相容）；或 (2) 声明本作业部分内容有AI软件贡献，且符合作业说明/指南规定的可接受使……",
+   "AI检测立场：禁止（AI检测工具不可靠且可能产生误报；KCL已决定不启用Turnitin的AI检测百分比功能；学生绝不应仅凭怀疑被\"指控\"作弊，疑似个案先经与既有学术不端程序对齐的调查会谈处理。）",
+   "文件性质：该文件为指南（guidance）而非政策（policy），与《Academic Misconduct Policy》不一致时以正式政策为准。"
+  ]
+ },
+ {
+  "rank": 38,
+  "uni": "首尔国立大学",
+  "country": "韩国",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2026年1月（《首尔国立大学AI指南》于2026年1月1日制定并颁布，1月7日通过校内公告发布）；2025年6月（ChatGPT Edu面向全体成员上线）；2025年（新生写作水平测试实施AI使用禁令）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "首尔国立大学校方（校长领导层）；信息系统与技术办公室（Office of Information Systems and Technology, OIST）",
+  "docnames": [
+   "Seoul National University AI Guidelines"
+  ],
+  "urls": [
+   "https://www.chosun.com/english/national-en/2026/01/08/RF4RDDNNHREGTCWWVJQCCUVPBU",
+   "https://useoul.edu/snunow/snu_media/news?bbsidx=170951&md=v",
+   "https://koreajoongangdaily.joins.com/news/2026-01-27/national/socialAffairs/Seoul-National-University-faces-rising-academic-misconduct-cases-involving-AI/2509795"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.667,
+  "core": [
+   "定位与目的：指南旨在快速变化的技术环境中实现AI的\"生产性、负责任使用\"；学校明确表示该指南\"不是统一限制或禁止AI使用的规范\"，其目的在于提出原则与建议，支持基于自主与信任的理性判断、创造性探索和伦理使用。",
+   "覆盖范围：包含教育/学习、研究/开发、行政等领域推荐的伦理准则。",
+   "学术诚信要求：针对校园\"AI不端\"问题，指南建议学生谨慎行事，不得通过不当使用AI在作业或考试中获取不当优势；违反教师禁止性规定的AI使用可能带来学术诚信方面的不利后果；教师（评价者）应避免在评估学生时完全依赖AI。",
+   "个人责任原则：个人必须认识到，对于在教育、研究、行政等领域通过使用AI工具提交或利用的成果，其真实性及潜在的版权侵权问题由本人承担全部责任。",
+   "AI偏见条款：AI工具可能显现、强化并扩散社会偏见与歧视，必须采取积极措施和努力将此类问题最小化，确保AI的伦理使用。"
+  ]
+ },
+ {
+  "rank": 39,
+  "uni": "东京大学",
+  "country": "日本",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2023年4月3日（执行副校长太田邦史发布《关于生成式AI》声明）；2023年4月28日制定/5月16日公布（《Policy on the use of AI tools in classes》ver.1.0）；2023年5月26日制定/5月29日公布（《Notification to Students on the Use of AI Tools in Classes》ver.1.0）；2024年3月12日（《Security Guidelines for the Use of Generative AI》）；2024–2026年持续更新全校GenAI服务供给信息",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "东京大学执行副校长（Executive Vice President）；大学信息基础中心/utelecon（信息中心）；信息安全部门",
+  "docnames": [
+   "Policy on the use of AI tools in classes (ver. 1.0)",
+   "Notification to Students on the Use of AI Tools in Classes (ver. 1.0)",
+   "Security Guidelines for the Use of Generative AI at the University of Tokyo",
+   "Regarding Generative AI (ChatGPT, BingAI, Bard, Midjourney, Stable Diffusion, etc.)"
+  ],
+  "urls": [
+   "https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes",
+   "https://utelecon.adm.u-tokyo.ac.jp/en/docs/ai-tools-in-classes-students",
+   "https://utelecon.adm.u-tokyo.ac.jp/en/online/topics/generative-ai/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.375,
+  "dimC": 0.25,
+  "total": 0.542,
+  "core": [
+   "总体立场：东京大学不在教育场景中一律禁止使用ChatGPT等自然语言生成AI工具；在认识相关问题的同时，积极探索其在教育、研究和校务中的应用潜力，并持续就使用知识与注意事项及其长期影响开展对话。但在特定情境（尤其教育场景……",
+   "课程自主原则：AI工具政策应由各课程、各作业适当决定；无论采取何种政策，都应被视为相关教师所认为最有效的教学方法的组成部分。东大教育历来依靠教师（及学部、学科等教师团体）的主动性、个性与创造力开发高质量教学方法，是否使用……",
+   "对教师的五点建议：(1) 让ChatGPT、Bing AI、Bard等实际完成自己过去布置的作业与考题，把握GenAI的强项弱项并纳入教学政策设计（注意考题属高度机密，原则上不得直接输入GenAI工具）；(2) 在每门课……",
+   "校方立场：不实行全面禁止，积极探索应用潜力并计划提供实用指导。",
+   "课堂使用：是否允许取决于具体课程，由任课教师裁量并设定使用条件；学生须遵守学部、部门及各课程教师的方针。"
+  ]
+ },
+ {
+  "rank": 40,
+  "uni": "昆士兰大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2025年（评估政策更新，2025年第2学期起实施；AI Student Hub于2025年第1学期经师生合作项目改版、第2学期前完成更新）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "教学与学习研究所（Institute for Teaching and Learning, ITaLI）；UQ图书馆（UQ Library）",
+  "docnames": [
+   "AI Student Hub: UQ rules for using AI in assessment",
+   "AI Student Hub: Using AI in your study",
+   "Student Code of Conduct"
+  ],
+  "urls": [
+   "https://guides.library.uq.edu.au/tools-and-techniques/ai-student-hub/ai-for-assessment",
+   "https://guides.library.uq.edu.au/tools-and-techniques/ai-student-hub/ai-for-study",
+   "http://web.library.uq.edu.au/stories/ai-student-hub-update"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "博士生"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.125,
+  "dimB": 0.5,
+  "dimC": 0.5,
+  "total": 0.708,
+  "core": [
+   "基本规则：学生可在UQ课程中负责任地使用AI辅助学习，但线下/现场评估（in-person assessment，如考试、口头报告）可能限制AI使用；每项评估任务的AI使用规定在课程简介（course profile）中……",
+   "二元标注制度：课程简介中对每项评估显示两种选项之一——\"Cannot use AI\"（现场评估中禁止使用AI）或\"Can use AI\"（可以使用但必须引用/声明）。",
+   "学术不端情形：在不允许时使用AI、或在允许时未声明/引用AI使用，均可被视为作弊（academic misconduct）；《学生行为守则》（Student Code of Conduct）规定学术诚信与不端规则，不端属……",
+   "允许使用时的义务：按课程协调员在课程简介中的指示声明与引用AI使用；了解AI局限，核查AI生成的事实、参考文献、引文与修改的准确性；警惕AI系统的偏见并以怀疑态度审查生成材料。",
+   "过程性要求：规划AI如何有效帮助而不损害课程预期的知识与技能获得；记录并保存每次AI使用（保留与AI的全部对话记录）；保留完成评估的笔记、草稿与参考来源等工作痕迹；最终提交必须确保是本人成果——复制粘贴AI产出须加引号并……"
+  ]
+ },
+ {
+  "rank": 40,
+  "uni": "曼彻斯特大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024–2025年（《Guidelines for using or developing AI》持续更新）；2026年（《AI in Teaching and Learning Policy》经校务委员会Senate批准，2026年9月1日生效）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "校务委员会（Senate，政策批准）；教学与学生体验部门（TLSE）；StaffNet AI Hub（统筹发布）",
+  "docnames": [
+   "AI in Teaching and Learning Policy",
+   "Guidelines for Staff and Students using or developing AI",
+   "Academic Malpractice Procedure"
+  ],
+  "urls": [
+   "https://www.staffnet.manchester.ac.uk/ai-hub/guidelines",
+   "https://www.staffnet.manchester.ac.uk/news/display/?id=34006",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=639"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.25,
+  "total": 0.625,
+  "core": [
+   "核心机制：每一项总结性评估（summative assessment）必须被指定为四类AI使用类别之一，并在作业说明（assessment brief）和Canvas平台上向学生明确公示：A. AI Prohibited……",
+   "类别决定所配评估说明中必须包含的信息；类别选择属于学科判断，由学术人员决定，政策提供的是\"共同语言而非一套规定\"。",
+   "公平与知情选择：含\"AI-Integrated\"评估的选修课信息须在8月选课开放前于学生门户公示，让学生在选课前知情；此类评估预期只占极少数，且须与既有学习成果对齐。",
+   "制定与评估：政策由学术人员、专业服务同事与学生会合作制定，定位为\"可行的起点而非最终答案\"；2026/27学年第一学期后评估实施情况，结果提交2026年10月学术质量与标准委员会，学部教学委员会收集学院反馈，形成真实的反……",
+   "包容性原则：以一致、明确的方式向学生说明期望是包容性的基础。"
+  ]
+ },
+ {
+  "rank": 42,
+  "uni": "延世大学",
+  "country": "韩国",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2024年5月（研究伦理中心指南ver 1.0）；2025年9月（校级AI使用指南更新）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "延世大学研究伦理中心（Research Ethics Center）；教务处/教学创新部门",
+  "docnames": [
+   "Research Ethics Guidelines for the Use of Generative AI",
+   "Yonsei University AI Use Guidelines"
+  ],
+  "urls": [
+   "https://yfl.yonsei.ac.kr/ickc/reference.do?mode=download&articleNo=448559&attachNo=191493",
+   "https://www.koreatimes.co.kr/southkorea/k-universities/20251121/top-universities-react-to-ai-cheating-scandals-yet-concrete-disciplinary-steps-remain-elusive",
+   "https://m.koreaherald.com/article/10612853",
+   "https://www.asiae.co.kr/en/article/2025121809141196499"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 1.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.5,
+  "dimC": 0.75,
+  "total": 0.833,
+  "core": [
+   "定位：面向教学与科研场景的通用性伦理指南，适用于教师、学生与研究人员，并声明将随政府科研资助机构、学术团体政策及技术发展定期更新。",
+   "六大使用策略：(1)批判性使用——AI输出可能存在错误与偏见，不得盲信，须核查事实；(2)基于协议的使用——教师与学习者须就使用条件达成明确约定，教师允许使用时有责任提供清晰、最低限度的使用规则，学生须遵守教师指导；(3……",
+   "分角色指南：教师须先理解生成式AI工作原理，结合课程目的与性质决定适当的使用方式；学生指南强调事实核查与课程规则的遵守。",
+   "科研诚信：禁止使用AI生成\"研究的核心创意与成果\"；AI生成内容不加标注使用可构成研究不端。",
+   "基本原则：提醒学生使用生成式AI时须核查事实准确性。"
+  ]
+ },
+ {
+  "rank": 43,
+  "uni": "哥伦比亚大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2024年（教务长办公室政策，2024年8月前已发布并经国际比较研究确认）；2024–2025年（教学中心配套指南持续更新）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "教务长办公室/高级副教务长办公室（Office of the Provost / Office of the Senior Vice Provost）；教学中心（Center for Teaching and Learning, CTL）；CUIT与AI Team",
+  "docnames": [
+   "Generative AI Policy",
+   "Developing AI Syllabus Statements and Communicating with Students about AI",
+   "Clear and Transparent AI Guidance"
+  ],
+  "urls": [
+   "https://provost.columbia.edu/content/office-senior-vice-provost/ai-policy",
+   "https://provost.columbia.edu/content/generative-ai",
+   "https://ai.ctl.columbia.edu?p=4658/",
+   "https://ai.ctl.columbia.edu/explore/transparent-ai-guidance"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 1.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 0.875,
+  "dimC": 0.5,
+  "total": 0.958,
+  "core": [
+   "学生规则：若任课教师未明确声明许可，禁止使用生成式AI工具完成作业或考试；未经授权使用AI将按\"未经授权的帮助和/或抄袭\"处理（《Standards and Discipline》第11页）。鼓励学生主动与教师沟通课程期……",
+   "教师规则：至少应在学期初通过教学大纲、政策文件与课堂讨论明确AI工具的适当使用方式；允许使用时应鼓励学生注明并引用AI应用；建议制定课程级AI政策，明确何为适当与不适当使用；鼓励与学生共同讨论、建立伙伴关系。",
+   "科研规则：适用于全校科研活动——使用生成式AI须在方法、致谢等处透明披露；研究者对AI生成内容的准确性负全责；须遵守期刊、资助机构与专业学会政策（如Science明确禁止AI生成的文本、图像）；不得向AI工具上传未发表研……",
+   "工具治理：AI Team公布经CUIT与采购部门审核的\"大学批准应用\"清单，社区成员须在批准范围内使用；有说服力业务需求可申请例外；获批工具应选择退出训练数据收集（opt out of training）。",
+   "数据保护：机密信息不得输入未获批AI工具。"
+  ]
+ },
+ {
+  "rank": 43,
+  "uni": "巴黎理工学院",
+  "country": "法国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2025年（2025–2026学年硕士项目学术规章）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "巴黎理工学院校务机构（学术委员会/教学管理部门）；各成员校（École Polytechnique等）内部规章并行适用",
+  "docnames": [
+   "Academic Regulations For Master Programs (2025-2026)"
+  ],
+  "urls": [
+   "https://www.ip-paris.fr/sites/default/files/pages/documents/Masters/2025-2026%20Academic%20Regulations%20IP%20Paris%20Master%20Programs%201.pdf",
+   "https://www.polytechnique.edu/en/news/new-mandatory-course-ai-cycle-ingenieur-polytechnicien-program-students"
+  ],
+  "mode": "混合（默认严格禁止，教师书面授权后方可使用）",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.625,
+  "dimC": 0.125,
+  "total": 0.625,
+  "core": [
+   "5.2 人工智能使用条款：在任何形式的考核中（课堂考试、课后作业、项目、实习报告等），严格禁止使用生成式人工智能，除非教师在书面说明（written instructions）中明确授权。任何违反行为均视为学术不端（ac……",
+   "披露义务：若生成式AI被明确允许使用，学生必须按照标准引用惯例（standard citation practices）明确声明（clearly acknowledge）其使用。",
+   "5.1 抄袭定义：将他人（包括同学）作品在未恰当引用情况下用于本应原创的考核，即构成抄袭，视为学术欺诈；5.3进一步将\"由自动生成工具（automated generative tools）生成而未注明来源的作品、观点、……",
+   "5.3 学术不端（欺诈）行为清单：考试作弊（抄袭他人、使用未授权材料、未授权通讯、使用电子设备等）；伪造行政或学术文件；抄袭；提交他人代做作品或一稿多投（未经教师明示许可）；替考或冒名顶替。",
+   "5.4 纪律处分：依学校章程第15条，在学术委员会内设立纪律小组；如涉嫌不端行为发生在成员校等合作机构，由该机构纪律组织管辖，IP Paris校长须获知进展；可能制裁依《法国教育法典》R.811-36条，最高可至永久开除……"
+  ]
+ },
+ {
+  "rank": 45,
+  "uni": "英属哥伦比亚大学",
+  "country": "加拿大",
+  "region": "北美",
+  "group": "加拿大",
+  "date_line": "2023–2025年（GenAI指导原则与教学指南2023年起发布并持续更新；《10 things》学生指南2025年7月）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "UBC生成式AI指导委员会（Generative AI Steering Committee）及教学与学习咨询分委会；教学副教务长办公室（Vice-Provost and Associate VP, Teaching and Learning）；CTLT；UBC IT",
+  "docnames": [
+   "Guidelines for all uses of GenAI in Teaching & Learning",
+   "Principles for the Use of Generative AI Tools at UBC",
+   "10 things UBC students should know about generative AI",
+   "Generative AI Teaching and Learning Guidelines"
+  ],
+  "urls": [
+   "https://genai.ubc.ca?p=6400/",
+   "https://academic.ubc.ca/teaching-learning/generative-ai-teaching-and-learning",
+   "https://academic.ubc.ca/teaching-learning/10-things-ubc-students-should-know/generative-ai",
+   "https://it.ubc.ca/services/artificial-intelligence/ubc-ai-usage-guidance",
+   "https://canvas.ubc.ca/courses/166966/pages/institutional-policies-and-guidelines"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.5,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.625,
+  "dimC": 0.5,
+  "total": 0.667,
+  "core": [
+   "两类使用区分：个人学习使用（学生可自由探索以提升学习，须遵守大学政策）与考核作业使用（由教师与项目设定规则）；不遵守课程既定规则的GenAI使用可构成学术不端，受《Scholarly Integrity Policy》约……",
+   "GenAI素养：师生员工应建立对工具功能、机遇与风险（学术不端、隐私、知识产权与原住民数据主权、偏见与不平等）的基础认知；学校持续建设学习资源。",
+   "课程指南与大纲声明：教师必须清晰传达考核中允许/禁止的GenAI使用及理由；政策应细化到具体考核任务乃至任务的不同阶段（如考试限制AI、论文可用AI拟提纲或校对）；须尽可能具体说明哪类GenAI功能（如语法检查器等嵌入式……",
+   "引用与署名：允许使用时，教师须明确何时、如何声明AI使用；学生不确定时应主动询问；UBC图书馆LibGuide提供多种引用格式的AI引用方法；推荐参考AID（Artificial Intelligence Disclos……",
+   "AI检测：现阶段强烈劝阻（strongly discouraged）使用AI生成内容检测工具，原因包括有效性、准确性、偏见、隐私与知识产权顾虑；教师不得将学生作业或个人信息提交给未通过UBC隐私影响评估（PIA）并获批的……"
+  ]
+ },
+ {
+  "rank": 45,
+  "uni": "西北大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023–2025年（Northwestern IT指导2023年起；教务长GenAI委员会持续发布；Searle教学中心指南2025年8月更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务长办公室生成式AI委员会（Provost's Committee on Generative AI）；Northwestern IT；Searle学习与教学促进中心（Searle Center for Advancing Learning and Teaching）",
+  "docnames": [
+   "Use of Generative Artificial Intelligence in Courses",
+   "Northwestern Guidance on the Use of Generative AI",
+   "In Brief: Metacognition & AI in Course Assessment",
+   "Academic Integrity and Use of Generative Artificial Intelligence Technology"
+  ],
+  "urls": [
+   "https://www.ai.northwestern.edu/education/use-of-generative-artificial-intelligence-in-courses.html",
+   "https://www.it.northwestern.edu/about/policies/guidance-on-the-use-of-generative-ai.html",
+   "https://searle.northwestern.edu/docs/20250829-metacognition-gai-course-assessment.pdf",
+   "https://chemistry.northwestern.edu/documents/graduate/academic-integrity-ai.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.5,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.75,
+  "dimC": 0.25,
+  "total": 0.75,
+  "core": [
+   "三档课程政策：教师对整门课程三选一——Closed（禁止使用GAI）；Conditional（经教师明确授权方可使用）；Open（鼓励使用）。学生必须遵守教师设定的期望。",
+   "决策框架：教师先思考GAI与课程学习目标的关系，再定整课政策，最后细化到具体作业；应向学生透明说明政策理由，提供可用与不可用情形的清晰示例，说明引用方法及不恰当引用的后果。",
+   "大纲声明模板（源自Kellogg管理学院）：Closed——\"禁止用GAI产出与本课程相关的任何材料，任何使用均视为潜在学术诚信违规\"；Conditional/Open——允许范围内使用须在作业末尾披露：(1)用GAI做……",
+   "注册主任办公室在教学大纲声明页提供可选GAI声明；Cook Family写作项目在Canvas整理GAI资源模块。",
+   "禁止前考量：GAI已深度嵌入各类工具，学生未来学业与职业将被期待使用GAI，教师应审慎决定全面禁止。"
+  ]
+ },
+ {
+  "rank": 47,
+  "uni": "浙江大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2024–2026年（《使用规范（试行）》由本科生院发布，各学院2026年4月起陆续转发执行；AI STEP计划2025年3月发布；毕业论文AIGC检测通知2025年4月）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "浙江大学本科生院；浙江大学人工智能教育教学研究中心；各学院本科生教育科（转发执行）",
+  "docnames": [
+   "浙江大学教育教学生成式人工智能使用规范（试行）",
+   "浙江大学教育教学人工智能进阶计划（AI STEP）",
+   "关于开展2025届本科生毕业论文查重和AIGC检测的通知"
+  ],
+  "urls": [
+   "http://opt.zju.edu.cn/72770/list.htm（光电学院转发《浙江大学教育教学生成式人工智能使用规范(试行)》，2026-04-29）",
+   "https://ai.zju.edu.cn/2026/0112/c89504a3127572/page.htm（AI",
+   "http://www.cec.zju.edu.cn/2025/0428/c36121a3043783/page.htm（经济学院2025届毕业论文查重和AIGC检测通知）",
+   "https://thepaper.cn/newsDetail_forward_30257923（媒体采访报道）"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.0,
+   "A3": 0.0,
+   "A4": 1.5,
+   "B1": 1.5,
+   "B2": 1.5,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.5,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.542,
+  "core": [
+   "学校层面制定师-生生成式人工智能使用规范，明确教育教学场景中GenAI的使用边界，由本科生院归口管理，各学院转发并组织执行（如光电学院2026年4月29日在本科生教育栏目转发）。",
+   "课程层面授权机制：希望每一位浙大教师在自己的课堂上形成关于本课堂使用AI的基本规则，引导学生既知道机器能帮助自己做什么，同时知道机器的短板与局限（本科生院教学研究处处长郑春燕受访表述）。",
+   "教学目标导向：通过善用机器，形成人机合作的最佳工作模式；通过建构学生知识框架激发创造力，而非以AI替代学习。",
+   "进阶路径：以Start、Train、Explore、Progress为进阶路径，推动AI与教育教学深度融合。",
+   "课程教材体系：构建人工智能通识、核心、交叉和产教融合课程体系与\"AI+X\"高水平教材体系；自2024年起面向全校开设\"人工智能基础A/B/C/D\"分层通识必修课；打造AI+X特色微专业。"
+  ]
+ },
+ {
+  "rank": 48,
+  "uni": "代尔夫特理工大学",
+  "country": "荷兰",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2025–2026年（机械工程学院学生指南2026年1月；校级\"AI与教育\"政策研讨2025年2–3月；SPiCE学生白皮书2025年）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "TU Delft教育与学生事务部中央政策部门（ESA Central Policy）；教学学院（Teaching Academy）与教学学习中心；各学院（机械工程学院等）；中央学生理事会SPiCE项目",
+  "docnames": [
+   "Generative AI Guidelines for Students – Faculty of Mechanical Engineering",
+   "The What, Why, Who and How of Students using AI in Education at TU Delft"
+  ],
+  "urls": [
+   "https://filelist.tudelft.nl/me/Organisatie/Generative%20AI%20Guidelines%20for%20Students%20%E2%80%93%20Faculty%20of%20Mechanical%20Engineering%C2%A02026%20Jan.pdf",
+   "https://www.tudelft.nl/en/tu-delft-teaching-academy/previous-newsletters/the-educator-march-2025/ai-in-education-insights-and-inspiration-for-educators",
+   "https://www.tudelft.nl/en/2025/delft-ai/ai-augmented-engineering-education-at-tu-delft-outcomes-of-the-first-two-projects"
+  ],
+  "mode": "混合（\"Yes, unless\"原则：默认允许，教师书面声明限制除外）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 0.75,
+  "dimB": 1.0,
+  "dimC": 0.5,
+  "total": 0.75,
+  "core": [
+   "AI作为学习支持工具：可用于解释概念、语言润色、编程与调试辅助、头脑风暴伙伴；此类使用通常能提升学习体验，但AI不得替代学生自己的分析、批判性思维或学术写作。",
+   "指定工具：出于数据安全与一致性考虑，学校推荐现阶段使用网页版Microsoft Copilot，以TU Delft账号登录。",
+   "学生六项责任：(1)许可——查看每门课程关于AI使用的书面声明；(2)透明——始终按教师规定的声明（acknowledgment）文本引用并描述AI使用；(3)批判评估——AI输出可能不准确、有偏见或虚构，学生对所提交作……",
+   "\"Yes, unless\"原则：在无监督考核中，AI使用的默认规则是\"允许，除非教师另有书面限制\"；教师可通过书面声明对特定作业或课程环节劝阻、限制或禁止AI使用。",
+   "书面声明（Written Statement）形式：Brightspace课程环境的置顶公告，须在第一次课前发布；2026/27学年起还包括学习指南（StudyGuide）中的课程描述。"
+  ]
+ },
+ {
+  "rank": 49,
+  "uni": "加州大学洛杉矶分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023–2026年（学术评议会教学指导2023年发布；DTS负责任使用指导原则与AI使用政策指南持续更新至2026年）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "UCLA学术评议会（Academic Senate，本科生理事会与研究生理事会）；数字技术解决方案部（DTS）；教学中心（Teaching and Learning Center, TLC）；CEILS/CAT/OTL/Bruin Learn等教学支持单位",
+  "docnames": [
+   "Guiding Principles for Responsible Use (of Generative AI)",
+   "AI Use and Recommendation Guide",
+   "Teaching Guidance for ChatGPT and Related AI Developments",
+   "AI Toolkit for the Humanities Classroom: Syllabus Language & Ethics"
+  ],
+  "urls": [
+   "https://dts.ucla.edu/initiatives/ai/ai-use-policy-guide",
+   "https://dts.ucla.edu/initiatives/ai/guiding-principles-responsible-use",
+   "https://senate.ucla.edu/news/teaching-guidance-chatgpt-and-related-ai-developments",
+   "https://humtech.ucla.edu/instructional-support/ai-toolkit-for-the-humanities-classroom/syllabus-language-ethics/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.875,
+  "dimC": 0.625,
+  "total": 0.875,
+  "core": [
+   "基本规则：援引《UCLA学生行为准则》——\"除非教师另有规定，所有为满足课程要求提交的作品（论文、项目、考试、程序、口头报告等，无论草稿或定稿）必须是学生本人的作品，或明确注明来源\"。除非教师另行许可，使用ChatGPT……",
+   "教师责任：向学生与助教明确传达期望——何种AI使用方式可接受，写入教学大纲并在课堂讨论；注意学生需应对不同教师的不同期望；以原则和指南形式沟通，并要求学生应用于新情境。",
+   "教学应对：鼓励教师亲自试用AI工具（如输入论文题目或带回家考试题）；参考校园指南修改作业与课程结构，既维护学术诚信，又培养学生批判评估AI工具的能力。",
+   "六项指导原则：学术诚信；数据隐私与安全；伦理考量；局限与风险意识（幻觉、偏见、过时信息）；透明；对学生、教师与员工的伦理与公平支持。",
+   "数据保护禁令：未经在安全环境中明确批准，不得向AI工具输入——FERPA保护的学生信息（学号、成绩、作业等）；HIPAA保护的健康数据；员工人事与绩效数据；未发表研究、知识产权或基金申请书；出口管制或受限数据；恶意或有害……"
+  ]
+ },
+ {
+  "rank": 50,
+  "uni": "香港理工大学",
+  "country": "中国香港",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2023年（《学生指南》自2022/23学年夏季学期起生效）；2025年2月21日（更新版，澄清AI翻译工具立场）；2026年5月（图书馆引用版本更新）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "副校长（教育）办公室（VP(EDU)）；教务处（Academic Registry, AR）；教育发展中心（Educational Development Centre, EDC）；大学图书馆",
+  "docnames": [
+   "Guidelines for Students on the Use of Generative Artificial Intelligence",
+   "Honour Declaration Form for Works Submitted for Assessment"
+  ],
+  "urls": [
+   "https://www.polyu.edu.hk/ar/students-in-taught-programmes/notices-to-students/2025/2025-02-21_guidelines-for-students-on-the-use-of-generative-artificial-intelligence/",
+   "https://www.polyu.edu.hk/ar/Students-in-Taught-Programmes/Use-of-GenAI?sc_lang=tc",
+   "https://www.polyu.edu.hk/edc/Explore-a-topic/Academic-Integrity",
+   "https://libguides.lb.polyu.edu.hk/c.php?g=933647&p=7187940"
+  ],
+  "mode": "混合（总体采取开放允许立场，教师保留限制权，使用须声明）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 1.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 1.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.75,
+  "dimC": 0.875,
+  "total": 0.958,
+  "core": [
+   "基本立场：PolyU对GenAI在教育中的应用持开放与前瞻立场，视其为教育中的积极与创造性力量；自2023/24学年第一学期起，GenAI成为学习、教学与评估的常态组成部分；在拥抱新技术的同时，坚持学生在一切考核形式中遵……",
+   "核心原则：学生提交考核的作品必须是本人作品（YOUR OWN WORK）——即须为原创性智力创造，整体内容代表学生自己的思想表达，而非他人作品或AI生成材料的复制件；作品中使用的任何AI生成材料（包括文本、图像与翻译）均……",
+   "教师酌情限制权：科目教师有权限制AI工具和/或AI生成材料的使用；如有限制，教师会在作业简介（assignment briefs）中清晰告知学生；学生有疑问应咨询任课教师。",
+   "2025年2月更新要点：澄清学校对AI翻译工具在考核中使用的立场——AI翻译与AI生成文本同等对待，须引用；更新荣誉声明（Honour Declaration）模板。",
+   "作弊界定：让GenAI代做作业等同于让他人代做作业；复制AI生成内容等同于抄袭他人作品，两者均属作弊并可被处罚（可致减分、科目不及格、停学乃至开除）。"
+  ]
+ },
+ {
+  "rank": 51,
+  "uni": "密歇根大学安娜堡分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023–2025年（校级GenAI资源与教师指导2023年起发布；各学院学术不端政策持续更新；LSA教学咨询指南现行有效）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "U-M生成式AI专项工作组/教务长办公室（U-M Generative AI Committee）；信息技术部（ITS）与信息保障办公室；LSA学院（文学、科学与艺术学院）教学咨询中心；学术创新中心（Center for Academic Innovation, CAI）",
+  "docnames": [
+   "U-M Guidance for Faculty/Instructors (Generative AI)",
+   "U-M Guidelines for Secure AI Use (Third-Party Tools)",
+   "General Approaches to GenAI in the Classroom",
+   "Academic Innovation Policy on Learner Engagement Conduct"
+  ],
+  "urls": [
+   "https://genai.umich.edu/resources/faculty",
+   "http://genai.umich.edu/resources",
+   "https://academictechnology.umich.edu/instructional-resources/generative-ai/academic-integrity-resources",
+   "https://sites.lsa.umich.edu/learningteachingconsulting/home/teaching-methods/guidelines-for-using-generative-ai/general-approaches-to-genai-in-the-classroom/",
+   "https://online.umich.edu/learner-resources/academic-innovation-policy-on-learner-engagement-conduct/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.375,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.917,
+  "core": [
+   "课程政策沟通：教师在教学大纲中写明可接受的GenAI使用方式；在学期初（最好第一天）直接、反复地与学生谈论课程GenAI政策、制定理由及违规后果；在Canvas课程迎新内容中加入GenAI说明；允许部分作业使用AI的课程……",
+   "政策制定原则：各校园、院系乃至每门课的政策可能不同，教师必须清晰阐明自己的期望；思考\"我真正关心什么、真正想评估什么\"；在信任学生有效、伦理使用工具与不依赖工具之间取得平衡。",
+   "学术不端政策更新方向：建议将GenAI界定为应注明来源的\"来源\"（source）而非提供帮助的\"人\"——\"人\"的进路错误地赋予AI感知与推理能力；未授权的GenAI使用可构成作弊（将聊天机器人输出冒充本人原创）和/或抄袭……",
+   "AI检测工具立场：委员会认定检测工具不可靠且可能误报（false positives），建议不采用；完全禁止GenAI的做法无法完美执行，部分因为检测工具不可信，部分因为AI可在构思、提纲、初稿等任何阶段被无痕迹使用；若……",
+   "教师自主权：在合理边界内，每位LSA教师可自行决定是否在课堂或作业中使用GenAI工具——与LSA学术自由政策一致；如有更具体的课程要求，以系所为权威单位。"
+  ]
+ },
+ {
+  "rank": 52,
+  "uni": "香港城市大学",
+  "country": "中国香港",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2025年（Guidelines于2025/26学年Semester A起生效，GenAI专页最近更新于2025年11月13日）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "教务副校长办公室质素保证委员会（Quality Assurance Committee, QAC, Office of the Provost and Deputy President）联合教学增强部门（TED）与资讯服务处",
+  "docnames": [
+   "Guidelines on the Use of Generative AI Tools in Teaching and Learning (Staff)",
+   "Guidelines on the Use of Generative AI Tools in Teaching and Learning (Student)",
+   "CityUHK Chatbot Service Disclaimer"
+  ],
+  "urls": [
+   "https://www.cityu.edu.hk/GenAI/guidelines.htm",
+   "https://www.cityu.edu.hk/GenAI/disclaimer.htm",
+   "https://www.cityu.edu.hk/GenAI/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.375,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.5,
+  "core": [
+   "该指南自2025/26学年Semester A（2025年9月）起生效，规范教师在教学与评核中使用GenAI工具的行为。",
+   "教师应明确向学生说明课程中GenAI的使用边界，区分形成性评核（Formative Assessment）与总结性评核（Summative Assessment）的不同要求，学校专页提供两类评核的比较信息供教师参考。",
+   "教师可引导学生在负责任、合乎伦理的前提下使用GenAI作为学习的起点，但须防止抄袭与学术不端。",
+   "教师使用GenAI辅助出题、反馈与行政工作时，须自行核查输出内容的准确性与时效性。",
+   "与教师版同步自2025/26学年Semester A起生效，规范学生在课堂学习、作业与评核中的GenAI使用。"
+  ]
+ },
+ {
+  "rank": 52,
+  "uni": "高丽大学",
+  "country": "韩国",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2025年（《学习伦理指南》2025年10月1日修订加入AI条款；《AI使用指南》由远程教育中心编制，2025年11月10日上传官网）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "高丽大学远程教育中心（Distance Learning Center）、大学学院（University College）及教务部门",
+  "docnames": [
+   "학습윤리 지침 Learning Ethics Guidelines",
+   "AI Utilization Guidelines / AI 사용 가이드라인"
+  ],
+  "urls": [
+   "https://math.korea.ac.kr/wp-content/uploads/2025/11/6-4.-%ED%95%99%EC%8A%B5%EC%9C%A4%EB%A6%AC-%EC%A7%80%EC%B9%A8Learning-Ethics-Guideline_ENG.pdf",
+   "https://koreajoongangdaily.joins.com/news/2025-11-11/national/kcampus/Yonsei-Korea-University-rush-to-address-AI-misuse-amid-midterm-cheating-scandal/2441571）"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.875,
+  "dimC": 0.125,
+  "total": 0.75,
+  "core": [
+   "第4条（一般义务）新增第5款：作为学术共同体成员，学生应维护学术诚信，并切实遵守大学《AI使用指南》（AI Utilization Guidelines）——此为2025年10月1日新增条款，将AI合规义务纳入校级学习伦……",
+   "第8条（作业）修订：学生须提交自己忠实独立完成的作业，准确引用所有参考资料（包括书籍、研究论文、网络资料和AI材料），不得伪造或歪曲，并遵守教师指示的AI使用政策。",
+   "第9条（考试）修订：学生不得使用会导致考试不当行为的辅助工具，不得在考试中寻求或强迫他人协助。",
+   "指南适用于全校所有教育中心的学生，涵盖听课、作业完成与提交、考试、师生关系等全部学习过程。",
+   "核心立场：未经授权使用或提交AI生成的内容，均构成学术不端行为（academic misconduct）。"
+  ]
+ },
+ {
+  "rank": 54,
+  "uni": "台湾大学",
+  "country": "中国台湾",
+  "region": "东亚",
+  "group": "其他",
+  "date_line": "2023年–2025年（教学因应措施专页2023年起发布并持续更新；外文系参考指引2025年10月修订版）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教学发展中心（CTLD）× 数位学习中心（DLC）、教务处学术伦理专区、各院系（如外国语文学系）",
+  "docnames": [
+   "臺大針對生成式 AI 工具之教學因應措施",
+   "Guidance for Use of Generative AI Tools for Teaching and Learning - CTLD x DLC",
+   "國立臺灣大學外國語文學系學生使用生成式 AI 參考指引"
+  ],
+  "urls": [
+   "https://www.dlc.ntu.edu.tw?p=11886/",
+   "https://www.dlc.ntu.edu.tw/?p=12047",
+   "https://www.forex.ntu.edu.tw/wp-content/uploads/2025/11/DFLL-%E4%BD%BF%E7%94%A8%E7%94%9F%E6%88%90%E5%BC%8FAI%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-Oct.-131120_revised.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.833,
+  "core": [
+   "总体态度：台大对AI工具采取\"正面看待与善加利用\"的立场，鼓励教师将其视为精进教学的契机，适时调整课程规划，设计更能反映课程独特性、符合课程目标的教学内容及学习评量；学生应了解AI工具的使用限制，学习妥善运用以辅助未来学……",
+   "教师因应三策略：（1）清楚地和学生沟通AI生成工具的使用方法和限制，最好在课程一开始就把相关规定明白标示于课程大纲内，与学生达成共识避免争议，并明确哪些课堂活动和作业可以/不可以使用、使用方式与范围、误用如何处理；（2）……",
+   "教师教学应用建议：可用生成式AI试做考题以检验题目质量、草拟教学计划或作业说明、制作教学或学习素材。",
+   "AI侦测立场：市面上的AI侦测工具（GPTZero、Turnitin AI Detection等）准确率有限，难以作为确认学生使用AI的充分依据；教师若考虑使用应格外谨慎，避免单凭工具判断便对学生提出指控，建议透过设计更……",
+   "基础知识的地位：生成式AI不会改变学习基础知识的重要性，扎实的基础知识是人机协作的关键前提；创造力、批判性思维、专业判断与价值观是AI难以取代的核心素养。"
+  ]
+ },
+ {
+  "rank": 55,
+  "uni": "卡内基梅隆大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年–2025年（Eberly中心教学指南2023年起发布并持续更新；\"Use AI Safely at CMU\"随CMU授权AI工具上线后发布）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "Eberly教学促进与教育技术中心（Eberly Center for Teaching Excellence & Educational Innovation）、计算服务部（Computing Services/Information Security Office）、各学院（Heinz College、ETC等另有专门规定）",
+  "docnames": [
+   "Examples of possible academic integrity policies that address student use of generative AI tools",
+   "Use AI Safely at CMU",
+   "Academic Integrity Policy"
+  ],
+  "urls": [
+   "https://www.cmu.edu/teaching/technology/aitools/academicintegrity/index.html",
+   "https://www.cmu.edu/computing/services/ai/meet-ai/secure-ai.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.5,
+   "A3": 0.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 2.0,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 0.375,
+  "dimC": 0.5,
+  "total": 0.792,
+  "core": [
+   "基本架构：CMU不设全校统一的GenAI使用规则，由教师根据教学情境与课程学习目标自行制定课程层面政策；Eberly中心提供五个光谱式课程政策范本供教师改编采用，并要求教师在教学大纲中加入AI使用声明。",
+   "范本一（完全禁止型）：学生不得以任何形式使用生成式AI，所有计分作业须独立完成；将AI生成内容冒充本人作品（复制粘贴或改写）构成对CMU学术诚信政策的违反（改编自Heinz College）。",
+   "范本二（完全禁止·严格型）：明确禁止在包括头脑风暴在内的所有工作阶段使用ChatGPT等生成式AI工具；偏离即视为违反学术诚信（改编自哈佛大学）。",
+   "范本三（完全鼓励型）：鼓励学生在所有作业与评核中探索使用生成式AI，但须按APA格式恰当致谢引用（注明工具具体版本），并在附录中附上所用提示语及AI完整回复；学生须自行评估AI输出的有效性与适用性，内容不准确不得获满分（……",
+   "范本四（鼓励使用·强调责任型）：欢迎使用ChatGPT、DALL-E等，但学术伦理责任不变——未恰当引用地使用AI内容（复制、改写）均以抄袭论处；允许引用AI原文（加引号）、改写（注明出处）、使用非文本AI内容（须作业说……"
+  ]
+ },
+ {
+  "rank": 56,
+  "uni": "马来亚大学",
+  "country": "马来西亚",
+  "region": "东南亚",
+  "group": "其他",
+  "date_line": "2025年–2026年（政策与指南合编本标注Final V3；社会与预防医学系2026年3月15日发布官方介绍文章）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "数字学习中心（Digital Learning Centre, PPD）、学术政策中心（Academic Policy Centre, PPA）、学术战略规划部（Academic Strategic Planning Department, ASPD）",
+  "docnames": [
+   "Universiti Malaya Academic Policy on Artificial Intelligence (AI)",
+   "Universiti Malaya Guidelines on the Ethical Use of Artificial Intelligence (AI)"
+  ],
+  "urls": [
+   "https://ias.um.edu.my/Student%20Affairs/Guideline/Compilation%20Policy%20%26%20GP%20AI%20-%20Final%20V3.pdf",
+   "https://spm.um.edu.my/2026/03/15/universiti-malaya-releases-policy-and-guidelines-on-the-use-of-artificial-intelligence-in-teaching-and-learning",
+   "https://spm.um.edu.my/policy-on-the-use-of-artificial-intelligence-ai-in-teaching-and-learning"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.875,
+  "dimC": 0.125,
+  "total": 0.667,
+  "core": [
+   "总体定位：AI应促进教育创新与质量提升，同时维护学术诚信与公平；AI应支持学习与创造力，而非取代学生自身的思考、分析与学术努力。",
+   "适用范围：全校学术人员与学生，涵盖课程作业、研究项目与学位论文、毕业设计、线上或混合式学习活动等所有教学形态。",
+   "分级使用框架（Level 1至Level 5）：教师须在申报表中明确说明每项评核允许的AI使用等级；在第1至第4级允许范围内使用AI的学生不得仅因使用AI而受处罚。",
+   "四大核心原则：（1）维护学术诚信——所有提交作品必须代表学生本人的智识努力，AI辅助学习而非生成最终成果；（2）申报AI使用——在允许使用AI的作业或评核中，学生必须声明并致谢工具的使用方式；（3）遵从课程指示——教师可……",
+   "保密与知识产权：学生使用公共AI平台时须谨慎，输入信息可能不再保密；未经教师或导师许可，不得将涉密学术材料、研究数据或大学文件上传至公共AI平台。"
+  ]
+ },
+ {
+  "rank": 57,
+  "uni": "布里斯托大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023年–2025年（教育GenAI指南2023年起发布；AI原则与评估分类框架2024/25学年实施并持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "布里斯托教学研究院（Bristol Institute for Learning and Teaching, BILT）、学术质量与政策办公室（Academic Quality and Policy Office）、大学教育委员会（University Education Committee）",
+  "docnames": [
+   "University guidance on Generative AI in Education",
+   "Using AI in Assessment",
+   "Our University AI Principles",
+   "Guidance for PGR students on the use of AI tools in thesis writing"
+  ],
+  "urls": [
+   "https://bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai",
+   "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/",
+   "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/our-university-ai-principles",
+   "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/our-key-messages/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 1.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.75,
+  "dimB": 1.0,
+  "dimC": 0.625,
+  "total": 0.792,
+  "core": [
+   "总体立场：负责任地使用GenAI是学校教育愿景的基础，旨在激励学生、培养具备未来技能的全面发展毕业生；采取有原则的立场，主动定义GenAI的使用，而非任由工具定义教学。",
+   "核心界限：GenAI不应取代发展智识严谨性、学生能动性以及学生独立解决复杂问题能力的活动；不应取代学科核心概念的学习——研究表明GenAI有益于学习的前提是学生理解所学问题与概念。",
+   "风险提示：大语言模型可能误导用户相信其\"智能\"；GenAI会复制偏见与刻板印象、产生幻觉与错误，需要人的辨别与批判能力评估输出；同时须关注环境影响、数据隐私与安全的伦理关切。",
+   "适用范围：指南面向所有教学与支持学习的教职员工，建立共同框架以实现更一致、更系统的GenAI使用方式，同时允许创造与实验空间；PGR学生另适用论文写作专门指南。",
+   "遵循罗素集团（Russell Group）原则承诺。"
+  ]
+ },
+ {
+  "rank": 58,
+  "uni": "纽约大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年–2026年（教务长办公室教学FAQ自2023年起持续更新；私有GenAI试点2024年起运行；Wagner学院2025年9月发布学术诚信与AI视频指引）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（Office of the Provost）、NYU IT、各学院学术事务部门（如Wagner研究生院）、NYU图书馆",
+  "docnames": [
+   "Frequently Asked Questions About Teaching and AI",
+   "Student Learning with Generative AI",
+   "Generative AI and Large Language Models (LLMs): Using Generative AI",
+   "Private Generative AI Pilot",
+   "Academic Integrity for Students at NYU"
+  ],
+  "urls": [
+   "https://www.nyu.edu/faculty/teaching-and-learning-resources/teaching-with-generative-tools/frequently-asked-questions.html",
+   "https://guides.nyu.edu/c.php?g=1307730&p=9624166",
+   "https://www.nyu.edu/life/information-technology/artificial-intelligence-at-nyu/private-ai-generative-pilot.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.0,
+  "dimB": 0.75,
+  "dimC": 0.625,
+  "total": 0.792,
+  "core": [
+   "学生课程作业AI政策的核心立场：GenAI在学术环境中用途广泛且新颖，全校层面唯一的统一限制是\"不得在未说明的情况下将AI产出据为己有\"；除此之外，绝大多数政策由学院或任课教师制定，学生须查询所在学院或系所的本地政策。简……",
+   "教师沟通要求：教师应向学生清晰传达其AI使用偏好与政策。",
+   "教师使用AI的建议与数据使用建议：FAQ设专门条目回应教师使用AI的推荐做法与数据注意事项。",
+   "学习损失风险：FAQ明确指出GenAI的机会在于学生用其探索想法、检验知识，威胁在于学生借此逃避学习所需的努力。",
+   "作弊认定与应对：未经批准的AI使用构成作弊；FAQ指导教师如何应对疑似AI作弊个案。"
+  ]
+ },
+ {
+  "rank": 59,
+  "uni": "鲁汶大学",
+  "country": "比利时",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2023年–2025年（2023年发布欧洲首批GenAI教育与研究指南；现行教师版与学生版指南为2025-2026学年版）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "鲁汶学习实验室（Leuven Learning Lab）、教育政策副校长办公室（Vice Rector for Educational Policy）、研究政策副校长办公室（Vice Rector for Research）",
+  "docnames": [
+   "Responsible use of Generative AI in our education - Guidelines for teaching staff 2025-2026",
+   "Responsible use of generative Artificial Intelligence - Guidelines for students 2025-2026",
+   "Code of conduct and transparency statement on the use of GenAI for KU Leuven-students (2025-2026)",
+   "Guidelines for researchers on the use of GenAI"
+  ],
+  "urls": [
+   "https://www.kuleuven.be/english/education/leuvenlearninglab/support/genai",
+   "https://www.kuleuven.be/english/education/student/educational-tools",
+   "https://nieuws.kuleuven.be/en/content/2023/ku-leuven-opts-for-responsible-use-of-generative-artificial-intelligence-in-research-and-education",
+   "https://theo.kuleuven.be/en/students/genai-code-of-conduct-aj-2526-en-ftrw.docx"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.5,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.833,
+  "core": [
+   "总体决策：KU Leuven决定在教育中促进负责任地使用GenAI，而非禁止（promote responsible use instead of banning）。",
+   "教师义务：教师应明确告知学生是否允许在作业（图像、写作、编程类作业）中使用GenAI；校级指南为兜底规则，仅在学院、课程项目或教师未作补充规定时适用。",
+   "透明度原则：学生须对GenAI使用保持透明，以便其知识、理解与技能得到公平正确的评估；使用GenAI而不透明披露，可依《教育与考试条例》（OER）第84条被认定为违规行为（irregularity）。",
+   "指南结构：信息告知与透明度指引、评估指引（如何评核结果、GenAI检测、OER相关规定）、面向未来的准备指引三大部分，每学年更新（2025-2026版附变更摘要演示文稿）。",
+   "两条基本原则：（1）学生对所提交内容负全部责任；（2）学生应确保作业能使教师评估其已习得的能力。"
+  ]
+ },
+ {
+  "rank": 60,
+  "uni": "阿姆斯特丹大学",
+  "country": "荷兰",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年–2025年（GenAI教育政策框架及评估附录发布；UvA AI Chat自2025年9月1日启用）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "阿姆斯特丹大学校长办公室（Rector Magnificus Peter-Paul Verbeek）、教学中心（Teaching and Learning Centre, TLC）、考试委员会（Examination Boards）及各学院",
+  "docnames": [
+   "Policy Framework and Guidelines on GenAI in education",
+   "Addendum to the Assessment Policy Framework – Focus on GenAI in Assessment",
+   "Guidelines for lecturers",
+   "Guidelines for students"
+  ],
+  "urls": [
+   "https://www.uva.nl/en/about-the-uva/policy-and-regulations/education/policy-framework-and-guidelines-on-genai-in-education.html",
+   "https://www.uva.nl/en/about-the-uva/about-the-university/ai/ai-in-education"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 1.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.75,
+  "dimB": 0.625,
+  "dimC": 0.75,
+  "total": 0.708,
+  "core": [
+   "总体定位：UvA认识到GenAI对高等教育的重大影响与潜力，为谨慎且负责任地嵌入GenAI使用而制定本政策框架，并辅以《评估政策框架附录》；政策基于学术诚信原则，随AI发展定期审查修订。",
+   "框架+学院空间：政策框架包含负责任使用GenAI的一般性与具体性指南，同时为学院与课程项目留出将政策转化为自身教学实践的空间——GenAI需要定制化，其影响与恰当应用因学科而异。",
+   "课程项目层面的任务：课程项目应主动研究GenAI在课程体系中的角色（着眼于GenAI时代劳动力市场的变化）；并被鼓励将GenAI本身作为学习目标——学生应学会批判且负责任地使用GenAI。",
+   "基本原则：学生必须独立完成可证明的学习目标（students must achieve demonstrable learning objectives independently）；AI只可作为教学工具，不得替代学术判……",
+   "校长表态：校长Peter-Paul Verbeek表示，该框架是向负责任整合AI迈出的下一步，既承认GenAI的机会也承认风险，帮助学校在两者之间谨慎导航。"
+  ]
+ },
+ {
+  "rank": 61,
+  "uni": "慕尼黑大学",
+  "country": "德国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年–2026年（生物学院研究课程指南2024年7月版起纳入AI规则；传播学院IfKW学生AI指南2025年6月25日；生物学院MHB硕士论文指南2025年10月23日；经济学院SOM学术写作指南2026年2月版）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "各学院自主制定（生物学院、传播学与媒体研究院IfKW、慕尼黑经济学院SOM、医学院等）；大学图书馆提供辅助指引；未见全校统一GenAI规章",
+  "docnames": [
+   "MHB Master's thesis guidelines - Rules for the use of artificial intelligence (AI) tools for examination-relevant activities",
+   "AI Use for Students - Guiding Principles of AI Use @IfKW",
+   "Leitfaden wissenschaftlichen Arbeitens",
+   "Hinweise zur Verwendung von KI in der Dissertation"
+  ],
+  "urls": [
+   "https://cms-cdn.lmu.de/media/19-biologie/fakultaetswebsite-biologie/downloads/lehre/master/mhb/mhb_master-thesis_guidelines_20251023.pdf",
+   "https://sites.ifkw.lmu.de/wp-content/uploads/2025/10/AI_Use_for_Students_2025-06-25.pdf",
+   "https://cms-cdn.lmu.de/media/04-som/wipaed/downloads/leitfaden_februar_2026.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.5,
+   "A3": 0.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.625,
+  "dimC": 0.125,
+  "total": 0.542,
+  "core": [
+   "考试相关活动中可以使用AI工具。",
+   "允许使用AI工具优化、翻译、校对自己撰写文本的拼写与语法，以及优化自制插图（此类使用无需标注）。",
+   "由AI工具从头生成（de novo）并用于论文或实验报告的文本段落与插图，必须在相应位置以脚注/附注明确标注，AI工具须按文献来源方式注明；所用提示语须列入附录。",
+   "经AI工具迭代使用生成的文本段落应予标注。",
+   "作者对书面作业与演示的正确性及恰当呈现负全部责任。"
+  ]
+ },
+ {
+  "rank": 62,
+  "uni": "伦敦政治经济学院",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年（2024/25学年教育GenAI指南，2024年夏季学期教育委员会批准）；2025年6月（Observed Assessment政策）；2025年秋季学期（AI辅助评分与反馈原则）；2025/26学年立场文件（政策延续至2026/27学年）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "Eden Centre（伊登教育中心）/ Education Committee（教育委员会）/ Academic Registrar's Division（教务注册处）",
+  "docnames": [
+   "School position on the use of generative AI in assessment 2025/26",
+   "School Guidelines on the use of generative AI in education for the academic year 2024/25",
+   "Observed Assessment policy on the use of generative AI in assessment",
+   "LSE Principles and Guidance for AI-assisted Marking and Feedback",
+   "Staff FAQs on the use of GenAI in teaching, learning and assessment"
+  ],
+  "urls": [
+   "https://info.lse.ac.uk/staff/divisions/Eden-Centre/Artificial-Intelligence-Education-and-Assessment/School-position-on-generative-AI",
+   "https://info.lse.ac.uk/staff/divisions/Eden-Centre/Artificial-Intelligence-Education-and-Assessment/Staff-FAQs-on-the-use-of-GenAI-in-teaching-learning-and-assessment",
+   "https://primary.outweb.lse.ac.uk/language-centre/current-students/learning-and-assessment"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.125,
+  "dimB": 0.625,
+  "dimC": 0.5,
+  "total": 0.75,
+  "core": [
+   "三档授权定位体系：每学年开始前，所有学术部门必须在部门层面或课程层面，就生成式AI在评估（assessment）中的授权使用选定以下三档之一，并向学生清晰传达：",
+   "Position 1（无授权使用）：评估中不允许使用任何生成式AI；但除非部门或课程负责人另有说明，用于语法和拼写检查的AI工具（如Grammarly、DeepL、Word内置编辑器）不在完全禁止范围内。",
+   "Position 2（有限授权使用）：允许在评估中有限度地使用生成式AI，学生须按课程要求记录（document）其AI使用情况；已妥善记录但过度依赖AI属于学术质量问题（酌情扣分），不构成学术不端；完全未记录AI使用则……",
+   "Position 3（完全授权使用）：学生有较大自由度使用AI，但仍须记录AI使用情况；评分按学术质量正常进行，缺乏原创思考的作品得低分。",
+   "评分与诚信分离原则：教师先按学术质量（学习成果达成度、评估标准）评分，学术诚信疑虑另行通过标准学术不端（misconduct）程序处理，两者分离以保证公平。"
+  ]
+ },
+ {
+  "rank": 63,
+  "uni": "法赫德国王石油与矿业大学",
+  "country": "沙特阿拉伯",
+  "region": "中东",
+  "group": "其他",
+  "date_line": "2025年（2025年初宣布与OpenAI合作引入ChatGPT Edu；2025年8月OpenAI团队到访，\"教学周2025\"主题活动\"Teaching with AI\"）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "KFUPM校长办公室 / 校新闻中心（学术使用规范细则未见公开发布）",
+  "docnames": [
+   "KFUPM becomes first Saudi University to launch ChatGPT Edu",
+   "KFUPM Hosts OpenAI: A New Era for AI Education"
+  ],
+  "urls": [
+   "https://news.kfupm.edu.sa/news/kfupm-becomes-first-saudi-university-to-launch-chatgpt-edu/75/",
+   "http://news.kfupm.edu.sa/news/kfupm-hosts-openai-a-new-era-for-ai-education/171/",
+   "https://sponsored.chronicle.com/kfupms-reinvention/index.html"
+  ],
+  "mode": "未明确（面向课堂/作业/考试的显性GenAI使用规范未检索到；学校整体战略为积极拥抱AI）",
+  "mode_main": "未明确",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.75,
+  "dimB": 0.375,
+  "dimC": 0.25,
+  "total": 0.458,
+  "core": [
+   "KFUPM宣布与OpenAI合作，成为沙特阿拉伯第一所引入ChatGPT Edu（教育专用AI平台）的大学，面向全体教职员工、学生和研究人员开放安全访问。",
+   "该平台旨在支持个性化学习、加速学术研究、促进协同创新；双方承诺合作将AI伦理、数据隐私和学术诚信置于优先位置，确保校园内负责任的AI采用。",
+   "校长Muhammad Al-Saggaf表示：\"我们相信AI之于这一代人，正如数学之于前几代人——是所有学科的基础素养。\"",
+   "2025年8月10日OpenAI团队首次正式访问沙特，到访KFUPM，主题为\"Teaching with AI\"，属学校\"Reporting Week 2025\"活动。",
+   "公告重申：在引入ChatGPT Edu之前，KFUPM已推出AI+X™教育模式，将AI与所有学科融合，全体学生毕业时需同时具备AI专长与本专业学识。"
+  ]
+ },
+ {
+  "rank": 64,
+  "uni": "京都大学",
+  "country": "日本",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2023年4月（校长入学典礼警示）；2024–2026年（学部层面手册持续更新，理学部《教科の手引き》2026年度版）；校级生成式AI使用指引制定于全校开放Gemini使用权之前（2024年前后）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "京都大学（校级指引）；理学部教务（学部手册）；研究公正推进部门（科研诚信）",
+  "docnames": [
+   "教科の手引き（2026年度版）",
+   "Promoting Research Integrity Regulations of Kyoto University"
+  ],
+  "urls": [
+   "https://sci.kyoto-u.ac.jp/sites/default/files/2026-03/%E6%95%99%E7%A7%91%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D_%E6%9C%80%E7%B5%82%E7%89%88.pdf",
+   "https://www.kyoto-u.ac.jp/sites/default/files/embed/enresearchresearch-compliance-ethicsresearch-integrity-rules-reportingdocumentsresearch-integrity-regulations201503.pdf",
+   "https://liberal.ntu.edu.tw/web/news/news_in.jsp?dm_id=DM1639553959015&np_id=NP1781674816364"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.375,
+  "dimB": 0.625,
+  "dimC": 0.25,
+  "total": 0.75,
+  "core": [
+   "基本原则：学修成果本应由学生本人完成，不允许由他人或AI代为制作成果物（注1）。",
+   "引用义务：即使任课教师许可使用生成式AI，使用时也须与引用参考文献、网络资料一样\"明示引用位置、记载出处\"；具体要求是在报告中引用生成式AI输出的位置，明确标注所使用的AI工具名称（及版本）。",
+   "违规后果：未满足上述要件即视为不正当行为（学术不端）；剽窃及不正当行为将依据大学规章严正处理（注2）。",
+   "风险提示：因生成式AI输出可能包含错误，使用时须充分注意。",
+   "京都大学在向全校学生提供Google Gemini使用权限之前，即已建立生成式AI使用指引。"
+  ]
+ },
+ {
+  "rank": 65,
+  "uni": "韩国科学技术院",
+  "country": "韩国",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2023年（课程层面AI规则出现于2023年秋季学期课程大纲）；2025年3月（伦理管理特别委员会制定新《伦理纲领》《行为规范》）；2025年7月（校方就\"隐藏AI提示词\"学术事件表态，承诺制定AI使用指南）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "KAIST（校级伦理管理特别委员会，教务长任委员长）；各院系/课程（如计算机科学系荣誉准则）",
+  "docnames": [
+   "KAIST CS Honor Code",
+   "Code of Ethics / Code of Conduct"
+  ],
+  "urls": [
+   "https://github.com/doehyunbaek/graduatePL23（KAIST",
+   "https://github.co.uk/prosyslab-classroom/cs524-program-analysis（KAIST",
+   "https://www.kaist.ac.kr/site/newsen/html/news/?mode=V&mng_no=47830（KAIST伦理管理宣誓仪式新闻）",
+   "https://getcoai.com/news/researchers-from-14-universities-caught-hiding-ai-prompts-in-academic-papers/"
+  ],
+  "mode": "未明确（校级统一政策未检索到；课程层面为混合模式——辅助学习允许、直接代做禁止）",
+  "mode_main": "未明确",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.625,
+  "dimC": 0.125,
+  "total": 0.625,
+  "core": [
+   "禁止事项：不允许学生直接向ChatGPT、Bard等LLM询问作业题目；违者视为违反荣誉准则（honour code）。",
+   "允许事项：可使用LLM辅助学习，如用Copilot解决LaTeX排版问题、向ChatGPT询问课程概念或技术的概览。",
+   "披露义务：作业（如项目报告）若获得LLM帮助，须在提交中说明LLM如何及在何处被使用；LLM常给出错误信息，确保正确性是学生/项目组的责任。",
+   "处罚：抄袭（含复制他源文字）一经发现，该作业或全组记F。",
+   "参考Google搜索、ChatGPT等现成资料可以，但原样照抄违反学术伦理；提交作业将与既有作品（含其他同学作业、往届作业、AI生成内容）自动比对查重。"
+  ]
+ },
+ {
+  "rank": 66,
+  "uni": "布朗大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（教务长公告\"Potential impact of AI on our academic mission\"）；2025年10月（GAITL委员会社区反馈问卷）；2025–2026年（GAITL委员会最终报告）；传播部门AI指南另发",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（Office of the Provost）/ 教学与学习谢里登中心（Sheridan Center for Teaching and Learning）/ 教学中的生成式AI委员会（GAITL Committee）/ 图书馆 / 信息技术办公室（OIT）/ 研究副校长办公室（OVPR）",
+  "docnames": [
+   "Potential impact of AI on our academic mission",
+   "Generative AI in Teaching and Learning (GAITL) Committee Final Report and Recommendations",
+   "AI Guidelines for Brown Communicators",
+   "Overview: Learning Technologies and Academic Integrity"
+  ],
+  "urls": [
+   "https://today.brown.edu/announcements/163242",
+   "https://provost.brown.edu/sites/default/files/GAITL_Committee_Report_FNL.pdf",
+   "https://www.brown.edu/university-communications/ai-guidelines",
+   "https://dld.brown.edu/a/1761126-overview-learning-technologies-and-academic-integrity"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 2.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 1.0,
+  "dimC": 0.0,
+  "total": 0.667,
+  "core": [
+   "教师自主原则：教师对AI的实践各不相同，任课教师可自行决定是否允许及在何种程度上允许AI工具；学校不开具统一的具体AI政策（\"the University is not prescribing specific AI p……",
+   "学术诚信：未经批准使用AI完成作业属于学术不端，适用《Brown学术准则》（Academic Code）及其研究生版；学生提交的作业署名即视为保证成果出自本人思考与表述，获得非本人成果学分即违反学术准则。",
+   "引用与署名：在课程作业、学术工作或发表写作中使用生成式AI，须按图书馆指南（含三大引文体例）恰当致谢与引用AI输出。",
+   "信息保护：OIT发布指南，提醒勿向AI服务暴露重要或敏感数据。",
+   "科研环节：OIT计算与可视化中心发布《生成式AI作为科研工具参考指南》（附术语表）；OVPR发布《研究者初步指南》，提示生成式AI与知识产权、公开披露、可专利性的交叉问题。"
+  ]
+ },
+ {
+  "rank": 67,
+  "uni": "奥克兰大学",
+  "country": "新西兰",
+  "region": "大洋洲",
+  "group": "其他",
+  "date_line": "2024年（执行委员会AI声明，2024年10月）；2025–2026年（双轨评估框架逐步实施，2026年起课程陆续标注，2027年全覆盖）；2026年（博士研究GenAI指南，2026年3月批准）；2026年4月（AI使用标准教学页面更新）",
+  "first_year": 2024,
+  "last_year": 2027,
+  "org": "大学执行委员会（University Executive Committee）/ 学术诚信与图书馆学习服务（Library and Learning Services）/ 研究生研究委员会（Graduate Research Committee）/ 法学院（Faculty of Law）",
+  "docnames": [
+   "Advice for students on using Artificial Intelligence",
+   "Generative Artificial Intelligence Usage Standard",
+   "Generative Artificial Intelligence in Doctoral Research Guidelines",
+   "Student guidelines for using Artificial Intelligence (AI) in taught courses"
+  ],
+  "urls": [
+   "https://www.auckland.ac.nz/en/students/forms-policies-and-guidelines/student-policies-and-guidelines/academic-integrity-copyright/advice-for-student-on-using-generative-ai.html",
+   "https://www.auckland.ac.nz/en/about-us/about-the-university/policy-hub/research-innovation/doctoral-study/undertaking-research/generative-artificial-intelligence-in-doctoral-research-guidelines.html",
+   "https://teachwell.auckland.ac.nz?p=28972/",
+   "https://auckland.ac.nz/en/law/current-students/llb-information/academic-information/student-use-of-ai.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 1.25,
+  "dimB": 1.0,
+  "dimC": 0.75,
+  "total": 1.0,
+  "core": [
+   "总立场：大学执行委员会2024年10月声明\"将以自信且合乎伦理的方式采纳和拥抱人工智能\"，致力于提升学生AI素养，使毕业生成为负责任的AI使用者。",
+   "作者责任原则：大学立场是\"AI没有主体性（no agency）\"，向AI发出指令的学生被视为作者，须对AI生成内容负责，必要时须明确声明使用了AI工具；学生须认知AI局限并批判性对待输出。",
+   "双轨评估模式（Two-lane approach）：",
+   "Lane 1（受控评估）：在受控条件下完成、默认限制使用AI的计分评估，如监考的测试与考试（线上/线下/纸笔）、互动式口头评估、表演/实践类作品。除非课程明确说明允许某些工具，否则学生不得在Lane 1评估中使用AI。",
+   "Lane 2（非受控评估）：在非受控条件下完成的计分或计分评估，如论文、报告、作品集、案例分析、实践模拟与创意作品、演示与海报，学生可以使用AI辅助，使用不受限制，但仍须对所提交作业负责。"
+  ]
+ },
+ {
+  "rank": 68,
+  "uni": "伯明翰大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023年7月（校级框架首版发布，罗素集团原则同月签署）；2025年1月（框架最近更新，原定2025年7月复审）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "大学（HEFi高等教育未来研究院牵头发布的校级教学框架）/ 学术技能中心（Academic Skills Centre）/ 注册处（Registry，研究生论文管理）",
+  "docnames": [
+   "Generative Artificial Intelligence and its role within teaching, learning and assessment",
+   "Birmingham Standards in Generative AI",
+   "Student and PGR guidance on using GenAI tools ethically for work",
+   "Statement on editorial help for postgraduate research theses",
+   "Ten Tips for Navigating the Challenges and Opportunities of Generative AI Technologies within Teaching, Learning and Assessment"
+  ],
+  "urls": [
+   "https://www.birmingham.ac.uk/university/hefi/gai",
+   "https://intranet.birmingham.ac.uk/student/libraries/asc/student-guidance-gai.aspx",
+   "https://www.birmingham.ac.uk/documents/hefi/gai/10-top-tips-for-gai.pdf",
+   "https://intranet.birmingham.ac.uk/student/academic-support/academic-integrity-support-and-advice.aspx",
+   "https://www.intranet.birmingham.ac.uk/student/academic-support/registry/documents/public/pgr/editorialhelp.docx"
+  ],
+  "mode": "混合（默认禁止：除非明确授权，学生不得在评估中使用GenAI输出；教师层面鼓励探索整合）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 1.0,
+   "C2": 2.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.25,
+  "dimB": 0.625,
+  "dimC": 1.125,
+  "total": 1.0,
+  "core": [
+   "指导原则：2023年7月与其他23所罗素集团大学共同采纳五项共同原则——支持师生提升AI素养；教师应具备支持学生有效适当使用GenAI的能力；调整教学与评估以纳入GenAI的伦理使用并支持公平获取；确保学术严谨与诚信；随……",
+   "总体框架：教师不被强制要求在教学、评估或支持中使用GenAI，但必须考虑其对学生学习与评估的潜在影响；所有学生应在修读计划的各阶段都有接触GenAI工具的机会。",
+   "伯明翰标准（Birmingham Standards）：各学院在设计中应确保学生理解GenAI对其学业与未来职业的意义；识别适当与不适当地使用；认识GenAI的优势与局限；发展合乎伦理且成功使用GenAI的技能；所有注册……",
+   "实施治理：由教师会同年级/项目主任、教育主管决定GenAI如何融入课程设计，实施情况在项目、学院、学部层面定期审议并向教育委员会报告。",
+   "维护学术诚信：除非另有明确说明，学生应假定在评估或作业中使用GenAI是不被允许的。"
+  ]
+ },
+ {
+  "rank": 68,
+  "uni": "华威大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年（学术发展中心ADC GenAI政策2024年2月生效、4月更新）；校级《Artificial Intelligence: Institutional Approach》持续更新（2024–2026年间在学术诚信框架下实施）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "大学学术诚信团队（Academic Integrity，Regulation 11框架）/ 学术发展中心（Academic Development Centre, ADC）/ 各学院（如华威法学院Warwick Law School）",
+  "docnames": [
+   "Artificial Intelligence: Institutional Approach",
+   "Generative Artificial Intelligence Policy – for ADC Assessments",
+   "Artificial Intelligence (AI) Guidance – Key Information for Students",
+   "Regulation 11: Academic Integrity"
+  ],
+  "urls": [
+   "https://warwick.ac.uk/students/academic-essentials/academic-integrity/artificial-intelligence",
+   "https://warwick.ac.uk/fac/cross_fac/academic-development/aipolicy",
+   "https://warwick.ac.uk/academic-integrity",
+   "https://warwick.ac.uk/fac/soc/law/student-hub/ai-policy-students/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.75,
+  "dimC": 0.25,
+  "total": 0.667,
+  "core": [
+   "总体立场：一般立场是学生可以使用AI，但必须遵守各评估与课程手册规定的要求；具体\"可接受\"用途因课程、模块、评估而异，由模块导师/负责人决定，并在评估简介（assessment brief）或课程手册中说明；不当使用AI……",
+   "关键原则（Check–Record–Protect–Declare–Reference–Ask）：",
+   "检查规则：阅读每项评估说明，理解具体要求、限制或禁止；",
+   "保留记录：保存与AI的互动记录（截屏或其他方式），如评估要求则随作业附上；",
+   "保护隐私：不得向AI工具输入个人或机密数据，除非完全了解数据去向；大学推荐登录华威账号使用Copilot chat处理此类数据；"
+  ]
+ },
+ {
+  "rank": 70,
+  "uni": "杜克大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（Duke Community Standard适用于GenAI违规、各院系政策陆续发布）；2025年8月25日（学习创新中心大纲政策指南最近修改）；2026年1月（古典学系AI政策标注日期）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "杜克学习创新中心（Duke Learning Innovation）/ 本科教育办公室（Office of Undergraduate Education）/ 教务与学生事务（Duke Community Standard）/ 信息技术办公室（OIT）/ 各学院学系",
+  "docnames": [
+   "Artificial Intelligence Policies: Guidelines and Considerations",
+   "Duke Community Standard",
+   "Learn with AI",
+   "Security and Privacy",
+   "Departmental AI Policy"
+  ],
+  "urls": [
+   "https://learninginnovation.duke.edu/ai-and-teaching-at-duke-2/artificial-intelligence-policies-in-syllabi-guidelines-and-considerations/",
+   "https://ai.duke.edu/ai-resources/learn-with-ai",
+   "https://oit.duke.edu/services-tools/artificial-intelligence/security-and-privacy",
+   "https://classicalstudies.duke.edu/departmental-ai-policy",
+   "https://prattprofessional.bulletins.duke.edu/about/integrity"
+  ],
+  "mode": "混合（校级不定统一许可规则：未经授权使用GenAI即视为作弊；授权权限下放给任课教师，由其在教学大纲中自定政策）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 2.0,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 1.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.375,
+  "dimB": 1.0,
+  "dimC": 0.625,
+  "total": 1.0,
+  "core": [
+   "基本规则：在《杜克社区准则》下，未经授权使用生成式AI按作弊（cheating）处理；教师有权自行决定其课程中如何、是否、何时允许使用GenAI。",
+   "大纲要求：所有教师应在教学大纲中纳入对课程GenAI使用的明确指引；学校认为在快速演变的AI环境下，\"一刀切\"的标准化政策既不可持续、也无法反映教学方式的多样性，鼓励教师经思考后确定自己的立场；本科教育办公室提供大纲措辞……",
+   "政策制定建议：教师应先\"做功课\"——阅读GenAI机理与利弊的入门资料、亲自试用至少一种工具（如把学生作业题目输入AI观察输出）、学习编写有效提示词；在制定大纲声明时应阐明政策背后的理由，理由应植根于课程的知识工作、学科……",
+   "资源汇聚：提供来自众包文档的各学科教师AI政策示例及高校、教学中心样例，供按学科与接受程度选用。",
+   "社区准则：学生承诺\"不在学术事务中撒谎、作弊或偷窃\"；每份作业完成后可要求学生签署重申声明\"我在完成本作业中遵守了杜克社区准则\"，即使未明示签署，也默认每份作业均遵守该准则。"
+  ]
+ },
+ {
+  "rank": 71,
+  "uni": "隆德大学",
+  "country": "瑞典",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2023年11月23日（社会科学学院本硕课程GenAI政策）；2023年12月6日批准、2024年1月15日生效（法学院GAI政策）；2025年（校级《生成式AI使用原则政策》，每年跟进复审）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "隆德大学校级（校长层面政策，每年跟进）/ 社会科学学院院务委员会（Faculty Board）/ 法学院教育委员会（Educational Committee）/ 教育服务部门与学生支持平台",
+  "docnames": [
+   "Policy on Principles for the Use of Generative AI at LU",
+   "Policy Regarding the Use of Generative AI Tools on First and Second-Cycle Courses",
+   "The Faculty of Law's Policy for Generative Artificial Intelligence (GAI) in Teaching and Assessment as Applicable to Students",
+   "How to use generative AI responsibly"
+  ],
+  "urls": [
+   "https://www.staff.lu.se/sites/staff.lu.se/files/2025-12/policy-on-principles-for-the-use-of-generative-AI-at-LU..pdf",
+   "https://www.campusonline.lu.se/en/learning-strategies/how-use-generative-ai-responsibly",
+   "https://www.sam.lu.se/en/internal/sites/sam.lu.se.en.internal/files/2024-01/Policy%20Regarding%20the%20Use%20of%20Generative%20AI%20Tools%20on%20First%20and%20Second-Cycle%20Courses%20.pdf",
+   "https://www.law.lu.se/sites/law.lu.se/files/2024-01/The%20Faculty%20of%20Law%E2%80%99s%20Policy%20for%20Generative%20Artificial%20Intelligence%20%28GAI%29%20in%20Teaching%20and%20Assessment%20as%20Applicable%20to%20Students.pdf",
+   "https://www.education.lu.se/en/index.php/node/969"
+  ],
+  "mode": "混合（学习过程鼓励使用、考试/评估环节默认禁止；学院可在校级框架下从严制定）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.5,
+   "C4": 0.0
+  },
+  "dimA": 1.5,
+  "dimB": 1.125,
+  "dimC": 0.625,
+  "total": 1.083,
+  "core": [
+   "总体目标：GenAI应用于提升教学与研究质量、改进工作流程效率、激发创新；大学目标是形成\"GenAI作为人类专业知识与创造力的支撑\"的文化，让师生在理解技术可能性与局限的基础上做出知情选择。",
+   "支持学习与研究：GenAI的使用应支持学习与研究，不得取代基本技能、批判性思维或科学方法；",
+   "开放文化与透明：师生应公开何时、如何、为何使用GenAI，并确保不同受众在接触AI生成内容时知情；",
+   "内容责任：师生对其产出的一切负责，无论是否借助GenAI；个人须确保材料符合正确性与学术诚信要求；GenAI可作辅助，但绝不取代人的判断、学术审查与个人责任；",
+   "伦理：AI生成内容须经审查，避免传播偏见、刻板印象或歧视性表达；"
+  ]
+ },
+ {
+  "rank": 72,
+  "uni": "德克萨斯大学奥斯汀分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年（《Acceptable Use of ChatGPT and Similar AI Tools》于2023年11月更新；课程AI政策声明自此成为大纲必备项）；2024–2026年持续实施（教务长办公室大纲指南现行版本）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（Office of the Executive Vice President and Provost，学术事务）/ 信息安全办公室（Information Security Office）/ 学生行为与学术诚信办公室（Student Conduct and Academic Integrity）/ 教学创新中心（CTL）与学术技术办公室",
+  "docnames": [
+   "Course Artificial Intelligence Policy",
+   "Acceptable Use of ChatGPT and Similar AI Tools",
+   "Generative AI in Teaching and Learning: Policies",
+   "Texas Statement on Academic Integrity"
+  ],
+  "urls": [
+   "https://provost.utexas.edu/the-office/academic-affairs/your-syllabus-at-ut-austin/",
+   "https://fisd.utexas.edu/generative-ai-teaching-and-learning-policies",
+   "https://fisd.utexas.edu/teaching-faqs-ut-instructors",
+   "https://innovate.it.utexas.edu/using-ai-responsibly/"
+  ],
+  "mode": "混合（校级不设统一许可规则：教师在三档——允许/部分允许/禁止——中选定并写入大纲；未授权使用或未按披露政策使用即构成学术不端）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.25,
+  "dimB": 0.5,
+  "dimC": 0.625,
+  "total": 0.792,
+  "core": [
+   "强制大纲声明：教师有权在其课程中允许、部分允许或禁止使用GenAI；所有课程在教学大纲发布时必须包含课程AI政策；政策须包含大学统一的\"课程AI政策大纲声明\"（Course AI Policy Syllabus Stat……",
+   "披露要求：若教师允许或部分允许使用AI，还须就何为允许、何为不允许及期望学生如何披露使用提供书面说明（披露政策为强制配套）。",
+   "统一声明要点：依据大学《Institutional Rules on Student Services and Activities》第11章，学生须始终维护学术诚信与荣誉准则；全体大学成员对其学术工作中的任何产出完全负……",
+   "允许档：学生可为本课程学术工作使用GenAI，条件是①负责任使用、②审慎甄别并对AI输出进行有意义的人工审查、③按本大纲披露政策适当披露；即便允许，未遵守披露政策也可构成学术不端，移交教务长学生办公室下属Student ……",
+   "部分允许档：在上述同样条件下有限度允许，教师将书面告知哪些作业的哪些环节可用AI及使用方式，学生也可就任何作业事先申请批准；未授权使用或未按披露政策披露可构成学术不端；"
+  ]
+ },
+ {
+  "rank": 73,
+  "uni": "索邦大学",
+  "country": "法国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "未检索到正式政策文件（2024年教学创新中心年度教学日以\"IA et enseignement supérieur, enjeux et limites\"为主题；2026年面向教师开展\"L'IA générative à Sorbonne Université\"问卷调查）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "未检索到正式发布机构（相关教学活动由CAPSULE教学创新中心、索邦人工智能中心SCAI组织）",
+  "docnames": [],
+  "urls": [
+   "http://capsule.sorbonne-universite.fr/",
+   "https://scai.sorbonne-universite.fr/public/sorbonneai"
+  ],
+  "mode": "未明确",
+  "mode_main": "未明确",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": false,
+  "scope": [
+   "—"
+  ],
+  "enforcement": "未知",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.0,
+   "A3": 0.0,
+   "A4": 0.0,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.0,
+  "dimB": 0.0,
+  "dimC": 0.0,
+  "total": 0.0,
+  "core": [
+   "CAPSULE教学创新中心（索邦大学理学院教学创新平台）于2024年将年度教学日主题定为\"IA et enseignement supérieur, enjeux et limites\"（AI与高等教育：议题与局限），并……",
+   "SORBONNE.AI项目（由SCAI索邦人工智能中心运营，法国ANR\"France 2030\"计划资助）主要面向AI能力培养：为三大学院学生提供50余门在线模块化AI/机器学习课程（与Openclassrooms合作，……",
+   "索邦大学阿布扎比分校（SUAD，独立治理）已实施《AI Usage Policy》、2025年9月起开设AI伦理使用必修课并改革考试规则，但该校区政策不适用于巴黎本部。",
+   "法国高等教育通行框架下，学术欺诈（fraude/plagiat）适用国家《教育法典》及大学纪律规定；巴黎本部各学院（UFR）可能在考试规章（règlement des examens）或课程层面有个别规定，但公开检索未见……"
+  ]
+ },
+ {
+  "rank": 74,
+  "uni": "伊利诺伊大学香槟分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2024–2026年持续更新（伊利诺伊大学系统学生GenAI指南现行；CITL教学指南现行；格兰杰工程学院图书馆指南现行）",
+  "first_year": 2026,
+  "last_year": 2026,
+  "org": "伊利诺伊大学系统（University of Illinois System）/ 教学创新中心（CITL, Center for Innovation in Teaching & Learning）/ 格兰杰工程学院图书馆（Grainger Engineering Library）/ 学生守则管理（Student Code）",
+  "docnames": [
+   "University of Illinois System Generative AI Guidance for Students",
+   "Teaching with AI",
+   "AI and Academic Integrity at UIUC",
+   "Illinois Student Code, Article 1, Part 4 (Academic Integrity)"
+  ],
+  "urls": [
+   "https://guides.library.illinois.edu/engineering-ai/academic-integrity",
+   "https://citl.illinois.edu/teaching-ai",
+   "https://guides.library.illinois.edu/engineering-ai/home"
+  ],
+  "mode": "混合（无全校统一允许/禁止规则：许可权限由任课教师按课程设定；不当使用按学生守则学术诚信条款处理）",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.0,
+   "A3": 1.5,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 0.875,
+  "dimB": 0.5,
+  "dimC": 0.625,
+  "total": 0.667,
+  "core": [
+   "无全校统一规则：没有任何一条全校园规则规定AI总是允许或总是禁止；许可用途由每位教师为每门课设定，课程之间可能差异极大——一门课中被鼓励的使用在另一门课中可能是违规；在将任何AI工具用于计分作业前，须查阅课程大纲、作业说……",
+   "教师通常允许的使用：当教师允许AI时，多为支持学习而非替你完成作业，常见允许用途包括——改进自己写作的表达清晰度、检查自己的拼写与语法、制作抽认卡等学习辅助、自测课程知识、对主题进行基础性背景研究。",
+   "保留AI使用记录：建议以简单日志记录AI使用——输入的提示词、获得的回复及其使用方式，尽可能保存聊天记录链接；教师可能要求出示；这也是在出现学术诚信疑问时保护自己的凭证——须知AI检测工具不可靠，存在已证实的假阳性与假阴……",
+   "对准确性负责：GenAI有时会编造事实与引用；学生须核实每一个来源与事实，并对借助AI形成的观点予以署名；与AI的对话本身不是有效来源——应找到、核实并引用原始来源，而非依赖AI生成的引用。",
+   "超越课堂的职业伦理：学术诚信规则为更大的责任做准备；作为执业工程师将受职业伦理准则约束，AI不改变这一责任；提交无法核实的工作、把AI输出冒充自己的分析、依赖编造的结果，可能带来丧失执照、职位与信誉等严重职业后果（援引N……"
+  ]
+ },
+ {
+  "rank": 75,
+  "uni": "都柏林圣三一学院",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年（《College Statement on Artificial Intelligence and Generative AI in Teaching, Learning, Assessment & Research》）；2025年7月、2026年7月（语言文文化学院SLLCS指南先后更新）；2025/26学年（本科手册模板纳入统一AI声明文本）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "学院层面（College，校级声明）/ 三一学院图书馆（Library，引用与承认指南）/ 各学院（如语言文文化学院SLLCS、数学学院）",
+  "docnames": [
+   "College Statement on Artificial Intelligence and Generative AI in Teaching, Learning, Assessment & Research (2024)",
+   "Library guidelines on acknowledging and referencing GenAI",
+   "Guidelines on the use of GenAI",
+   "Academic Integrity Policy"
+  ],
+  "urls": [
+   "https://www.tcd.ie/langs-lits-cultures/current-students/ai-guidelines",
+   "https://libguides.tcd.ie/gen-ai/",
+   "https://www.tcd.ie/media/tcd/about/policies/docs/ug-handbook-template-25_26.docx",
+   "https://maths.tcd.ie/courses/Postgrad_Handbook_2526.pdf"
+  ],
+  "mode": "混合（校级默认允许——\"除非项目手册另有说明，允许使用GenAI\"，但须承认并引用；学院/模块可加严直至禁止）",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.625,
+  "dimC": 0.0,
+  "total": 0.542,
+  "core": [
+   "校级默认规则：与学院2024年声明一致，\"允许使用GenAI，除非（项目手册）另有说明\"；凡以GenAI输出为学生的文档或工作成果提供素材的，该使用须按图书馆《承认与引用GenAI指南》予以承认并适当引用。",
+   "学术诚信定性：从学术诚信角度，学生若将GenAI工具生成的内容作为自己的作品提交，即构成抄袭（plagiarism），属于《College Academic Integrity Policy》定义的学术不端。",
+   "院系裁量：教师/学院若希望对特定模块的GenAI使用施加其他限制，必须在Blackboard虚拟学习环境的模块描述和/或项目手册中明确说明；各本科项目手册被要求\"立即更新\"纳入上述统一声明文本。",
+   "使用前提：GenAI的使用是被允许的，除非课程手册另有说明；但必须（至少）按本LibGuide的指引承认其使用。",
+   "承认与引用规范：GenAI尚在快速演变，如何承认与引用尚无普遍共识，本指南将持续审查更新；引用GenAI须遵循作业所用引文体系（Chicago、Harvard、APA、MLA等）的相应格式；图书馆提供针对GenAI的承认……"
+  ]
+ },
+ {
+  "rank": 76,
+  "uni": "巴黎萨克雷大学",
+  "country": "法国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024–2025年（《GenAI使用章程》经校务委员会批准并面向全校推广）；2026年（2026-2027学年考试规章，含GenAI专门条款）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "巴黎萨克雷大学校务委员会（Conseil d'administration）、Institut DATAIA、AI与教学转型专项工作组",
+  "docnames": [
+   "Charte d'usage de l'IA générative",
+   "Examination Regulations 2026-2027"
+  ],
+  "urls": [
+   "https://www.universite-paris-saclay.fr/sites/default/files/2026-05/examination_regulations_2026-2027.pdf",
+   "https://emedia.paris-saclay.fr/permalink/v126d4444e6adm3rbk3l"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 0.5,
+  "dimC": 0.0,
+  "total": 0.583,
+  "core": [
+   "一切考核中提交的文件必须为学生本人（或小组）的真实作品。",
+   "考试与作业中的GenAI使用受校务委员会批准的《GenAI使用章程》规范。",
+   "默认规则：未经授课教师明确授权，禁止使用GenAI；未经授权将其用于考核，即构成对学术诚信与学术质量原则的违反；若学生并非所提交作品的实际作者，按剽窃处理。",
+   "经教师事先明确授权后，使用条件由教师设定：GenAI可用于辅助排版、生成想法或研究思路，以及符合各学科惯例的其他相关用途。",
+   "披露要求：凡GenAI工具作出的实质性贡献（文本、代码、图像或其他形式），必须按照适用的引用规范在最终提交文件中明确标注，视同任何其他文献来源。"
+  ]
+ },
+ {
+  "rank": 77,
+  "uni": "利兹大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年1月（学生版GenAI指南向学生发布，第二学期起全面生效）；2025年12月（指南更新至v1.2）；2025–2026学年（《学术诚信与协助政策》）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "主管学生教育副校长办公室（DVC Student Education）、学生教育AI工作组（WAISE）、教务处（Secretariat）",
+  "docnames": [
+   "Generative AI Guidance for Taught Students",
+   "Academic Integrity and Assistance Policy",
+   "Guidance to Staff on the Use of Artificial Intelligence"
+  ],
+  "urls": [
+   "https://generative-ai.leeds.ac.uk/wp-content/uploads/sites/134/2023/12/UoL-GenAI-guidance-for-taught-students.pdf",
+   "https://forstaff.leeds.ac.uk/news/article/8356/generative-ai-guidance-for-taught-students-published",
+   "https://secretariat.leeds.ac.uk/home/academic-regulations-and-taught-student-policies-and-procedures/academic-integrity-and-assistance-policy/",
+   "https://secretariat.leeds.ac.uk/policies-procedures-and-codes-of-practice/guidance-to-staff-on-the-use-of-artificial-intelligence/",
+   "https://library.leeds.ac.uk/info/1401/academic_skills/46/academic_integrity_and_plagiarism/3"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.75,
+  "total": 0.792,
+  "core": [
+   "总原则：可以用GenAI辅助学习，但不得用AI生成或伪造作品；违反考核指南使用AI将损害学习并构成学术不端。",
+   "三级\"红绿灯\"分类：RED类（禁止AI，多为有监考考核，如闭卷考试、课堂测验、口试、部分实验与实操、讨论式考核）；AMBER类（允许AI担任辅助角色，范围由模块教师与考核说明指定，如数据分析、模式识别、生成见解）；GRE……",
+   "全体学生须在Minerva平台完成必修的\"Gen AI at Leeds\"培训课程与测试，未完成将收到提醒。",
+   "使用AI时须保存AI工具生成的输出副本，在考核或学术不端程序中可能被要求提供。",
+   "披露要求：须在学术论文\"致谢\"部分记录AI辅助情况，明确说明用了什么工具、如何使用；未恰当声明AI使用构成学术不端。"
+  ]
+ },
+ {
+  "rank": 77,
+  "uni": "西澳大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2024年（成立GenAI智库作为校行政专家咨询组）；2025–2026年（AI评估指南三层级框架实施；2026年2月发布AI治理公开说明）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "教务与学生体验副校长办公室（DVC Education & Student Experience）、学术诚信部门、教学卓越诚信与影响力中心（Centre for Integrity and Impact in Teaching Excellence）、GenAI Think Tank",
+  "docnames": [
+   "AI Assessment Guidelines",
+   "UWA Academic Integrity Policy",
+   "Using AI Tools at UWA: A Guide for Students"
+  ],
+  "urls": [
+   "https://ipoint.uwa.edu.au/app/answers/detail/a_id/3432/kw/hdr%20research%20internship/related/1",
+   "https://www.uwa.edu.au/about-us/leadership-and-governance/integrity-and-standards/academic-integrity-for-students",
+   "https://www.uwa.edu.au/news/article/2026/february/what-we-are-doing-about-ai-at-uwa"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 1.0,
+   "B4": 1.5,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 1.0
+  },
+  "dimA": 0.625,
+  "dimB": 1.0,
+  "dimC": 0.375,
+  "total": 0.667,
+  "core": [
+   "三层级框架：课程协调员（Unit Coordinator）为每项考核指定AI使用层级——Tier 1完全禁用AI；Tier 2允许AI辅助但须声明致谢；Tier 3 AI深度嵌入考核任务。",
+   "授课型学生仅可在课程协调员明确允许时使用AI，且必须引用、参考并明确说明AI的使用方式；不得提交任何非本人完成的作品。",
+   "允许将AI作为教育学习工具有限使用于研究、学习与考核，但不得替代学生的真实努力；可用于辅助研究、学习与一般性文字编辑，但不得取代批判性思维与分析能力。",
+   "剽窃定义明确纳入\"有意或无意将AI及生成式预训练模型（GPT）语言当作本人作品\"，AI滥用直接纳入既有学术诚信框架处理。",
+   "学生义务：在允许使用AI的考核中保留使用证据（提示词历史、AI修改前后的文稿、插入作业的AI输出）；保留作业草稿；完成必修的学术行为规范在线单元（ACE，Academic Conduct Essentials），未完成将……"
+  ]
+ },
+ {
+  "rank": 79,
+  "uni": "阿德莱德大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2025年1月14日（《学术诚信政策》及《学术不端程序》生效）；2024–2025年（研究型高等学位GenAI使用指南）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "学术副校长办公室（Deputy Vice Chancellor – Academic）、研究生院（Graduate Research School）、教育政策与合规部门",
+  "docnames": [
+   "Academic Integrity Policy",
+   "Academic Misconduct Procedure",
+   "Guidelines for Use of Generative AI in the Higher Degree by Research"
+  ],
+  "urls": [
+   "https://www.adelaide.edu.au/about/policies/academic-integrity-policy/academic-misconduct-procedure/",
+   "https://www.adelaide.edu.au/student/academic-skills/academic-integrity-for-students/academic-integrity-ambassadors",
+   "https://www.adelaide.edu.au/graduate-research/ua/media/4102/guidelines-for-use-of-generative-ai-in-the-higher-degree-by-research.pdf",
+   "https://adelaide.edu.au/research/graduate-research-school/graduate-research-handbook/conduct-of-research"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.125,
+  "total": 0.583,
+  "core": [
+   "\"AI不当使用\"被明确定义为学术不端，包括：将GenAI生成（或部分生成）的作品当作本人成果提交；使用AI生成信息而不致谢或标注来源；利用AI或数字工具提交严重失实反映本人能力水平的作品；利用数字工具掩盖剽窃、串通、抄袭……",
+   "违规认定采用\"或然性权衡\"（balance of probabilities）证明标准，保障自然公正与程序公平；区分\"学术实践不良\"（技能不足、教育性处理）与\"学术不端\"。",
+   "课程层面：教师可就AI或翻译软件等工具设定课程规则；任何AI使用须合乎伦理、负责任并遵守各考核任务条件，超出考核条件使用即违反学术行为准则。",
+   "政策适用于全体大学社区成员；承诺以公平透明、无偏见方式处理不端指控，任何人可善意提出关切而不受歧视。",
+   "必须事项：与导师讨论AI使用；自行留存使用记录（所用程序/应用、日期、提示词），导师、校方人员、考官等提出关切时须出示；在学位论文致谢页加入\"AI使用声明\"（提供标准句式，如\"本论文使用GenAI改进表述清晰度，含日期的……"
+  ]
+ },
+ {
+  "rank": 80,
+  "uni": "格拉斯哥大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年1月24日（研究人员GenAI指南实施，2026年3月16日修订，下次审查2026年6月）；2025-26学年（大学规章第32条《剽窃与学术诚信守则》）；2026年（教学版GenAI指南）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "研究服务处（Research Services Directorate）、学术政策与治理部门（Academic Policy & Governance）、学习与教学部门",
+  "docnames": [
+   "Generative AI Guidance for Researchers",
+   "GenAI Guidance 2026",
+   "University Regulations 2025-26: Plagiarism & Academic Integrity Code (Regulation 32)"
+  ],
+  "urls": [
+   "https://www.gla.ac.uk/research/strategy/ourpolicies/ai-for-researchers/",
+   "https://www.gla.ac.uk/myglasgow/learningandteaching/af-aiguidance-twoscenario/uofgspositiononai",
+   "https://www.glasgowunisrc.org/advice/academic/aiplagiarism"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 0.0,
+   "C4": 1.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.875,
+  "dimC": 0.5,
+  "total": 0.792,
+  "core": [
+   "最高原则：全体教职员工、学生及研究人员使用GenAI工具，必须伴随使用者的批判性分析与人工监督。",
+   "学校立场明确：凡非本人努力完成、或未对所用来源与工具作恰当透明声明的作品（如直接提交GenAI产物），不满足考核或学术/研究诚信的关键要求。",
+   "研究诚信：AI工具并不理解其所产内容的含义、无法批判与评估、易有偏见与错误；研究或写作的任何环节使用AI，都须像对待任何其他证据/材料一样恰当透明地声明；\"实质性\"使用AI时宜以适当方式标注（可参照《欧盟科研领域GenA……",
+   "作为合理调整（reasonable adjustment）安排一部分的AI工具使用不受上述可接受使用指引限制。",
+   "提交作品不得包含由他人、网站、软件或AI工具产出的内容（明确允许AI使用者除外）。"
+  ]
+ },
+ {
+  "rank": 81,
+  "uni": "加州大学圣地亚哥分校",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年1月27日（AI校园通告，现行有效）；2024–2026年（学术诚信政策含AI条款现行版本；TritonGPT校园AI服务建设与推广）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "UCSD学术诚信办公室（Academic Integrity Office）、学术参议院教育政策委员会、IT服务部门（ITS）",
+  "docnames": [
+   "UC San Diego Academic Integrity Policy",
+   "Academic Integrity and UCSD AI Campus Notice",
+   "UCSD Academic Integrity Office Statement on Artificial Intelligence"
+  ],
+  "urls": [
+   "https://academicintegrity.ucsd.edu/excel-integrity/gen-ai/index.html",
+   "https://adminrecords.ucsd.edu/Notices/2023/2023-1-27-3.html",
+   "https://senate.ucsd.edu/Operating-Procedures/Senate-Manual/PDF/appendices/2",
+   "https://ucsd.libguides.com/AI/academicintegrity",
+   "https://blink.ucsd.edu/technology/ai/index.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.375,
+  "dimB": 0.5,
+  "dimC": 0.125,
+  "total": 0.333,
+  "core": [
+   "学生不得允许任何学术作业或学分由他人（人或机器/人工智能）全部或部分代为完成；不得剽窃或复制他人（人或机器）成果冒充己作；不得在课程作业或任何考核中使用未经教师授权的辅助手段（明确包括人工智能）。",
+   "教师责任：须以书面形式告知课程特有的学术诚信规则及评分构成。",
+   "两问自测：该工具是否替你做\"被考核的那件事\"（如拼写未被考核可用拼写检查；语言能力被考核则不可用ChatGPT或翻译工具）；该工具是否获课程教师允许——使用被禁止的工具、或使用未获明确允许的工具，都可能构成作弊。",
+   "三项诚信检验：价值观检验（是否损害诚实、尊重、责任、公平、可信）；标准检验（是否违反教师或机构的诚信标准，提交作品应为本人作品、本人语言）；暴露检验（若教师或诚信办公室知道你使用了GenAI，你是否坦然）。有疑问必须先询……",
+   "延伸教育部（Extended Studies）明确：除非教师书面允许，任何使用AI完成作业、讨论帖或其他评分工作均视为使用未经授权辅助，违反学术诚信政策；允许时须引用AI使用情况并标明哪些部分为本人完成、哪些为AI生成；……"
+  ]
+ },
+ {
+  "rank": 82,
+  "uni": "瑞典皇家理工学院",
+  "country": "瑞典",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年—2026年（系列指南持续更新；FAQ页面最后审查于2026年7月，部分内容注明2025年8月更新）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "KTH E-learning（教育数字化支持部门）/ KTH IT部门；学生指南基于瑞典数字化管理局（DIGG）、瑞典隐私保护局（IMY）及欧盟委员会指南改编",
+  "docnames": [
+   "FAQ Generative AI",
+   "Course-specific information about generative AI",
+   "Considerations for studying with generative AI",
+   "KTH's Recommendations for the use of AI"
+  ],
+  "urls": [
+   "https://intra.kth.se/en/utbildning/systemstod/generativ-ai/faq-generativ-ai-1.1417039",
+   "https://www.kth.se/en/student/studier/kurs/generativ-ai",
+   "https://intra.kth.se/en/utbildning/systemstod/generativ-ai/exempel-kursspecifik-information-1.1405051"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.792,
+  "core": [
+   "KTH没有全校统一的生成式AI使用细则；员工（教师）层面采用由DIGG（瑞典数字化管理局）和IMY（瑞典隐私保护局）制定的公共行政机构生成式AI指南，并由KTH E-learning改编为面向教师的《使用生成式AI的考量……",
+   "KTH IT部门发布《KTH关于AI使用的建议》（KTH's Recommendations for the use of AI），作为全校员工使用AI工具的推荐规范。",
+   "中央统一采购并推荐的工具是Microsoft Copilot Chat（企业数据保护版），集成于KTH的Microsoft环境，符合信息安全与GDPR要求。",
+   "严禁向AI工具输入个人数据、学生作业、考试答案或其他敏感/机密信息，因为许多工具会将输入数据用于模型训练。",
+   "关于AI文本识别：KTH明确指出目前无法以100%的确定性判断文本是否由AI生成，检测工具不可靠（尤其对瑞典语文本），且存在将人类撰写的学术文本误判为AI生成的风险，并引用相关研究佐证。"
+  ]
+ },
+ {
+  "rank": 82,
+  "uni": "谢菲尔德大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2024年—2025年（《Principles for Generative AI in learning and teaching》最后更新于2025年7月25日；PGR指南与学术诚信指南为2024—2025年现行版本）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "谢菲尔德大学研究实践与创新部门（Research, Partnerships and Innovation）/ StudySkills@Sheffield（学生学习技能中心）/ Elevate教学发展中心",
+  "docnames": [
+   "Guidance to PGRs on the use of GenAI",
+   "Generative AI and academic integrity",
+   "Principles for Generative AI in learning and teaching",
+   "How to use GenAI for assessment"
+  ],
+  "urls": [
+   "https://sheffield.ac.uk/rpi/pgr/guidance-pgrs-use-genai",
+   "https://www.sheffield.ac.uk/study-skills/assessment/academic-integrity/ai-and-academic-integrity",
+   "https://www.sheffield.ac.uk/academic-skills/generative-ai-assessment"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "博士生"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.625,
+  "dimC": 0.375,
+  "total": 0.667,
+  "core": [
+   "学校提供Google Gemini作为官方支持的GenAI工具，必须通过谢菲尔德大学凭证访问以保持数据安全合规；使用其他工具需经导师批准并进行合规核查。",
+   "学生可以在论文写作过程中使用生成式AI工具，但必须声明使用情况并对提交内容承担全部责任；只要使用符合指南并妥善声明，不会因此受罚。",
+   "研究辅助类活动（代码开发、技术写作、文献分析）通常在适当声明后被允许；更实质性的智力贡献（如得出研究结论、构建理论框架）需要谨慎验证并与导师讨论，以确保研究者在博士层面保持主要的智力所有权和理解。",
+   "超出指南允许范围的使用将构成违反《学术不端行为政策》（Academic Misconduct Policy）的风险。",
+   "在研究过程中使用AI工具（如分析数据）须像其他研究设计要素一样在\"方法\"部分清晰说明，必要时接受伦理审查。"
+  ]
+ },
+ {
+  "rank": 84,
+  "uni": "布宜诺斯艾利斯大学",
+  "country": "阿根廷",
+  "region": "南美",
+  "group": "其他",
+  "date_line": "2025年（经济学院AI平台规范，2025年公布实施）；2023年底—2024年（法学院UBA-IALAB生成式AI指南与研究）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "布宜诺斯艾利斯大学经济学院（Facultad de Ciencias Económicas, FCE-UBA）教务处 / 法学院创新与人工智能实验室（UBA-IALAB）",
+  "docnames": [
+   "Normativa institucional para regular la plataforma de Inteligencia Artificial",
+   "Guía de Directrices para el uso de ChatGPT e IA generativa de texto"
+  ],
+  "urls": [
+   "https://nuevoenfoqueurbano.com.ar/la-uba-regula-el-uso-de-la-inteligencia-artificial-e-implementa-un-sistema-pionero",
+   "https://www.unrollnow.com/status/2076654970242310330"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 0.5,
+   "A3": 0.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 0.375,
+  "dimB": 0.625,
+  "dimC": 0.625,
+  "total": 0.542,
+  "core": [
+   "学院在其机构平台\"Mi Econ\"中嵌入自主开发的AI智能体，用于教学、学习和评估过程，并配套批准了规范其使用的机构性规章。",
+   "该AI系统运行于封闭安全环境，仅使用各教研室（cátedras）选定的学术材料（即教师课程大纲指定的书目），保证数据隐私、交互可追溯性和全体学生平等访问。学生从虚拟教室同一入口即可访问该AI聊天工具。目前该工具已被40门……",
+   "作者身份与责任：学术工作的责任始终属于学生本人。AI可以辅助学术生产的部分过程，但不转移作者身份与责任。提交作业的学生是其内容的作者，须对以下事项负责：论点与证据的有效性；思想、数据和材料的正确归属（包括在适当时注明AI……",
+   "评估范式转变：学院推动建立不仅评价最终成果、也评价作业形成过程的机制，通过草稿、工作记录、简短口头答辩和证明学生智力作者身份的证据来实现可追溯评估。",
+   "素养目标：学院认为AI素养将成为经济学科未来专业人才不可或缺的能力，大学必须在培养批判性、负责任地使用这些技术的能力方面发挥积极作用。"
+  ]
+ },
+ {
+  "rank": 85,
+  "uni": "杜伦大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2025年6月（校级机构政策）；2023年12月（院系政策制定指南）；2023年3月（初版教学指南）；2024—2026年持续更新",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "杜伦大学学术评议会（Senate）/ 杜伦学术发展中心（DCAD, Durham Centre for Academic Development）/ Common Awards委员会",
+  "docnames": [
+   "Institutional Policy on Generative Artificial Intelligence for Learning, Teaching and Assessment",
+   "Common Awards Policy, Guidance and Advice on Generative AI",
+   "Guidance on writing a departmental Generative AI policy",
+   "A student guide to generative AI"
+  ],
+  "urls": [
+   "https://dur.ac.uk/departments/academic/common-awards/policies-processes/assessment/academic-misconductai-policy-and-guidance/",
+   "https://dcad-resourcebank.webspace.durham.ac.uk/2024/07/16/generative-ai-in-learning-teaching-assessment",
+   "https://dur.ac.uk/about-us/notices/rebuttal-of-spectator-article/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.5,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.5
+  },
+  "dimA": 0.875,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.667,
+  "core": [
+   "该政策由杜伦大学学术评议会（Senate，全体系主任为成员）正式批准，确立了对AI合伦理、透明使用的明确期望，并要求评估设计在AI环境下保持稳健与公平。",
+   "政策通过各系Boards of Studies（负责课程与评估设计）在学科层面具体实施，各系积极审查和调整本学科评估。",
+   "学校同步推进全校性的Academic Programme Frameworks项目，将\"AI安全且教学适当的评估\"要求直接嵌入本研课程设计，该框架经全体Boards of Studies审议并由Senate三次审查。",
+   "性质定位：这是一项学术不端政策，适用于学生在总结性评估中使用生成式AI的行为，其唯一目的是界定哪些AI使用构成学术不端；形成性评估中的AI问题由教学单位非正式处理。学生与员工应注意区分\"学术不端\"与\"不明智或不合伦理的使……",
+   "不得使用生成式AI为评估作业创建实质性内容并将其作为自己的创作提交；"
+  ]
+ },
+ {
+  "rank": 86,
+  "uni": "海德堡大学",
+  "country": "德国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年（校级教学AI指南；自2024年夏季学期起实施考试AI使用申报制度）；2024—2026年（博士论文AI指南现行版本）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "海德堡大学heiskills教学与学习能力中心 / 研究生院（Graduate Academy）/ 各学院考试委员会",
+  "docnames": [
+   "Leitlinie: Künstliche Intelligenz in der Lehre / AI Guideline",
+   "Use of Generative AI in Doctoral Dissertations - Embracing Innovation with Integrity",
+   "Declaration on independent services and use of AI-based tools in examinations"
+  ],
+  "urls": [
+   "https://www.heiskills.uni-heidelberg.de/en/about-us/study-skills-teaching/for-instructors/artificial-intelligence-in-teaching-0/ai-in-teaching-guidelines",
+   "https://backend.heiskills.uni-heidelberg.de/de/dokumente/ai-guideline-en/download",
+   "https://www.graduateacademy.uni-heidelberg.de/promovieren/ai_en.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.75,
+  "dimC": 0.25,
+  "total": 0.708,
+  "core": [
+   "总体立场：在海德堡大学的教学与学习中，使用AI和语言模型（如ChatGPT、DeepL等工具）原则上是允许的，但具体应用必须与考试官和授课教师商定，且必须保持学生作业的独立性品格。",
+   "分权决策：AI使用必须与各课程和评估形式的具体学习目标一致；各专业、课程和考试的具体规则由相应的考试委员会、授课教师或考试官决定，并以透明方式告知学生哪些工具可用、如何使用。",
+   "默认规则：如果考试官未明确许可，学生不得使用AI；未经授权的使用若使提交作品不再体现学生独立成果，即构成欺骗企图（按《考试条例》可判该考试\"不合格\"）。",
+   "课程设计要求：鼓励教师将考试设计为既可在有AI也可在无AI条件下完成，除非AI使用本身是任务的一部分；良好学术实践原则必须始终遵守。",
+   "责任与透明：教师应使AI使用符合学习目标并告知学生允许与禁止的应用；学生对AI生成内容的正确性与质量负责，并须透明披露其使用。"
+  ]
+ },
+ {
+  "rank": 87,
+  "uni": "乌普萨拉大学",
+  "country": "瑞典",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年11月26日（校长批准）；2025年1月20日生效；2025年10月7日审查修订",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "乌普萨拉大学校长（Vice-Chancellor）/ 质量提升部（Division for Quality Enhancement）",
+  "docnames": [
+   "Guidelines on the use of generative AI in teaching and assessment",
+   "Riktlinjer för användning av generativ AI i undervisning och examination",
+   "Generative AI and studies"
+  ],
+  "urls": [
+   "https://www.uu.se/en/staff/organisation-and-governance/regulations/guidelines-on-the-use-of-generative-ai-in-teaching-and-assessment",
+   "https://www.uu.se/en/staff/news/2024/2024-12-10-guidelines-on-generative-ai-in-teaching-from-20-january-2025",
+   "https://www.uu.se/en/students/it-for-students/generative-ai-and-studies"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.0,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 1.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.25,
+  "dimB": 1.125,
+  "dimC": 0.5,
+  "total": 0.958,
+  "core": [
+   "制定背景：2023年11月校长任命由教师、学生和行政人员组成的工作组起草全校指南，2024年11月26日经内部咨询后由校长批准，适用于本科、硕士到博士所有层级教育。指南刻意保持概括性，因为AI技术变化快、法律环境不明朗、……",
+   "核心立场：在教学情境中使用生成式AI是被允许的，除非有明确的书面地方规则加以限制——向师生释放的信号是应在教师认为适当的范围内使用AI。",
+   "若在教学和/或考核中限制使用生成式AI，必须在书面信息中明确指出；限制必须能就预期学习目标、任务性质或教育考量作出合理说明；",
+   "若使用生成式AI必须报告，也须在书面信息中明确指出；",
+   "计划在教学或考核中使用生成式AI的学生，有责任主动了解中央指南和适用的地方指南；"
+  ]
+ },
+ {
+  "rank": 87,
+  "uni": "悉尼科技大学",
+  "country": "澳大利亚",
+  "region": "大洋洲",
+  "group": "澳大利亚",
+  "date_line": "2024年—2025年（教师科目指南持续更新；2025年4月、6月发布评估审查指导；2025年秋季推出教师GenAI入门课程）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "UTS教育组合（Education Portfolio）/ LX教学体验中心 / 学术诚信与学生申诉团队 / UTS图书馆",
+  "docnames": [
+   "Developing guidelines for generative AI in your subject",
+   "5 steps for assessment review and academic integrity for Spring 2025",
+   "Create something original",
+   "UTS Library Generative AI Study Guide"
+  ],
+  "urls": [
+   "https://lx.uts.edu.au/collections/artificial-intelligence-in-learning-and-teaching/resources/developing-guidelines-for-generative-ai-in-your-subject/",
+   "https://educationexpress.uts.edu.au/blog/2025/06/30/5-steps-assessment-review-academic-integrity-spring-2025",
+   "https://www.uts.edu.au/current-students/support/academic-support/academic-integrity/create-something-original"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 1.5,
+   "C3": 1.0,
+   "C4": 1.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.875,
+  "dimC": 1.0,
+  "total": 0.917,
+  "core": [
+   "总体立场：UTS对生成式AI工具（如ChatGPT、DALL-E、Copilot、Midjourney）在教学中的使用采取鼓励和支持合伦理、知情参与的态度；各课程和科目根据学科与情境采取不同方法。",
+   "底线规则：大学学术不端规则适用于评估中的AI使用；学生必须声明对AI工具的使用，且只有在教师明确指示适当时，才可用AI生成评估的原文材料。",
+   "默认假设：学生不应默认评估中允许使用生成式AI，除非教学人员明确说明；学生还应知晓其作业可能被分析是否含AI生成文本。",
+   "科目设计五要素：教师在制定科目指南时应考虑——科目学习目标（适当的AI使用不妨碍学习目标的达成）；评估中是否允许AI以及如何声明；AI在本学科领域的新兴机会与影响；学生批判性使用AI所需的技能；并参照\"有效合伦理使用生成……",
+   "沟通要求：关于评估的指南须以书面形式提供，明确期望并指出具体的滥用形式；教师应在Canvas中明确科目级GenAI指南，并与学生经常讨论、邀请学生协助迭代完善指南。"
+  ]
+ },
+ {
+  "rank": 87,
+  "uni": "米兰理工大学",
+  "country": "意大利",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年—2026年（GSoM政策现行版本；2026年3月副校长公开阐述学校AI教学立场）",
+  "first_year": 2024,
+  "last_year": 2026,
+  "org": "POLIMI管理研究生院（POLIMI Graduate School of Management, GSoM）课程指导委员会（校级层面未检索到统一政策文件）",
+  "docnames": [
+   "Policy on the Use of Generative AI"
+  ],
+  "urls": [
+   "https://www.gsom.polimi.it/en/flow/aipolicy",
+   "https://www.polimi.it/en/campus-and-services/libraries-and-archives/libraries/services/online-thesis-submission"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "博士生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.875,
+  "dimC": 0.125,
+  "total": 0.625,
+  "core": [
+   "建设性使用定位：学院承认生成式AI可以成为改善学习、激发创造力的机会，可用于生成创新教学材料；但必须设定明确指南防止不当使用（欺骗性内容、抄袭、不道德的信息操纵）。",
+   "伦理与诚信：学生不得制作或传播可能损害教育机构声誉或违反其核心伦理原则的欺骗性、冒犯性或有害内容；",
+   "促进主动学习：生成式AI可以是丰富学习的辅助工具，但绝不能完全取代学生的原创工作，不当使用会阻碍学生发展自身技能；",
+   "原创性可评估：学生使用该技术的方式必须使其个人工作能够被识别和评价，过度使用会使教师难以评估原创性；",
+   "遵守第三方平台条款：用户必须严格遵守各AI平台的使用条款，以保护知识产权和隐私。"
+  ]
+ },
+ {
+  "rank": 90,
+  "uni": "南京大学",
+  "country": "中国",
+  "region": "东亚",
+  "group": "中国（含香港）",
+  "date_line": "2025年3月27日（本科生院审议通过并全校下发，文号：南本院〔2025〕22号，试行）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "南京大学本科生院",
+  "docnames": [
+   "关于本科生规范使用生成式人工智能工具的指导意见（试行）",
+   "南京大学本科毕业论文（设计）人工智能使用备案表"
+  ],
+  "urls": [
+   "https://jw.nju.edu.cn/_upload/article/files/ab/85/1f49e9e9434dbf23018539b4c338/a550b349-9828-4a05-a5ec-d088b442bee1.pdf",
+   "https://www.nju.edu.cn/info/1056/414701.htm",
+   "https://jw.nju.edu.cn/83/e9/c26263a754665/page.htm"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "鼓励",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 1.375,
+  "dimB": 0.75,
+  "dimC": 0.125,
+  "total": 0.75,
+  "core": [
+   "概念界定：生成式人工智能工具指大型预训练模型、基于生成对抗网络（GAN）等人工智能技术，通过学习和识别已有数据生成新内容的技术工具。",
+   "应用场景：毕业论文（设计）、课程作业（含课程论文、调研报告、研究设计等）、实习实验报告、课外作品创作等考核与考查环节。",
+   "基本原则：注重顶层设计与实践探索相结合；注重正面引导与规范约束相结合（根据不同学科专业的差异化要求精细指导，确保学业评价的准确性和公平性）；注重学术伦理与可追溯性相结合（真实、详细记录使用具体情况以备考察）。",
+   "辅助收集整理资料：在选题调研、文献检索、资料整理、参考文献格式整理等阶段可借助AI搜集信息，但须对生成信息的真实性、准确性、可靠性进行辨识，不得直接抄袭搬运AI生成内容替代自主研究；须如实记录AI辅助信息收集整理的过程与……",
+   "优化语言、音视频和图表：可使用安全可信的AI工具进行语言润色、翻译辅助及规范化检查，但须确保优化后内容保持原意不变；音视频和图表可利用AI辅助优化，但须按国家相关法规要求进行必要标识，如实说明优化的范围、程度与内容；除经……"
+  ]
+ },
+ {
+  "rank": 90,
+  "uni": "哥本哈根大学",
+  "country": "丹麦",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2024年秋季（良好学术实践指南经教育战略委员会通过）；2025年春季（学生AI使用声明模板推出）；2025年5月（考官须知文件）；2025年秋季（新考试规则生效）",
+  "first_year": 2024,
+  "last_year": 2025,
+  "org": "哥本哈根大学教育战略学术委员会及其人工智能与考试工作组 / 各学习委员会（Study Boards）",
+  "docnames": [
+   "Information til censorer om generativ AI til eksamen på KU",
+   "Generative AI and good academic practice in UCPH's education programmes",
+   "Declaration of using generative AI tools (for students)"
+  ],
+  "urls": [
+   "https://om.ku.dk/organisation/administration/uddannelse/uddannelsesstrategi-og-analyse/censor/DAN_Infobrev_til_censorer_om_GAI_til_eksamen_p__KU_final_maj2025.pdf",
+   "https://fbu.ku.dk/english/generative-ai/",
+   "http://cobl.ku.dk/news/2025/a-new-declaration-makes-it-easier-to-manage-generative-ai-in-examinations/",
+   "https://uniavisen.dk/en/studying-with-ai-at-the-university-of-copenhagen-whats-allowed/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 2.0,
+   "A3": 0.5,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.75,
+  "core": [
+   "2025年秋季起的新规则：在所有标注\"允许所有辅助工具\"（alle hjælpemidler tilladt）的考试形式中（包括课后作业、学士项目、硕士论文），默认允许使用生成式AI；只有当考试规定（课程描述或课程大纲）……",
+   "政策导向：哥本哈根大学倡导的GAI实践以学术诚信、批判性判断和专业判断力为支撑，讨论重心应从\"作弊\"转向\"在学术与伦理上站得住脚的有意义、批判性的新技术使用\"。",
+   "四项良好学术实践原则：可靠性（Pålidelighed）、诚实与透明（ærlighed og transparens）、尊重（respekt）、责任（ansvar）——学生使用GAI时必须始终遵循。",
+   "评估与独立性：考试检测的是学生的知识、技能与能力；学生须对构成考试表现的过程与产品负责，无论是否或如何使用GAI；学校需要知道学生如何完成考试表现，这种透明应通过声明传达（可整合进方法部分或作为单独附录），声明形式由各学……",
+   "校级规则仅提供总体框架，各专业环境可以决定GAI是否可用及使用程度。"
+  ]
+ },
+ {
+  "rank": 92,
+  "uni": "华盛顿大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年秋（学生学术诚信函）；2024–2025年（IT通用使用指南持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "UW-IT（信息技术部）、学生生活部（Vice President for Student Life）、Teaching@UW教学中心、UW AI Task Force",
+  "docnames": [
+   "Generative Artificial Intelligence General Use Guidelines",
+   "AI tools and academic integrity",
+   "Sample syllabus statements regarding student use of artificial intelligence"
+  ],
+  "urls": [
+   "https://it.uw.edu/artificial-intelligence-guidelines",
+   "https://www.washington.edu/studentlife?p=3891",
+   "https://teaching.washington.edu/course-design/ai/sample-ai-syllabus-statements/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "强",
+  "scores": {
+   "A1": 2.0,
+   "A2": 1.0,
+   "A3": 1.5,
+   "A4": 2.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.5,
+   "B4": 1.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 1.0,
+   "C4": 0.5
+  },
+  "dimA": 1.625,
+  "dimB": 0.875,
+  "dimC": 0.5,
+  "total": 1.0,
+  "core": [
+   "学校支持在有助于实现其使命（知识的保存、发展与传播）的前提下负责任地使用GenAI。",
+   "只有经UW批准的服务和应用才能用于处理大学数据；使用未经批准的服务或擅自泄露大学数据可能导致个人或学校承担政策或法律责任。UW-IT可审查工具与用例，为单位决策提供依据。",
+   "所有GenAI使用必须遵守UW相关政策与标准；UW的适当使用政策（Appropriate Use Policy）及相关安全隐私政策适用于包括GenAI在内的一切技术。",
+   "学生必须遵守课程或项目的具体规则；课程教师有权允许、禁止或为GenAI使用设定条件。",
+   "使用者须在使用或发布前审查GenAI输出，并对使用造成的后果负最终责任；GenAI可增强但不能替代人类判断，特别是在影响个人或群体的决策中。"
+  ]
+ },
+ {
+  "rank": 92,
+  "uni": "宾夕法尼亚州立大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2024–2026年（AI使用总指南、学术诚信AI推荐教学大纲声明持续更新；2025年秋季起考试中心实施智能眼镜禁令）",
+  "first_year": 2025,
+  "last_year": 2026,
+  "org": "宾州州立大学学术诚信委员会、教师参议院（Faculty Senate）、AI Hub、Schreyer教学卓越研究所、各学院教学支持部门",
+  "docnames": [
+   "General Guidelines for AI Use at Penn State",
+   "Recommended Syllabus Language on the Use of Generative A.I. Tools",
+   "GenAI Acceptable Use Guide for Students",
+   "Faculty Senate Policy G-9: Academic Integrity"
+  ],
+  "urls": [
+   "https://ai.psu.edu/guidelines/",
+   "https://integrity.psu.edu/node/15",
+   "https://aihub.icds.psu.edu/getting-started-with-ai/",
+   "https://ist.psu.edu/teaching/teaching-students/genai"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 0.5,
+   "A3": 0.5,
+   "A4": 2.0,
+   "B1": 1.5,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.75,
+  "dimC": 0.375,
+  "total": 0.708,
+  "core": [
+   "学校支持负责任的AI探索与使用，为全校社区提供共同决策基础：须遵守FERPA、HIPAA、GLBA等联邦与州法律。",
+   "披露义务按角色确定：学生向任课教师确认、员工向主管确认、研究人员向期刊编辑确认——是否需要披露AI使用、是否存在限制。",
+   "必须核实AI输出：检查偏见、歧视与其他伦理问题；核实内容的准确性与可靠性，确认引用指向真实来源。",
+   "无障碍要求：两人以上使用的AI工具（课堂、项目、行政办公）须按Policy AD69进行无障碍审查，必要时制定\"等效替代访问计划\"（EEAAP）；已对ChatGPT免费版、标准Copilot、M365 Copilot提供……",
+   "AI辅助评分：用于辅助评分的软件归类为课件（courseware），须先获系主任与院长（或联邦校区相应学术负责人）批准，并走课件审查流程后方可使用。"
+  ]
+ },
+ {
+  "rank": 94,
+  "uni": "波士顿大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年3月（CDS GAIA政策）；2024年（AI Task Force报告）；2024–2025年（AIDA学生指南，持续修订）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "AIDA（AI Development Accelerator）领导小组、大学AI任务组（Task Force on Generative AI）、计算与数据科学学院（CDS）、BU IS&T",
+  "docnames": [
+   "Generative AI Guidelines for Students",
+   "AI Task Force Report",
+   "Generative AI Assistance (GAIA) Policy"
+  ],
+  "urls": [
+   "https://www.bu.edu/aida?p=1007",
+   "https://id-charlie.cms-devl.bu.edu/editorial/articles/2024/bu-ai-task-force-report-recommendations",
+   "https://id-charlie.cms-devl.bu.edu/cds-faculty/2023/03/24/cds-adopts-generative-ai-chatgpt-policy/"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 1.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 1.0,
+  "dimB": 0.875,
+  "dimC": 0.375,
+  "total": 0.75,
+  "core": [
+   "总体姿态为\"批判性拥抱\"（Critical Embrace）：BU支持在合理护栏下于学术与研究中使用GenAI，鼓励师生在了解其能力与局限后使用；所有GenAI产品（含BU支持的工具）都可能产出错误陈述，须谨慎并核查事实……",
+   "课堂：教师对每门课程的GenAI使用规则拥有广泛裁量权，学生有责任遵守；使用前应查阅课程GenAI政策或询问教师，不得默认允许。",
+   "作业与归属：学生对作业的有效性与准确性负最终责任；GenAI易产生\"幻觉\"，须核实事实与参考文献；使用时必须披露（以恰当引用说明）并描述使用方式；提交未署名的GenAI生成或辅助内容构成剽窃，按学术不端处理。",
+   "隐私与安全：商用GenAI工具不保证隐私，不得输入私密或敏感信息（他人委托的作业、版权课件、审稿中的论文、未发表手稿等）；推荐学术使用TerrierGPT（数据受保护且符合BU隐私政策），但其不适用于HIPAA等受限数据……",
+   "负责任使用：鼓励把GenAI当作个性化辅导与深化学术理解的资源，但须避免过度依赖以致削弱独立工作能力；GenAI不应被当作简单事实查询的搜索引擎；建议了解GenAI的伦理与环境影响。"
+  ]
+ },
+ {
+  "rank": 95,
+  "uni": "大阪大学",
+  "country": "日本",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2023年3月（ELSI NOTE No.26）；2023年4月17日（校长致学生通知）",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "校长办公室（校长西尾章治郎名义发布）、伦理·法律·社会问题研究中心（ELSI Center）、通识教育中心（Center for Education in Liberal Arts and Sciences）",
+  "docnames": [
+   "Notice on Using Generative AI",
+   "生成AIの利用について",
+   "Overview of Ethical, Legal, and Social Issues (ELSI) Regarding Generative AI"
+  ],
+  "urls": [
+   "https://www.osaka-u.ac.jp/en/news/topics/2023/04/17001"
+  ],
+  "mode": "未明确",
+  "mode_main": "未明确",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "本科生",
+   "研究生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.0,
+   "A3": 0.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 1.0,
+   "C2": 1.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.25,
+  "dimB": 0.625,
+  "dimC": 0.5,
+  "total": 0.458,
+  "core": [
+   "立场：认可生成式AI在恰当使用下可成为提高效率的有用工具，未作全面禁止，但以风险提示与教育价值重申为主，未设定统一的许可/禁止规则。",
+   "作业与论文风险警示：网络信息并非总是正确，AI生成内容可能有误；学生须意识到不加核实便把AI答案当作自己言论传播的风险。",
+   "隐私警示：输入生成式AI系统的信息可能被存储并用于学习，导致个人信息泄露；禁止向GenAI系统输入个人与敏感数据。",
+   "版权警示：使用AI绘画等工具时，若涉及从网络抓取的素材，可能构成著作权侵权。",
+   "学习过程价值：用GenAI生成内容无法深化知识；高等教育的意义在于整合多元信息形成自己的思考方式，通过接触不同观点与对话来学习；学习过程和人际交流是大学学习的重要方面，不应跳过任何学习环节。"
+  ]
+ },
+ {
+  "rank": 96,
+  "uni": "阿尔伯塔大学",
+  "country": "加拿大",
+  "region": "北美",
+  "group": "加拿大",
+  "date_line": "2023年3月（冬季学期教学指引）；2023年（教务长任务组中期报告）；2024–2025年（负责任使用AI框架、学生学术诚信政策SAIP更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务长办公室（Provost's Taskforce on Artificial Intelligence and the Learning Environment）、教学中心（Centre for Teaching and Learning）、学生事务与教务处",
+  "docnames": [
+   "Generative AI in the learning environment",
+   "(Interim) Report of the Provost's Task Force on Artificial Intelligence and the Learning Environment",
+   "Framework for the Responsible Use of AI at the University of Alberta",
+   "Student Academic Integrity Policy (SAIP)"
+  ],
+  "urls": [
+   "https://www.ualberta.ca/the-quad/2023/03/generative-ai-in-the-learning-environment.html",
+   "https://www.ualberta.ca/en/provost/media-library/policies-and-procedures/report-of-the-provosts-task-force-on-artificial-intelligence-and-the-learning-environment.pdf",
+   "https://www.ualberta.ca/artificial-intelligence/artificial-intelligence-framework.html",
+   "http://ualberta.ca/current-students/academic-resources/academic-integrity/index.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.5,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.5
+  },
+  "dimA": 0.875,
+  "dimB": 0.625,
+  "dimC": 0.125,
+  "total": 0.542,
+  "core": [
+   "课堂与作业：教师应与学生就GenAI使用期望展开对话（如使用时应以何种方式标明——参考文献页、方法论部分、前言或文内引用），并以书面形式在eClass中留存；系或学院可能有更具体要求。",
+   "鼓励教师识别GenAI的创造性用途（创意生成、代码示例、概念应用、学习辅助、语言练习），并向学生讲清工具局限（数据截止、事实错误、偏见与歧视、文化不当表述）。",
+   "学术诚信定性：《学生行为准则》规定\"学生不得将他人实质性的编辑或写作协助冒充为自己的作业\"；提交GenAI生成内容而不声明即构成作弊。",
+   "AI检测立场：谨慎限制（网上检测服务准确性与误报率不一，且将学生作业提交此类服务存在伦理问题；学校一般不推荐使用此类服务，院系层面的例外须事先通过学校隐私与安全审查。）",
+   "建议系统修订《学生行为准则》《版权材料使用政策》等，显性写入GenAI条款，明确何处允许使用及违规后果；现有准则30.3.2(2)c/e条已足以处理未声明使用与虚假引用案件。"
+  ]
+ },
+ {
+  "rank": 97,
+  "uni": "东京科学大学",
+  "country": "日本",
+  "region": "东亚",
+  "group": "东亚（日韩）",
+  "date_line": "2023年4月20日（原东京工业大学首次发布）；2024年5月31日（重新发布沿用；东京科学大学于2024年10月由东京工业大学与东京医科齿科大学合并成立）",
+  "first_year": 2023,
+  "last_year": 2024,
+  "org": "教育担当执行副校长（Executive Vice President for Education，原东京工业大学今村淳一）；合并后由东京科学大学沿用",
+  "docnames": [
+   "Policy on Use of Generative Artificial Intelligence in Learning",
+   "学修における生成系人工知能（Generative AI）の利用について"
+  ],
+  "urls": [
+   "https://www.titech.ac.jp/english/student/students/news/2024/069374"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.0,
+   "A3": 0.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "C4": 0.0
+  },
+  "dimA": 0.5,
+  "dimB": 0.5,
+  "dimC": 0.0,
+  "total": 0.333,
+  "core": [
+   "总体立场：鉴于GenAI作为工具兼具风险与益处，学校现阶段不提出全面禁止；基于\"以学生为中心的学习\"（Student-Centered Learning）精神，信任学生的自主性，期待学生基于良好判断与伦理标准善用此类系统……",
+   "课堂与作业边界：提交几乎完全依赖GenAI输出的报告是极不恰当的行为，持续如此等同于被技术奴役。",
+   "课程裁量：GenAI使用的允许程度（包括是否禁止）取决于课程目标与内容、任课教师的教学与考核标准；有的课程可能禁止用于报告写作或编程，有的课程可能鼓励用于校对或生成参考程序；细则未必写入教学大纲，学生须遵从任课教师指示。",
+   "教师侧配套：GenAI使用注意事项及考核标准与方法已于2023年3月中旬向全体教员传达。"
+  ]
+ },
+ {
+  "rank": 97,
+  "uni": "诺丁汉大学",
+  "country": "英国",
+  "region": "欧洲",
+  "group": "英国",
+  "date_line": "2023年（Quality Manual 2.2.2节修订，默认禁止立场）；2024/25学年起（转为逐项考核指引模式）",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "教务部门（Quality Manual / Academic Misconduct Policy主管）、学生学习发展中心（Studying Effectively, Libraries）、各学院",
+  "docnames": [
+   "Quality Manual (Regulation on academic misconduct, 2.2.2)",
+   "Using AI in assessment",
+   "Using generative AI",
+   "Using AI to support your studies"
+  ],
+  "urls": [
+   "https://www.nottingham.ac.uk/studyingeffectively/ai/ai-assessment.aspx",
+   "https://nottingham.ac.uk/studyingeffectively/ai/ai.aspx",
+   "https://www.nottingham.ac.uk/currentstudents/news/are-you-aware-of-the-consequences-of-using-ai-tools-in-your-work",
+   "https://www.nottingham.ac.uk/currentstudents/news/our-approach-to-ai-in-assessments-is-changing"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "弱",
+  "scores": {
+   "A1": 0.0,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 0.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.0,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 0.625,
+  "dimB": 0.25,
+  "dimC": 0.5,
+  "total": 0.458,
+  "core": [
+   "\"虚假署名\"（False Authorship）是剽窃的一种形式，指学生与未经授权或未声明的第三方和/或软件工具合作完成全部或部分考核。",
+   "虚假署名包括提交由未经允许用于该考核的软件所生成和/或改进的作业；明确列举GenAI软件（Copilot、ChatGPT、DeepSeek、BARD、Wordtune、Quillbot、DALL-E、聊天机器人及类似工具……",
+   "由GenAI创建或重大修改的内容（无论文本、代码、图像还是视频）不被视为学生本人的成果。",
+   "学术不端的可能后果包括：书面警告、扣分、经济处罚、停学或终止学业、撤销已授予的学位或资格。",
+   "政策转型：此前默认\"除非另有说明一律禁止\"，现改为按每项考核分别给出AI指引——每项作业/考核须在模块手册或考核说明中明确标注AI使用为\"必需（essential）/可选（optional）/禁止（prohibited）……"
+  ]
+ },
+ {
+  "rank": 98,
+  "uni": "柏林自由大学",
+  "country": "德国",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2025年（《Guidelines for the Use of AI-Based Systems and Tools in Teaching and Learning》）；2025年11月（KI.Assist@FU上线公告，2025/26冬季学期启用）",
+  "first_year": 2025,
+  "last_year": 2025,
+  "org": "KI@FU项目组（校管理层授权）、FUB-IT教学研究部电子学习与电子考试组、大学图书馆、Dahlem Center for Academic Teaching (DCAT)、研究诚信办公室（Dahlem Research School）",
+  "docnames": [
+   "Guidelines for the Use of AI-Based Systems and Tools in Teaching and Learning",
+   "KI.Assist@FU: Freie Universität's Central AI System"
+  ],
+  "urls": [
+   "https://www.ki.fu-berlin.de/_dokumente/Guidelines-for-the-Use-of-AI-Based-Systems-and-Tools-in-Teaching-and-Learning.pdf",
+   "https://www.fu-berlin.de/en/sites/drs/research-integrity/gwp-news/KI-Chatbot-FU.html",
+   "https://www.fu-berlin.de/en/sites/zb/lern-beratungsangebote/ki-workshops/index.html"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师",
+   "科研人员"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 0.5,
+   "A3": 0.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.5,
+   "C1": 1.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.875,
+  "dimC": 0.5,
+  "total": 0.75,
+  "core": [
+   "校级AI平台（KI.Assist@FU）：学校为全体成员提供统一的生成式AI入口，确保教学中AI使用的公平性与合规性；多模型可选，全部托管于欧洲基础设施——开放权重模型经德国国家AI服务中心（如GWDG/KISSKI）运……",
+   "使用规则：KI.Assist@FU仅限校务相关用途，以FU账号单点登录、假名化、最小化数据收集；禁止输入个人或机密信息；用户输入不用于模型训练；费用暂由校级统筹，学校明确推荐教学中优先使用该中央服务（合规、免费平等获取、……",
+   "课程与考核裁量：依据学校政策文件，AI工具是否可用于课业由各专业（院系）决定，同一专业内亦可因课程而异；学生使用前须咨询任课教师或导师。课程层面须透明规定：哪些AI工具在考核中允许、哪些不允许、使用如何记录；考官应细化\"……",
+   "披露与责任：学生对提交的考核成果负责，须遵守良好学术实践（GwP）原则，按专业惯例或教师要求申报AI使用；毕业论文中AI可点状辅助（措辞、结构、修改），但内容、论证与最终文字的责任完全由作者承担；AI辅助文本须仔细核查；……",
+   "数据保护：无法定依据或合同保障时，不得向AI系统输入个人数据、机密或敏感信息；研究数据按保护需求分级处理；欧盟《AI法案》等法律框架纳入合规考量。"
+  ]
+ },
+ {
+  "rank": 98,
+  "uni": "苏黎世大学",
+  "country": "瑞士",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2023年9月26日（校务扩大委员会通过七项指导原则，此后扩充补充）；2023年起（各学院陆续发布细则，如心理学系2023年10月）",
+  "first_year": 2023,
+  "last_year": 2023,
+  "org": "校务扩大委员会（Extended Executive Board of the University）、分管研究与教育的副校长办公室联合工作组、各学院/研究所、教务部门（Teaching Tools平台）",
+  "docnames": [
+   "Seven Guiding Principles on the Use of Artificial Intelligence in Research and Teaching at UZH",
+   "Recommendations on the Use of Generative Artificial Intelligence at UZH",
+   "Guidelines for the Use of AI Assistants for Course Work"
+  ],
+  "urls": [
+   "https://www.uzh.ch/en/explore/basics/ai.html",
+   "https://www.uzh.ch/cmsssl/en/explore/basics/ai/recommendations.html",
+   "https://www.ai.uzh.ch/en/research/ai-policies.html",
+   "https://www.psychologie.uzh.ch/dam/jcr:e6e97127-bb3b-4a4e-8de4-76cae46c2693/AI-Guidelines-DisclosureForm-PSYCH--2023-10-26.pdf"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "未明确",
+  "found": true,
+  "scope": [
+   "学生",
+   "博士生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.0,
+   "A3": 1.0,
+   "A4": 1.0,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 1.0,
+   "C1": 0.0,
+   "C2": 0.5,
+   "C3": 0.5,
+   "C4": 1.0
+  },
+  "dimA": 1.125,
+  "dimB": 0.75,
+  "dimC": 0.5,
+  "total": 0.792,
+  "core": [
+   "UZH支持成员提升AI素养，以符合批判性、良好科学实践的方式发展在研究教学中使用GenAI工具的基本技能。",
+   "UZH支持教师向学生与博士生传授审慎的AI使用方式，使其体验相关工具的机会、风险与局限。",
+   "UZH鼓励开发基于学术可靠且合乎伦理的AI使用的教学形式、考核与个别反馈形式。",
+   "各学院在实施考核时，无论允许或禁止AI辅助，均须确保机会均等与公平条件；UZH推动综合考核学生表现，例如在书面作业之外纳入口头考核形式。",
+   "UZH成员对其AI工具使用保持透明；借助AI生成的内容与产品，其全部责任由相应使用者承担。"
+  ]
+ },
+ {
+  "rank": 100,
+  "uni": "普渡大学",
+  "country": "美国",
+  "region": "北美",
+  "group": "美国",
+  "date_line": "2023年起（教学与学习AI指南，每学期更新）；2026年4月13日（AI使用政策VII.A.5补充文件发布）",
+  "first_year": 2023,
+  "last_year": 2026,
+  "org": "教务长办公室（Office of the Provost, Teaching & Learning）、创新学习团队（Innovative Learning Team）、信息技术副校长办公室（VPIT/CIO, SecurePurdue）、Purdue IT",
+  "docnames": [
+   "Guidance on the Use of AI in Teaching and Learning",
+   "Artificial Intelligence (AI) Use Policy (VII.A.5)",
+   "Application of the AI Use Policy",
+   "Generative AI at Purdue"
+  ],
+  "urls": [
+   "https://purdue.edu/teaching-learning/instructors/ai.php",
+   "https://www.purdue.edu/securepurdue/it-policies-standards/Application%20of%20AI.php",
+   "https://it.purdue.edu/ai/generative-ai/",
+   "https://www.purdue.edu/innovativelearning/teaching?p=25"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "否",
+  "detect": "谨慎限制",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 0.5,
+   "A2": 0.5,
+   "A3": 1.0,
+   "A4": 1.5,
+   "B1": 1.0,
+   "B2": 1.0,
+   "B3": 0.0,
+   "B4": 0.0,
+   "C1": 0.5,
+   "C2": 0.0,
+   "C3": 0.5,
+   "C4": 0.0
+  },
+  "dimA": 0.875,
+  "dimB": 0.5,
+  "dimC": 0.25,
+  "total": 0.542,
+  "core": [
+   "课程裁量：依据普渡学生行为规则，\"使用未经教师事先批准的任何材料或协助均不被容忍\"；AI使用是否获得授权由任课教师在课程层面决定并告知学生。",
+   "大纲必备内容：教师须在大纲中明确——学生完成考核作业时允许的AI使用（如作业中使用AI）；非考核性学习过程中恰当的AI使用（如用AI总结指定读物）；教学团队可能采取的AI使用检测方式；违反课程AI政策的潜在后果。《普渡大……",
+   "评分责任：任课教师对课程全部成绩负责，成绩须可解释、可基于学生提交证据辩护；使用AI辅助评分时须建立可解释流程——最大限度保持人工介入、设置质量核验、避免无法验证的\"黑箱\"评分、审慎考虑AI检测工具。",
+   "AI检测立场：谨慎限制（当前AI检测工具误报率很高，实践中几乎无用；学校IT指引同时要求教师\"避免把AI检测软件作为验证诚信的唯一手段\"，且不要主要依赖AI工具评分或出考题而不经核验。）",
+   "总体立场：普渡鼓励在研究、教育与行政工作中负责任地使用GenAI/LLM工具（如ChatGPT、Copilot、Gemini），支持负责任、有节制的新技术试验；负责任使用是维护学术诚信、数据安全与机构标准的必要条件。"
+  ]
+ },
+ {
+  "rank": 100,
+  "uni": "都柏林大学",
+  "country": "爱尔兰",
+  "region": "欧洲",
+  "group": "欧洲大陆",
+  "date_line": "2023年秋（红绿灯系统获批）；2024年春（红绿灯系统启用）；2024年9月（学术诚信政策AIP更新、红绿灯系统同步修订）；2025年（AI教学指引持续更新）",
+  "first_year": 2023,
+  "last_year": 2025,
+  "org": "教务长/注册部（UCD Registrar, Strategic Policies and Initiatives）、文理学院（College of Arts and Humanities, AI Futures）、UCD图书馆（学术诚信与AI馆员）、IT Services",
+  "docnames": [
+   "UCD Academic Integrity Policy (AIP)",
+   "AI and Teaching and Learning in UCD",
+   "Traffic Light System for Generative AI Use in Module Assignments",
+   "Artificial Intelligence: Welcome"
+  ],
+  "urls": [
+   "https://www.ucd.ie/registrar/ucdstrategicpoliciesandinitatives/ai-at-ucd/ai-tl/",
+   "https://www.ucd.ie/artshumanities/study/aifutures/trafficlightsystem",
+   "https://libguides.ucd.ie/genai",
+   "https://ucddublin.pressbooks.pub/facultyresource/chapter/institutional-policy"
+  ],
+  "mode": "混合",
+  "mode_main": "混合",
+  "sandbox": "是",
+  "detect": "禁止",
+  "found": true,
+  "scope": [
+   "学生",
+   "教师"
+  ],
+  "enforcement": "中",
+  "scores": {
+   "A1": 1.5,
+   "A2": 1.5,
+   "A3": 1.0,
+   "A4": 0.5,
+   "B1": 1.0,
+   "B2": 1.5,
+   "B3": 0.5,
+   "B4": 1.5,
+   "C1": 0.5,
+   "C2": 1.0,
+   "C3": 1.0,
+   "C4": 0.0
+  },
+  "dimA": 1.125,
+  "dimB": 1.125,
+  "dimC": 0.625,
+  "total": 0.958,
+  "core": [
+   "GenAI产出\"必须始终视同由他人完成的作品，即以批判、合乎伦理的方式使用，并恰当引用与致谢\"（引用AIP原文）。",
+   "学生使用GenAI工具前须获得模块协调员（Module Coordinator）事先批准（AIP第4.3节）；模块协调员必须就本模块考核中AI的使用向学生提供充分指引（AIP第3.5节）。",
+   "未经授权使用GenAI将招致处罚，罚则由轻到重包括：考核扣分至NM（不计分）、GPA封顶、罚款、停学、开除；确认的学术不端将留档，严重案件移交UCD学生纪律程序；追溯发现的案件可修订已授予成绩。",
+   "透明沟通：教师须能向学生解释模块中使用/不使用AI的理由，回应询问、鼓励对话；明确指定模块内允许或禁止的AI/数字工具并在模糊处提供指导；教师如在内容生成、虚拟助教、考核设计、评分反馈中使用AI，须披露并恰当引用，且自行……",
+   "评分与反馈：凡可能以AI辅助评分或反馈的，须在学生参加考核前清楚告知并解释；教师用AI起草反馈必须向学生披露。"
+  ]
+ }
+]
